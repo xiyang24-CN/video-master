@@ -1,0 +1,1920 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Video Master 2.0 · 导演选片室</title>
+<style>
+*{box-sizing:border-box}body{background:#f4f5f2;color:#202723;font:14px/1.6 "Microsoft YaHei UI","Microsoft YaHei",sans-serif;margin:0}
+h1,h2,h3,p{margin:0}h1{font-size:29px;letter-spacing:-1px}h2{font-size:18px}h3{font-size:17px}
+main,nav{width:min(1400px,92%);margin:auto}main{padding:29px 0 72px}
+nav,.row,.start,.actions,.brand,.tools{display:flex;align-items:center;gap:12px}.row,nav{justify-content:space-between}
+header{background:#fff;border-bottom:1px solid #e1e5df}nav{height:68px}
+.brand{font:bold 20px Arial;letter-spacing:-.7px;gap:8px}.logo{display:inline-flex;gap:3px;transform:skew(-20deg);margin-right:4px}.logo i{background:#155c4a;width:7px;height:23px}.logo i:nth-child(2){height:17px}.logo i:nth-child(3){height:11px}
+small,.sub,.label{color:#5d6961;font-size:13px;font-weight:400}.version,.tag,.chip{font:600 12px/1.65 Arial,"Microsoft YaHei";border-radius:5px;padding:2px 7px;letter-spacing:.2px;color:#155c4a;background:#e3efe9}
+button,input,select,textarea{font:inherit;line-height:1.45;border:1px solid #d8ddd6;background:white;color:inherit;border-radius:8px;padding:9px 13px;min-width:0;max-width:100%;accent-color:#165b49}
+button,select,summary{cursor:pointer}button{white-space:nowrap;font-weight:600}button:hover{border-color:#266856;color:#155c4a}button:disabled{opacity:.45;cursor:default}
+:focus-visible{outline:3px solid #63b49b;outline-offset:2px}.primary,.primary:hover{background:#155c4a;color:white;border-color:#155c4a}.primary:hover{background:#103e33}
+#topic{flex:1;min-width:140px}.start{margin:18px 0 23px;gap:9px}.start>*{height:43px}
+#cards,.gallery{display:grid;gap:18px;grid-template-columns:repeat(3,minmax(0,1fr))}
+.card,.box{border:1px solid #dce1dc;background:white;border-radius:14px;overflow:hidden}.card{position:relative;cursor:pointer;display:flex;flex-direction:column}
+.card.selected{border-color:#17634e;box-shadow:0 0 0 2px #17634e}
+canvas{width:100%;display:block;aspect-ratio:16/9}.body{padding:15px 17px;display:flex;flex-direction:column;gap:9px;flex:1}.body p{font-size:13px;color:#526059;flex:1}
+.num{font:600 13px Consolas;color:#68716d;margin-right:8px}.swatch{display:flex;gap:4px;align-items:center}.swatch i{height:17px;width:17px;border-radius:50%;border:1px solid #0002}
+.label{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.label span+span{border-left:1px solid #dfe5df;padding-left:9px}
+.choose{background:#f5f7f4;border:none;width:100%;height:36px}.selected .choose{background:#e2f2eb;color:#165b49}
+.blockhead{margin:0 0 14px}.link{border:0;background:transparent;color:#155c4a;padding:6px 3px}.box{margin-top:23px;padding:22px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px 16px;margin:13px 0 0}
+.grid label{font-size:13px;color:#58635a;min-width:0}.grid select,.grid input{display:block;margin-top:5px;width:100%;height:39px;color:#202723}
+.actions{border-top:1px solid #e1e5df;padding-top:16px;margin-top:16px;flex-wrap:wrap}.actions .sub{margin-right:auto}
+dialog{border:0;border-radius:15px;max-width:min(1120px,95vw);width:100%;max-height:90vh;padding:24px;color:inherit}
+dialog::backdrop{background:#091b18a6}#memory,#plan,#inspect{max-width:min(700px,95vw)}
+.close{font:20px Arial;border:0;background:#eff2ed;height:34px;padding:4px 12px}
+.gallery{margin-top:18px;grid-template-columns:repeat(4,1fr);gap:12px}.gallery button{padding:0;white-space:normal;text-align:left;overflow:hidden}.gallery b{display:block;padding:9px}
+#filter{flex:1}#toast{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);z-index:10;background:#153d33;color:#fff;padding:10px 18px;border-radius:8px}
+#inspect canvas{margin:14px 0;border-radius:10px}textarea{width:100%;resize:vertical;margin-top:14px}
+#summary,#explain,#existing,.note{white-space:pre-wrap;overflow-wrap:anywhere;font-size:14px;line-height:1.9;margin-top:10px}.note,#existing{background:#f1f5ef;border-radius:8px;padding:14px}
+#checks{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0}#checks label{padding:6px 9px;background:#f5f6f3;border-radius:6px}#checks input{vertical-align:middle}
+[hidden]{display:none!important}.danger{color:#a43428}.msg{color:#155c4a;margin-top:10px}
+@media(max-width:1000px){.gallery{grid-template-columns:repeat(3,1fr)}#cards{gap:10px}.grid{grid-template-columns:repeat(3,1fr)}.body{padding:12px}.label{font-size:12px}.tag{display:none}main,nav{width:95%}}
+@media(max-width:760px){.grid,.gallery{grid-template-columns:repeat(2,minmax(0,1fr))}#cards{grid-template-columns:1fr;gap:16px}.start,.row,nav,.tools{flex-wrap:wrap}.brand{font-size:16px}.version,nav .sub{display:none}nav{height:auto;min-height:62px;padding:8px 0;gap:4px}button,select{padding:8px}.tools{gap:5px}#topic{flex-basis:100%}.box,dialog{padding:14px}main,nav{width:92%}h1{font-size:24px}.body{padding:14px}.actions{gap:8px}.actions .sub{width:100%}#filter{flex-basis:100%}}
+</style></head><body>
+<header><nav><div class="brand"><span class="logo"><i></i><i></i><i></i></span>Video Master <span class="version">2.0</span></div>
+<div class="tools"><span id="state" class="sub">本机预览</span><button id="library">风格库 · 66</button><button id="remember">审美偏好</button></div></nav></header>
+<main>
+<div class="row"><h1>导演选片室</h1><select id="mode" aria-label="工作模式"></select></div>
+<p class="sub" id="hint"></p>
+<form class="start" id="brief"><input id="topic" maxlength="160" required aria-label="主题或片名" placeholder="输入片名或主题，例如，山水之间的茶文化">
+<select id="scene" aria-label="场景"></select><select id="count" aria-label="方案数量"><option value="3">3 个方案</option><option value="4">4 个方案</option><option value="5">5 个方案</option></select>
+<button class="primary">推荐风格</button></form>
+<div class="row blockhead"><h2 id="heading">同题试片</h2><div class="tools"><span class="sub">4 秒循环 · 无声示意</span><button class="link" id="pause">暂停预览</button></div></div>
+<section id="cards"></section>
+<section class="box"><div class="row"><h2 id="mixTitle">本片设置</h2><button id="inspectBtn" class="link">查看混搭效果 ↗</button></div>
+<div class="grid">
+<label>排版与字体<select id="layout"></select></label><label>材质与图形<select id="material"></select></label>
+<label>动效强度<select id="level"></select></label><label>镜头语言<select id="camera"></select></label>
+<label>色彩方案<select id="palette"></select></label><label id="brandLabel" hidden>品牌强调色<input type="color" id="brand"></label>
+<label>声音设计<select id="sound"></select></label><label>画幅<select id="ratio"><option>随项目</option><option>16:9</option><option>9:16</option><option>1:1</option><option>4:5</option><option>2.39:1</option></select></label>
+<label>帧率<select id="fps"><option>随项目</option><option>24</option><option>25</option><option>30</option><option>50</option><option>60</option><option>120</option></select></label>
+</div><div id="pro" hidden><textarea id="custom" rows="2" placeholder="本片自定义参数，例如，标题 88px，入场 12 帧，使用指定渲染器。仅随本片导出。"></textarea></div>
+<div class="actions"><span class="sub">选片仅对当前项目生效。长期保存请打开「审美偏好」。</span>
+<button id="reset">恢复单一风格</button><button class="primary" id="confirmPlan">确认本片方案 →</button></div></section>
+<div id="toast" role="status" hidden></div>
+</main>
+<dialog id="browse"><div class="row"><h2>风格库 · 66</h2><button class="close" aria-label="关闭">×</button></div><div class="start"><input id="filter" placeholder="搜索编号、名称、行业或材质"><select id="category" aria-label="筛选类别"></select></div><p class="sub">点击关键帧，将该风格加入本次对比。</p><div class="gallery" id="gallery"></div></dialog>
+<dialog id="inspect"><div class="row"><h2 id="look"></h2><button class="close" aria-label="关闭">×</button></div><canvas id="stage" width="1280" height="720"></canvas>
+<div class="row"><button id="hold">定格</button><input id="scrub" type="range" aria-label="时间轴" min="0" max="3999" style="flex:1"><button id="still">下载关键帧</button></div>
+<p id="explain"></p><p class="sub">样片用于比较图形、排版与节奏。最终画幅、真实材质、声音与精确镜头按工程实现。</p></dialog>
+<dialog id="memory"><div class="row"><h2>长期审美偏好</h2><button class="close" aria-label="关闭">×</button></div>
+<p class="note" id="privacy"></p><div id="memFields"><div class="start"><select id="scope" aria-label="保存范围"></select><button id="restore">本片套用</button></div>
+<p id="existing"></p><p class="sub">仅更新勾选项，其他设置保留。主题、素材、文案和项目参数不会写入。</p><div id="checks"></div>
+<label>排除的风格编号（逗号分隔） <input id="avoid" placeholder="例如 08,12"></label>
+<div class="actions"><button class="primary" id="save">保存选中偏好</button><button class="danger" id="forget">清空此范围</button></div></div>
+<p class="msg" id="memMsg" role="status"></p></dialog>
+<dialog id="plan"><div class="row"><h2>本片视觉方案</h2><button class="close" aria-label="关闭">×</button></div>
+<p class="note">复制给当前 AI，或将 JSON 放进项目交给下一个 AI。此操作不会改动长期偏好。</p><textarea rows="12" id="summary" readonly></textarea>
+<div class="actions"><button id="copy" class="primary">复制给 AI</button><button id="export">下载方案 JSON</button></div><p id="copyMsg" class="msg"></p></dialog>
+<script>
+const data={
+  "styles": [
+    {
+      "id": "01",
+      "name": "逐帧手绘",
+      "group": "实验",
+      "art": "ink",
+      "colors": [
+        "#fff4d9",
+        "#21212c",
+        "#ee6041"
+      ],
+      "font": "手写",
+      "material": "纸纹铅笔",
+      "motion": "线条隔帧轻颤",
+      "use": "故事、生活手记",
+      "avoid": "轮廓漂移",
+      "layout": "形体节奏主导，保留稳定锚点",
+      "transition": "形态匹配切",
+      "cost": "中",
+      "level": 4
+    },
+    {
+      "id": "02",
+      "name": "等距 2.5D",
+      "group": "三维",
+      "art": "cube",
+      "colors": [
+        "#e3f3ff",
+        "#13315a",
+        "#1476de"
+      ],
+      "font": "几何",
+      "material": "哑光积木",
+      "motion": "模块沿轴组装",
+      "use": "架构、城市系统",
+      "avoid": "混用透视",
+      "layout": "前后景尺度对照，固定光向",
+      "transition": "同轴环绕换景",
+      "cost": "高",
+      "level": 3
+    },
+    {
+      "id": "03",
+      "name": "扁平矢量",
+      "group": "平面",
+      "art": "geo",
+      "colors": [
+        "#ffe28c",
+        "#14294a",
+        "#ef5c45"
+      ],
+      "font": "黑体",
+      "material": "纯色块",
+      "motion": "按语义分层滑入",
+      "use": "入门科普、公益",
+      "avoid": "投影堆叠",
+      "layout": "模块化网格，单一阅读动线",
+      "transition": "色块推切",
+      "cost": "轻",
+      "level": 3
+    },
+    {
+      "id": "04",
+      "name": "线条艺术",
+      "group": "极简",
+      "art": "ink",
+      "colors": [
+        "#fffdf5",
+        "#192728",
+        "#307e76"
+      ],
+      "font": "细黑",
+      "material": "钢笔细线",
+      "motion": "路径逐段描边",
+      "use": "建筑、结构演示",
+      "avoid": "线宽跳变",
+      "layout": "非对称留白，锚定基线",
+      "transition": "遮罩切换",
+      "cost": "轻",
+      "level": 2
+    },
+    {
+      "id": "05",
+      "name": "三维渲染",
+      "group": "三维",
+      "art": "orb",
+      "colors": [
+        "#272335",
+        "#fff1de",
+        "#efa869"
+      ],
+      "font": "几何",
+      "material": "陶瓷柔光",
+      "motion": "弧轨绕拍",
+      "use": "产品外观",
+      "avoid": "悬浮无接触影",
+      "layout": "前后景尺度对照，固定光向",
+      "transition": "同轴环绕换景",
+      "cost": "高",
+      "level": 3
+    },
+    {
+      "id": "06",
+      "name": "形状变形",
+      "group": "实验",
+      "art": "fluid",
+      "colors": [
+        "#521fb6",
+        "#ffffe8",
+        "#c6ff5d"
+      ],
+      "font": "几何",
+      "material": "弹性轮廓",
+      "motion": "锚点连续变形",
+      "use": "品牌标识、概念转换",
+      "avoid": "轮廓突然断裂",
+      "layout": "形体节奏主导，保留稳定锚点",
+      "transition": "形态匹配切",
+      "cost": "中",
+      "level": 4
+    },
+    {
+      "id": "07",
+      "name": "贴纸解说",
+      "group": "知识",
+      "art": "sticker",
+      "colors": [
+        "#ffe6f0",
+        "#411941",
+        "#f35374"
+      ],
+      "font": "圆体",
+      "material": "模切白边",
+      "motion": "跟随语句弹出",
+      "use": "生活技巧、趣味口播",
+      "avoid": "遮挡人脸",
+      "layout": "主体与注释双区，标签不交叉",
+      "transition": "沿因果路径衔接",
+      "cost": "中",
+      "level": 2
+    },
+    {
+      "id": "08",
+      "name": "赛博 HUD",
+      "group": "科技",
+      "art": "hud",
+      "colors": [
+        "#061a23",
+        "#e1fff8",
+        "#3ce9c7"
+      ],
+      "font": "等宽",
+      "material": "扫描发光",
+      "motion": "径向锁定目标",
+      "use": "网络安全、航天",
+      "avoid": "无意义乱码",
+      "layout": "前中远三层，保持主标题净空",
+      "transition": "沿光路接镜",
+      "cost": "中",
+      "level": 3
+    },
+    {
+      "id": "09",
+      "name": "拼贴剪纸",
+      "group": "实验",
+      "art": "paper",
+      "colors": [
+        "#eee7ca",
+        "#1d2831",
+        "#e45333"
+      ],
+      "font": "宋体",
+      "material": "撕纸油墨",
+      "motion": "错帧揭开纸层",
+      "use": "文化报道、历史",
+      "avoid": "层次糊成一团",
+      "layout": "形体节奏主导，保留稳定锚点",
+      "transition": "形态匹配切",
+      "cost": "中",
+      "level": 4
+    },
+    {
+      "id": "10",
+      "name": "极光玻璃",
+      "group": "科技",
+      "art": "glass",
+      "colors": [
+        "#101536",
+        "#f3f9ff",
+        "#78fbe3"
+      ],
+      "font": "几何",
+      "material": "雾面折射",
+      "motion": "柔光扫过玻璃边缘",
+      "use": "人工智能、云产品",
+      "avoid": "浅字压亮斑",
+      "layout": "前中远三层，保持主标题净空",
+      "transition": "沿光路接镜",
+      "cost": "中",
+      "level": 3
+    },
+    {
+      "id": "11",
+      "name": "几何包豪斯",
+      "group": "平面",
+      "art": "geo",
+      "colors": [
+        "#f4e7cd",
+        "#151b27",
+        "#d43727"
+      ],
+      "font": "黑体",
+      "material": "原色油墨",
+      "motion": "圆方沿网格咬合",
+      "use": "设计展、创意节",
+      "avoid": "随意圆角",
+      "layout": "模块化网格，单一阅读动线",
+      "transition": "色块推切",
+      "cost": "轻",
+      "level": 3
+    },
+    {
+      "id": "12",
+      "name": "合成波 VHS",
+      "group": "实验",
+      "art": "retro",
+      "colors": [
+        "#23123f",
+        "#fff1cb",
+        "#ff68af"
+      ],
+      "font": "等宽",
+      "material": "扫描线霓虹",
+      "motion": "地平线向前滚动",
+      "use": "复古音乐节、街机",
+      "avoid": "全屏强闪",
+      "layout": "形体节奏主导，保留稳定锚点",
+      "transition": "形态匹配切",
+      "cost": "中",
+      "level": 4
+    },
+    {
+      "id": "13",
+      "name": "像素风",
+      "group": "游戏",
+      "art": "pixel",
+      "colors": [
+        "#102444",
+        "#f6edc2",
+        "#47dbab"
+      ],
+      "font": "等宽",
+      "material": "低分辨率方格",
+      "motion": "整像素步进",
+      "use": "独立游戏、闯关",
+      "avoid": "亚像素模糊",
+      "layout": "主体轮廓先行，避开界面区",
+      "transition": "方向匹配切",
+      "cost": "高",
+      "level": 4
+    },
+    {
+      "id": "14",
+      "name": "液态流动",
+      "group": "三维",
+      "art": "fluid",
+      "colors": [
+        "#122f52",
+        "#f5ffff",
+        "#61d8fa"
+      ],
+      "font": "圆体",
+      "material": "透明水凝胶",
+      "motion": "形体聚合再分离",
+      "use": "饮品、流动数据",
+      "avoid": "黏连遮字",
+      "layout": "前后景尺度对照，固定光向",
+      "transition": "同轴环绕换景",
+      "cost": "高",
+      "level": 3
+    },
+    {
+      "id": "15",
+      "name": "综艺字幕",
+      "group": "平面",
+      "art": "sticker",
+      "colors": [
+        "#ffe55f",
+        "#1e1633",
+        "#ff4e42"
+      ],
+      "font": "黑体",
+      "material": "描边贴字",
+      "motion": "重音处挤压回弹",
+      "use": "娱乐短片、反应镜头",
+      "avoid": "整句持续抖动",
+      "layout": "模块化网格，单一阅读动线",
+      "transition": "色块推切",
+      "cost": "轻",
+      "level": 3
+    },
+    {
+      "id": "16",
+      "name": "瑞士极简",
+      "group": "极简",
+      "art": "swiss",
+      "colors": [
+        "#f4f2eb",
+        "#151616",
+        "#e43824"
+      ],
+      "font": "黑体",
+      "material": "无涂布纸",
+      "motion": "网格切分与遮罩揭字",
+      "use": "设计品牌、技术报告",
+      "avoid": "斜向装饰干扰基线",
+      "layout": "非对称留白，锚定基线",
+      "transition": "遮罩切换",
+      "cost": "轻",
+      "level": 2
+    },
+    {
+      "id": "17",
+      "name": "日式留白",
+      "group": "极简",
+      "art": "sun",
+      "colors": [
+        "#f8f3e9",
+        "#322f28",
+        "#b95236"
+      ],
+      "font": "宋体",
+      "material": "和纸暖光",
+      "motion": "长停顿后微移",
+      "use": "茶器、家居",
+      "avoid": "满版塞字",
+      "layout": "非对称留白，锚定基线",
+      "transition": "遮罩切换",
+      "cost": "轻",
+      "level": 2
+    },
+    {
+      "id": "18",
+      "name": "北欧极简",
+      "group": "极简",
+      "art": "arch",
+      "colors": [
+        "#e7ece4",
+        "#193c35",
+        "#c0794a"
+      ],
+      "font": "细黑",
+      "material": "亚麻与木纹",
+      "motion": "窗影缓慢移过表面",
+      "use": "室内、生活方式",
+      "avoid": "过度冷白",
+      "layout": "非对称留白，锚定基线",
+      "transition": "遮罩切换",
+      "cost": "轻",
+      "level": 2
+    },
+    {
+      "id": "19",
+      "name": "德系工业",
+      "group": "极简",
+      "art": "technical",
+      "colors": [
+        "#dce2e2",
+        "#172329",
+        "#d65513"
+      ],
+      "font": "等宽",
+      "material": "喷砂钢板",
+      "motion": "沿标尺精确对齐",
+      "use": "工业设备、精密仪器",
+      "avoid": "弹性果冻感",
+      "layout": "非对称留白，锚定基线",
+      "transition": "遮罩切换",
+      "cost": "轻",
+      "level": 2
+    },
+    {
+      "id": "20",
+      "name": "黑白字体",
+      "group": "极简",
+      "art": "letters",
+      "colors": [
+        "#151515",
+        "#fafafa",
+        "#c4c4c4"
+      ],
+      "font": "黑体",
+      "material": "高反差油墨",
+      "motion": "负空间切字",
+      "use": "宣言、品牌口号",
+      "avoid": "低对比灰字",
+      "layout": "非对称留白，锚定基线",
+      "transition": "遮罩切换",
+      "cost": "轻",
+      "level": 2
+    },
+    {
+      "id": "21",
+      "name": "美术馆白盒",
+      "group": "极简",
+      "art": "arch",
+      "colors": [
+        "#f6f5f0",
+        "#262628",
+        "#5375b7"
+      ],
+      "font": "细黑",
+      "material": "漫射白墙",
+      "motion": "平行横移换展区",
+      "use": "艺术展、建筑",
+      "avoid": "阴影压暗角落",
+      "layout": "非对称留白，锚定基线",
+      "transition": "遮罩切换",
+      "cost": "轻",
+      "level": 2
+    },
+    {
+      "id": "22",
+      "name": "白棚产品极简",
+      "group": "商业",
+      "art": "product",
+      "colors": [
+        "#f2f3f6",
+        "#171a22",
+        "#5c7399"
+      ],
+      "font": "几何",
+      "material": "银白缎面",
+      "motion": "转台慢推特写",
+      "use": "硬件、产品发布会",
+      "avoid": "无来源镜面反射",
+      "layout": "主体占半幅，文案避开轮廓",
+      "transition": "高光匹配切",
+      "cost": "高",
+      "level": 3
+    },
+    {
+      "id": "23",
+      "name": "黑金奢华",
+      "group": "商业",
+      "art": "gem",
+      "colors": [
+        "#171613",
+        "#f7ecc9",
+        "#eab661"
+      ],
+      "font": "宋体",
+      "material": "拉丝金箔",
+      "motion": "窄光沿棱线游走",
+      "use": "腕表、奢侈品",
+      "avoid": "大片土黄渐变",
+      "layout": "主体占半幅，文案避开轮廓",
+      "transition": "高光匹配切",
+      "cost": "高",
+      "level": 3
+    },
+    {
+      "id": "24",
+      "name": "电影科技",
+      "group": "商业",
+      "art": "horizon",
+      "colors": [
+        "#0b1827",
+        "#eaf4ff",
+        "#7fb6ff"
+      ],
+      "font": "黑体",
+      "material": "逆光轮廓",
+      "motion": "贴近地平线推进",
+      "use": "未来、企业愿景",
+      "avoid": "高光淹没主体",
+      "layout": "主体占半幅，文案避开轮廓",
+      "transition": "高光匹配切",
+      "cost": "高",
+      "level": 3
+    },
+    {
+      "id": "25",
+      "name": "汽车光轨",
+      "group": "商业",
+      "art": "speed",
+      "colors": [
+        "#101419",
+        "#f8f8fa",
+        "#fe573a"
+      ],
+      "font": "几何",
+      "material": "车漆硬高光",
+      "motion": "低机位追随加速",
+      "use": "汽车、速度",
+      "avoid": "反射与运动反向",
+      "layout": "主体占半幅，文案避开轮廓",
+      "transition": "高光匹配切",
+      "cost": "高",
+      "level": 3
+    },
+    {
+      "id": "26",
+      "name": "珠宝微距",
+      "group": "商业",
+      "art": "gem",
+      "colors": [
+        "#203431",
+        "#fff5e3",
+        "#bfeadf"
+      ],
+      "font": "宋体",
+      "material": "宝石多面折射",
+      "motion": "焦点由切面转向轮廓",
+      "use": "珠宝、高端饰品",
+      "avoid": "廉价闪星",
+      "layout": "主体占半幅，文案避开轮廓",
+      "transition": "高光匹配切",
+      "cost": "高",
+      "level": 3
+    },
+    {
+      "id": "27",
+      "name": "美妆柔焦",
+      "group": "商业",
+      "art": "orb",
+      "colors": [
+        "#fde9e4",
+        "#5a2338",
+        "#c46678"
+      ],
+      "font": "宋体",
+      "material": "珠光细粉",
+      "motion": "丝缎起伏与慢推",
+      "use": "护肤、香氛",
+      "avoid": "磨皮丢纹理",
+      "layout": "主体占半幅，文案避开轮廓",
+      "transition": "高光匹配切",
+      "cost": "高",
+      "level": 3
+    },
+    {
+      "id": "28",
+      "name": "激光玻璃",
+      "group": "科技",
+      "art": "laser",
+      "colors": [
+        "#081121",
+        "#eaf9ff",
+        "#6defff"
+      ],
+      "font": "几何",
+      "material": "镜面棱镜",
+      "motion": "细束穿过棱镜分光",
+      "use": "光学、激光设备",
+      "avoid": "大面积频闪",
+      "layout": "前中远三层，保持主标题净空",
+      "transition": "沿光路接镜",
+      "cost": "中",
+      "level": 3
+    },
+    {
+      "id": "29",
+      "name": "液态玻璃",
+      "group": "科技",
+      "art": "fluid",
+      "colors": [
+        "#d7ebff",
+        "#102b54",
+        "#3771ec"
+      ],
+      "font": "几何",
+      "material": "透明折射边",
+      "motion": "界面随曲面折射过渡",
+      "use": "操作系统、交互界面",
+      "avoid": "正文折射变形",
+      "layout": "前中远三层，保持主标题净空",
+      "transition": "沿光路接镜",
+      "cost": "中",
+      "level": 3
+    },
+    {
+      "id": "30",
+      "name": "全息投影",
+      "group": "科技",
+      "art": "hud",
+      "colors": [
+        "#08102a",
+        "#e9f1ff",
+        "#7db3ff"
+      ],
+      "font": "等宽",
+      "material": "体积蓝光",
+      "motion": "扫描层逐层升起",
+      "use": "空间计算、机器人",
+      "avoid": "无信息视差",
+      "layout": "前中远三层，保持主标题净空",
+      "transition": "沿光路接镜",
+      "cost": "中",
+      "level": 3
+    },
+    {
+      "id": "31",
+      "name": "神经粒子",
+      "group": "科技",
+      "art": "network",
+      "colors": [
+        "#111133",
+        "#f5f4ff",
+        "#b392ff"
+      ],
+      "font": "细黑",
+      "material": "点光纤维",
+      "motion": "节点脉冲向外传导",
+      "use": "神经网络、算法",
+      "avoid": "随机无因连线",
+      "layout": "前中远三层，保持主标题净空",
+      "transition": "沿光路接镜",
+      "cost": "中",
+      "level": 3
+    },
+    {
+      "id": "32",
+      "name": "数字隧道",
+      "group": "科技",
+      "art": "tunnel",
+      "colors": [
+        "#100b24",
+        "#f9eeff",
+        "#dd72ff"
+      ],
+      "font": "等宽",
+      "material": "光纤线框",
+      "motion": "穿越连续透视框",
+      "use": "算力、网络连接",
+      "avoid": "无休止旋转",
+      "layout": "前中远三层，保持主标题净空",
+      "transition": "沿光路接镜",
+      "cost": "中",
+      "level": 3
+    },
+    {
+      "id": "33",
+      "name": "深空蓝图",
+      "group": "科技",
+      "art": "technical",
+      "colors": [
+        "#082d55",
+        "#f1faff",
+        "#6cddff"
+      ],
+      "font": "等宽",
+      "material": "工程蓝晒",
+      "motion": "由尺寸线展开结构",
+      "use": "航天、工程设计",
+      "avoid": "杜撰精确数字",
+      "layout": "前中远三层，保持主标题净空",
+      "transition": "沿光路接镜",
+      "cost": "中",
+      "level": 3
+    },
+    {
+      "id": "34",
+      "name": "编辑杂志",
+      "group": "平面",
+      "art": "paper",
+      "colors": [
+        "#f5f1e7",
+        "#171b28",
+        "#bf482e"
+      ],
+      "font": "宋体",
+      "material": "印刷网点",
+      "motion": "版心滑动换栏",
+      "use": "时尚、人物特写",
+      "avoid": "挤压行距",
+      "layout": "模块化网格，单一阅读动线",
+      "transition": "色块推切",
+      "cost": "轻",
+      "level": 3
+    },
+    {
+      "id": "35",
+      "name": "孟菲斯",
+      "group": "平面",
+      "art": "confetti",
+      "colors": [
+        "#ffdfef",
+        "#241947",
+        "#7053df"
+      ],
+      "font": "圆体",
+      "material": "糖果塑料",
+      "motion": "图元依次蹦跳",
+      "use": "亲子、潮玩",
+      "avoid": "花纹压标题",
+      "layout": "模块化网格，单一阅读动线",
+      "transition": "色块推切",
+      "cost": "轻",
+      "level": 3
+    },
+    {
+      "id": "36",
+      "name": "粗野主义",
+      "group": "平面",
+      "art": "letters",
+      "colors": [
+        "#c6ff34",
+        "#171710",
+        "#fe4b30"
+      ],
+      "font": "黑体",
+      "material": "粗颗粒海报",
+      "motion": "硬切与突变缩放",
+      "use": "街头、潮牌",
+      "avoid": "信息完全失读",
+      "layout": "模块化网格，单一阅读动线",
+      "transition": "色块推切",
+      "cost": "轻",
+      "level": 3
+    },
+    {
+      "id": "37",
+      "name": "动态排版",
+      "group": "平面",
+      "art": "letters",
+      "colors": [
+        "#2022a9",
+        "#f8f6ed",
+        "#f7e956"
+      ],
+      "font": "黑体",
+      "material": "实色反白",
+      "motion": "逐词卡点挤压",
+      "use": "标语、歌词排版",
+      "avoid": "变形吞掉笔画",
+      "layout": "模块化网格，单一阅读动线",
+      "transition": "色块推切",
+      "cost": "轻",
+      "level": 3
+    },
+    {
+      "id": "38",
+      "name": "双色丝印",
+      "group": "平面",
+      "art": "sun",
+      "colors": [
+        "#ffe4b5",
+        "#163361",
+        "#df4d46"
+      ],
+      "font": "黑体",
+      "material": "套色错版",
+      "motion": "分色版滑入叠印",
+      "use": "文化节、海报",
+      "avoid": "正文错版",
+      "layout": "模块化网格，单一阅读动线",
+      "transition": "色块推切",
+      "cost": "轻",
+      "level": 3
+    },
+    {
+      "id": "39",
+      "name": "黏土定格",
+      "group": "三维",
+      "art": "orb",
+      "colors": [
+        "#f9d9a5",
+        "#502d37",
+        "#de6c46"
+      ],
+      "font": "圆体",
+      "material": "手捏黏土",
+      "motion": "分拍压扁回弹",
+      "use": "儿童、手工",
+      "avoid": "过分光滑",
+      "layout": "前后景尺度对照，固定光向",
+      "transition": "同轴环绕换景",
+      "cost": "高",
+      "level": 3
+    },
+    {
+      "id": "40",
+      "name": "铬金属",
+      "group": "三维",
+      "art": "torus",
+      "colors": [
+        "#101115",
+        "#e5ecf6",
+        "#a0bbd2"
+      ],
+      "font": "几何",
+      "material": "冷铬反射",
+      "motion": "高光绕曲面滚动",
+      "use": "机械、设计物件",
+      "avoid": "环境反射穿帮",
+      "layout": "前后景尺度对照，固定光向",
+      "transition": "同轴环绕换景",
+      "cost": "高",
+      "level": 3
+    },
+    {
+      "id": "41",
+      "name": "抽象几何",
+      "group": "三维",
+      "art": "cube",
+      "colors": [
+        "#292048",
+        "#fbebff",
+        "#fea5c7"
+      ],
+      "font": "几何",
+      "material": "磨砂树脂",
+      "motion": "几何体错位重组",
+      "use": "艺术装置、概念片",
+      "avoid": "碰撞穿模",
+      "layout": "前后景尺度对照，固定光向",
+      "transition": "同轴环绕换景",
+      "cost": "高",
+      "level": 3
+    },
+    {
+      "id": "42",
+      "name": "粒子雕塑",
+      "group": "三维",
+      "art": "network",
+      "colors": [
+        "#0b2022",
+        "#f2ffef",
+        "#d0fb8a"
+      ],
+      "font": "细黑",
+      "material": "金属浮尘",
+      "motion": "粒子收束成形",
+      "use": "标志揭幕、材料",
+      "avoid": "噪点闪烁",
+      "layout": "前后景尺度对照，固定光向",
+      "transition": "同轴环绕换景",
+      "cost": "高",
+      "level": 3
+    },
+    {
+      "id": "43",
+      "name": "纪实自然",
+      "group": "电影",
+      "art": "land",
+      "colors": [
+        "#1c3536",
+        "#fff2d4",
+        "#d8b474"
+      ],
+      "font": "宋体",
+      "material": "自然侧光",
+      "motion": "跟随主体平稳呼吸",
+      "use": "纪录片、旅行",
+      "avoid": "过度调色",
+      "layout": "三分构图，保留视线空间",
+      "transition": "动作匹配切",
+      "cost": "高",
+      "level": 2
+    },
+    {
+      "id": "44",
+      "name": "史诗叙事",
+      "group": "电影",
+      "art": "horizon",
+      "colors": [
+        "#211c21",
+        "#ffe5bb",
+        "#fe9650"
+      ],
+      "font": "宋体",
+      "material": "体积逆光",
+      "motion": "高空拉远见尺度",
+      "use": "历史、文明",
+      "avoid": "滥用慢动作",
+      "layout": "三分构图，保留视线空间",
+      "transition": "动作匹配切",
+      "cost": "高",
+      "level": 2
+    },
+    {
+      "id": "45",
+      "name": "胶片回忆",
+      "group": "电影",
+      "art": "film",
+      "colors": [
+        "#3a2821",
+        "#ffe9bd",
+        "#d88a58"
+      ],
+      "font": "宋体",
+      "material": "暖色颗粒",
+      "motion": "轻微门抖与叠化",
+      "use": "怀旧、家庭影像",
+      "avoid": "伪时间戳",
+      "layout": "三分构图，保留视线空间",
+      "transition": "动作匹配切",
+      "cost": "高",
+      "level": 2
+    },
+    {
+      "id": "46",
+      "name": "悬疑暗调",
+      "group": "电影",
+      "art": "arch",
+      "colors": [
+        "#11161b",
+        "#d8dfdf",
+        "#7395a9"
+      ],
+      "font": "细黑",
+      "material": "低调侧逆光",
+      "motion": "门框遮挡后揭示",
+      "use": "悬疑、预告片",
+      "avoid": "暗部全黑",
+      "layout": "三分构图，保留视线空间",
+      "transition": "动作匹配切",
+      "cost": "高",
+      "level": 2
+    },
+    {
+      "id": "47",
+      "name": "超现实梦境",
+      "group": "电影",
+      "art": "planet",
+      "colors": [
+        "#352549",
+        "#ffeefa",
+        "#f4a6cb"
+      ],
+      "font": "宋体",
+      "material": "柔雾与月光",
+      "motion": "尺度错位漫游",
+      "use": "诗歌、梦境",
+      "avoid": "空间突变无铺垫",
+      "layout": "三分构图，保留视线空间",
+      "transition": "动作匹配切",
+      "cost": "高",
+      "level": 2
+    },
+    {
+      "id": "48",
+      "name": "城市夜航",
+      "group": "电影",
+      "art": "city",
+      "colors": [
+        "#0e1931",
+        "#f6e4db",
+        "#ff916e"
+      ],
+      "font": "几何",
+      "material": "霓虹倒影",
+      "motion": "窗外横向视差",
+      "use": "城市、夜生活",
+      "avoid": "杂乱灯牌",
+      "layout": "三分构图，保留视线空间",
+      "transition": "动作匹配切",
+      "cost": "高",
+      "level": 2
+    },
+    {
+      "id": "49",
+      "name": "新中式",
+      "group": "东方",
+      "art": "land",
+      "colors": [
+        "#eee8dc",
+        "#24443c",
+        "#b84229"
+      ],
+      "font": "宋体",
+      "material": "宣纸与朱砂",
+      "motion": "借景横移",
+      "use": "文旅、传统品牌",
+      "avoid": "堆砌传统符号",
+      "layout": "偏心布景，以虚衬实",
+      "transition": "借景过门",
+      "cost": "中",
+      "level": 2
+    },
+    {
+      "id": "50",
+      "name": "水墨写意",
+      "group": "东方",
+      "art": "ink",
+      "colors": [
+        "#eeece2",
+        "#242823",
+        "#8c352c"
+      ],
+      "font": "宋体",
+      "material": "湿墨洇染",
+      "motion": "笔触铺开后留白",
+      "use": "山水、诗词",
+      "avoid": "随机黑烟",
+      "layout": "偏心布景，以虚衬实",
+      "transition": "借景过门",
+      "cost": "中",
+      "level": 2
+    },
+    {
+      "id": "51",
+      "name": "敦煌岩彩",
+      "group": "东方",
+      "art": "mandala",
+      "colors": [
+        "#663126",
+        "#ffedbf",
+        "#60c9b9"
+      ],
+      "font": "宋体",
+      "material": "矿物青绿",
+      "motion": "纹样径向舒展",
+      "use": "壁画、非遗",
+      "avoid": "高饱和荧光",
+      "layout": "偏心布景，以虚衬实",
+      "transition": "借景过门",
+      "cost": "中",
+      "level": 2
+    },
+    {
+      "id": "52",
+      "name": "宋代美学",
+      "group": "东方",
+      "art": "sun",
+      "colors": [
+        "#ececde",
+        "#2d4842",
+        "#998750"
+      ],
+      "font": "宋体",
+      "material": "青瓷釉色",
+      "motion": "静置后缓缓推近",
+      "use": "茶文化、瓷器",
+      "avoid": "厚重金边",
+      "layout": "偏心布景，以虚衬实",
+      "transition": "借景过门",
+      "cost": "中",
+      "level": 2
+    },
+    {
+      "id": "53",
+      "name": "国潮海报",
+      "group": "东方",
+      "art": "mandala",
+      "colors": [
+        "#9c211a",
+        "#fff0c6",
+        "#f6bc4a"
+      ],
+      "font": "黑体",
+      "material": "套金纹样",
+      "motion": "纹样随鼓点展开",
+      "use": "节庆、国货",
+      "avoid": "繁纹覆盖产品",
+      "layout": "偏心布景，以虚衬实",
+      "transition": "借景过门",
+      "cost": "中",
+      "level": 2
+    },
+    {
+      "id": "54",
+      "name": "数学可视化",
+      "group": "知识",
+      "art": "curve",
+      "colors": [
+        "#101b2c",
+        "#f2f7fa",
+        "#57dacc"
+      ],
+      "font": "等宽",
+      "material": "细线坐标",
+      "motion": "沿定义域描线",
+      "use": "数学、函数推导",
+      "avoid": "拓扑跳跃",
+      "layout": "主体与注释双区，标签不交叉",
+      "transition": "沿因果路径衔接",
+      "cost": "中",
+      "level": 2
+    },
+    {
+      "id": "55",
+      "name": "医学机制",
+      "group": "知识",
+      "art": "cell",
+      "colors": [
+        "#eff9f8",
+        "#183d51",
+        "#259c97"
+      ],
+      "font": "细黑",
+      "material": "半透明组织",
+      "motion": "分层剖视与路径追踪",
+      "use": "医学、生命科学",
+      "avoid": "虚构结构",
+      "layout": "主体与注释双区，标签不交叉",
+      "transition": "沿因果路径衔接",
+      "cost": "中",
+      "level": 2
+    },
+    {
+      "id": "56",
+      "name": "信息图表",
+      "group": "知识",
+      "art": "chart",
+      "colors": [
+        "#eef2f9",
+        "#15273f",
+        "#2268d1"
+      ],
+      "font": "几何",
+      "material": "浅色分栏",
+      "motion": "按真实数值生长",
+      "use": "数据、年度报告",
+      "avoid": "歪曲坐标轴",
+      "layout": "主体与注释双区，标签不交叉",
+      "transition": "沿因果路径衔接",
+      "cost": "中",
+      "level": 2
+    },
+    {
+      "id": "57",
+      "name": "白板手绘",
+      "group": "知识",
+      "art": "ink",
+      "colors": [
+        "#fffdf5",
+        "#293146",
+        "#317db8"
+      ],
+      "font": "手写",
+      "material": "白板记号笔",
+      "motion": "笔尖逐步带出关系",
+      "use": "课堂、教程",
+      "avoid": "假手遮字",
+      "layout": "主体与注释双区，标签不交叉",
+      "transition": "沿因果路径衔接",
+      "cost": "中",
+      "level": 2
+    },
+    {
+      "id": "58",
+      "name": "算法状态机",
+      "group": "知识",
+      "art": "network",
+      "colors": [
+        "#132333",
+        "#e3efff",
+        "#6ad5ff"
+      ],
+      "font": "等宽",
+      "material": "有向线网",
+      "motion": "按步骤激活节点",
+      "use": "算法、编程课程",
+      "avoid": "跳过中间态",
+      "layout": "主体与注释双区，标签不交叉",
+      "transition": "沿因果路径衔接",
+      "cost": "中",
+      "level": 2
+    },
+    {
+      "id": "59",
+      "name": "低多边形",
+      "group": "游戏",
+      "art": "gem",
+      "colors": [
+        "#14274c",
+        "#dcf5ff",
+        "#64ceda"
+      ],
+      "font": "几何",
+      "material": "硬边多面体",
+      "motion": "分面旋转拼合",
+      "use": "模拟游戏、地形",
+      "avoid": "法线跳变",
+      "layout": "主体轮廓先行，避开界面区",
+      "transition": "方向匹配切",
+      "cost": "高",
+      "level": 4
+    },
+    {
+      "id": "60",
+      "name": "赛璐璐",
+      "group": "游戏",
+      "art": "speed",
+      "colors": [
+        "#233555",
+        "#fff4e3",
+        "#f26562"
+      ],
+      "font": "黑体",
+      "material": "平涂硬阴影",
+      "motion": "关键姿态间加速",
+      "use": "原创角色、冒险",
+      "avoid": "五官漂移",
+      "layout": "主体轮廓先行，避开界面区",
+      "transition": "方向匹配切",
+      "cost": "高",
+      "level": 4
+    },
+    {
+      "id": "61",
+      "name": "复古街机",
+      "group": "游戏",
+      "art": "pixel",
+      "colors": [
+        "#1b0e38",
+        "#ffe7b8",
+        "#fa52a3"
+      ],
+      "font": "等宽",
+      "material": "荧光像素",
+      "motion": "节拍触发计分",
+      "use": "怀旧游戏、挑战",
+      "avoid": "高频闪烁",
+      "layout": "主体轮廓先行，避开界面区",
+      "transition": "方向匹配切",
+      "cost": "高",
+      "level": 4
+    },
+    {
+      "id": "62",
+      "name": "幻想世界",
+      "group": "游戏",
+      "art": "planet",
+      "colors": [
+        "#16293c",
+        "#fffee1",
+        "#8de4ba"
+      ],
+      "font": "宋体",
+      "material": "发光薄雾",
+      "motion": "前景掠过后显远山",
+      "use": "奇幻、探索",
+      "avoid": "滥用粒子",
+      "layout": "主体轮廓先行，避开界面区",
+      "transition": "方向匹配切",
+      "cost": "高",
+      "level": 4
+    },
+    {
+      "id": "63",
+      "name": "故障艺术",
+      "group": "实验",
+      "art": "speed",
+      "colors": [
+        "#0e0e13",
+        "#f1f5f6",
+        "#ff416d"
+      ],
+      "font": "等宽",
+      "material": "色差切片",
+      "motion": "局部短促错位",
+      "use": "数字艺术、电子乐",
+      "avoid": "持续频闪",
+      "layout": "形体节奏主导，保留稳定锚点",
+      "transition": "形态匹配切",
+      "cost": "中",
+      "level": 4
+    },
+    {
+      "id": "64",
+      "name": "生成艺术",
+      "group": "实验",
+      "art": "curve",
+      "colors": [
+        "#121f21",
+        "#eaf6ed",
+        "#aff198"
+      ],
+      "font": "细黑",
+      "material": "等距流线",
+      "motion": "固定种子相位演变",
+      "use": "创意编程、展览",
+      "avoid": "每帧重抽随机数",
+      "layout": "形体节奏主导，保留稳定锚点",
+      "transition": "形态匹配切",
+      "cost": "中",
+      "level": 4
+    },
+    {
+      "id": "65",
+      "name": "流体模拟",
+      "group": "实验",
+      "art": "fluid",
+      "colors": [
+        "#311226",
+        "#ffefdc",
+        "#ff855e"
+      ],
+      "font": "几何",
+      "material": "油彩涡流",
+      "motion": "速度场驱动混色",
+      "use": "艺术片、材料实验",
+      "avoid": "无因果倒流",
+      "layout": "形体节奏主导，保留稳定锚点",
+      "transition": "形态匹配切",
+      "cost": "中",
+      "level": 4
+    },
+    {
+      "id": "66",
+      "name": "运动竞技",
+      "group": "商业",
+      "art": "speed",
+      "colors": [
+        "#13231f",
+        "#f2fff3",
+        "#b5ef31"
+      ],
+      "font": "黑体",
+      "material": "硬光与粒面",
+      "motion": "加速跟拍后定格",
+      "use": "体育、运动装备",
+      "avoid": "运动方向混乱",
+      "layout": "主体占半幅，文案避开轮廓",
+      "transition": "高光匹配切",
+      "cost": "高",
+      "level": 3
+    }
+  ],
+  "scenes": {
+    "综合": [
+      "宣传片 品牌 创意",
+      "10 16 24 43 11"
+    ],
+    "科技": [
+      "人工智能 科技 智能 云端 数字 未来 ai 软件 模型 算力 互联网",
+      "10 16 24 31 28"
+    ],
+    "产品": [
+      "产品 手机 设备 发布会 硬件 官网 app 汽车 美妆 奢侈品 珠宝 电商",
+      "22 23 10 16 25"
+    ],
+    "人文": [
+      "人文 旅行 旅拍 生活 电影 纪录 城市 故事 实拍 剧情",
+      "43 45 48 17 47"
+    ],
+    "文化": [
+      "茶 瓷 中国 传统 非遗 国潮 山水 文旅 博物馆 东方 文化",
+      "49 52 50 51 53"
+    ],
+    "知识": [
+      "科普 算法 数学 医学 数据 信息图 函数 教学 教程 解释 教育 报告",
+      "56 54 03 55 57"
+    ],
+    "设计": [
+      "设计 极简 海报 瑞士 建筑 美术 艺术 展览 时尚 字体",
+      "16 11 34 21 64"
+    ],
+    "游戏": [
+      "游戏 像素 街机 幻想 动漫 冒险 电竞",
+      "13 62 60 59 08"
+    ],
+    "活力": [
+      "运动 体育 音乐节 赛事 街头 娱乐 快剪 潮玩",
+      "66 35 12 37 15"
+    ]
+  },
+  "options": {
+    "mode": [
+      "智能引导",
+      "全自动",
+      "导演",
+      "专业自定义"
+    ],
+    "camera": [
+      "自动编排",
+      "平稳电影",
+      "发布会特写",
+      "FPV 穿越",
+      "广告快剪",
+      "三维自由运镜"
+    ],
+    "palette": [
+      "跟随风格",
+      "黑白极简",
+      "深空蓝紫",
+      "银白金属",
+      "暖色胶片",
+      "透明玻璃",
+      "品牌配色"
+    ],
+    "sound": [
+      "根据内容决定",
+      "纯视觉无声",
+      "轻音乐与环境音",
+      "电影配乐与音效",
+      "节奏卡点",
+      "旁白与配乐",
+      "按已有音频设计"
+    ],
+    "level": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "topic": "人工智能改变未来"
+};
+function direct(cfg){
+  const {styles,scenes,options,topic}=cfg;
+  const lower=topic.toLowerCase(),has=s=>lower.includes(s.toLowerCase());
+  const score=tag=>tag.split(' ').reduce((n,w)=>n+(w==='ai'||w==='app'?new RegExp('\\b'+w+'\\b').test(lower):has(w)?Math.min(w.length,3):0),0);
+  const ranked=Object.keys(scenes).filter(k=>k!=='综合').sort((a,b)=>score(scenes[b][0])-score(scenes[a][0]));
+  const scene=cfg.scene||(score(scenes[ranked[0]][0])?ranked[0]:'综合');
+  const pref={...cfg.profiles?.['全局'],...cfg.profiles?.[scene]};
+  const negatives=new Set();
+  const explicit=styles.filter(s=>{
+    if(!has(s.name))return false;
+    if(/(不要|避免|排除|不想用|不用)\s*$/.test(lower.slice(0,lower.indexOf(s.name)))){negatives.add(s.id);return false}
+    return true
+  }).map(s=>s.id);
+  for(const [key,id] of Object.entries({'瑞士':'16','苹果式':'22','黑金':'23','水墨':'50','激光':'28','极光':'10','科技感':'10','医学':'55','算法':'58','数学':'54','数据':'56','汽车':'25','美妆':'27','珠宝':'26','运动':'66','像素':'13','茶文化':'52'})){
+    if(has(key)&&!explicit.includes(id)&&!negatives.has(id)&&!pref.avoid?.includes(id))explicit.push(id);
+  }
+  const priorities=scenes[scene][1].split(' ');
+  const used=explicit.slice(0,2);
+  const queue=[...used,pref.style,...priorities,...styles.map(s=>s.id)];
+  const ids=cfg.picks?.length?cfg.picks:[...new Set(queue.filter(i=>i&&!negatives.has(i)&&(used.includes(i)||!pref.avoid?.includes(i))))].slice(0,cfg.count||3);
+  if(!ids.length)throw Error('当前范围排除了全部风格，请调整偏好。');
+  const chosen=styles.find(s=>s.id===ids[0]);
+  const level=Number(lower.match(/\bl([1-5])\b/)?.[1]||lower.match(/l([1-5])/i)?.[1])||pref.level||chosen.level;
+  const useMix=!explicit.length&&!cfg.picks?.length;
+  const selection={style:chosen.id,layout:useMix&&!negatives.has(pref.layout)&&!pref.avoid?.includes(pref.layout)&&pref.layout||chosen.id,material:useMix&&!negatives.has(pref.material)&&!pref.avoid?.includes(pref.material)&&pref.material||chosen.id,
+    level,mode:cfg.mode||pref.mode||options.mode[0],palette:pref.palette||options.palette[0],
+    brand:pref.brand||'#3568ee',sound:/无声|静音/.test(topic)?options.sound[1]:pref.sound||options.sound[0],
+    camera:pref.camera||options.camera[0]};
+  return {scene,ids,selection};
+}
+if(typeof module!=='undefined'&&module.exports){
+  const fs=require('node:fs');
+  process.stdout.write(JSON.stringify(direct(JSON.parse(fs.readFileSync(0,'utf8')))));
+}
+
+const fonts={宋体:'Georgia,"STSong","SimSun",serif',手写:'"KaiTi",cursive',等宽:'Consolas,"Microsoft YaHei",monospace',圆体:'"Trebuchet MS","Microsoft YaHei",sans-serif',几何:'Arial,"Microsoft YaHei",sans-serif',黑体:'Arial,"Microsoft YaHei",sans-serif',细黑:'Arial,"Microsoft YaHei",sans-serif'};
+const tones=[null,['#151515','#ffffff','#b0b0b0'],['#111337','#ffffff','#998aff'],['#e7eaef','#212837','#617693'],['#42281d','#ffebcf','#ff9961'],['#d9f1ff','#101e47','#3c68dc']];
+function colors(s,p){
+  if(!p)return s.colors;
+  if(p.palette==='品牌配色')return [s.colors[0],s.colors[1],p.brand];
+  return tones[data.options.palette.indexOf(p.palette)]||s.colors;
+}
+function frame(canvas,s,topic,t,p){
+  const C=canvas.getContext('2d'),w=canvas.width/800,h=canvas.height/450;
+  C.setTransform(w,0,0,h,0,0);
+  const base=p?by(p.layout):s, art=p?by(p.material):s;
+  const [bg,ink,a]=colors(s,p), k=art.art, tau=Math.PI*2,level=p?.level||s.level,
+    r=t*tau,z=Math.sin(r),u=Math.cos(r),amp=[0,.16,.42,.72,1,1.34][level],
+    q=(1-u)*.5, j=+s.id, x=565+amp*z*22,y=220+amp*u*13;
+  function rect(x,y,w,h,c){C.fillStyle=c;C.fillRect(x,y,w,h)}
+  function dot(x,y,r,c){C.beginPath();C.arc(x,y,r,0,tau);C.fillStyle=c;C.fill()}
+  function path(points,c,l=0){C.beginPath();for(const [x,y] of points)C.lineTo(x,y);
+    if(l){C.strokeStyle=c;C.lineWidth=l;C.stroke()}else{C.closePath();C.fillStyle=c;C.fill()}}
+  function grad(x,y,X,Y,...cols){const g=C.createLinearGradient(x,y,X,Y);cols.forEach((c,i)=>g.addColorStop(i/(cols.length-1),c));return g}
+  function glow(x,y,R,c){let g=C.createRadialGradient(x,y,0,x,y,R);g.addColorStop(0,c);g.addColorStop(1,c.slice(0,7)+'00');rect(x-R,y-R,R*2,R*2,g)}
+  function ring(x,y,R,c,l=1,start=0,end=tau,ratio=1,rot=0){C.beginPath();C.ellipse(x,y,R,R*ratio,rot,start,end);C.lineWidth=l;C.strokeStyle=c;C.stroke()}
+  function text(txt,x,y,size,c,font='黑体',weight=700,max=740){C.fillStyle=c;C.font=weight+' '+size+'px '+fonts[font];C.fillText(txt,x,y,max)}
+  const seed=n=>{const a=Math.sin(n*182+j*14)*32802;return a-Math.floor(a)};
+  rect(0,0,800,450,bg);
+  if(base.art==='swiss'){
+    for(let i=0;i<10;i++)rect(40+i*80,34,1,378,ink+'22');
+    rect(40,90,720,2,ink);rect(40,376,720,2,ink);
+    text(base.id,40,352,140,ink,'黑体',800);text('/ CH',216,350,24,ink,'等宽');
+  }
+  C.save();
+  const cam=p?.camera||'自动编排';
+  const scale=1+q*amp*({'FPV 穿越':.35,'发布会特写':.21,'平稳电影':.06,'三维自由运镜':.16,'广告快剪':.08}[cam]||.09);
+  C.translate(560+(cam==='广告快剪'?Math.floor(q*3)*18:0),225);
+  C.scale(scale,scale);C.rotate(cam==='三维自由运镜'?z*.26:0);C.translate(-560,-225);
+  if(k==='glass'){
+    glow(x+120,y-170,375,'#4f70ff');glow(x-20,y+80,310,'#8753ff');glow(x+100,y+115,240,a);
+    for(let i=0;i<6;i++){
+      C.save();C.translate(x-105+i*40+z*i*amp*4,y-i*9);C.rotate(-.48+.07*i+z*.13*amp);
+      C.beginPath();C.roundRect(-85,-137,175,274,33);
+      C.fillStyle=grad(-80,-120,60,130,'#ffffff99','#ffffff08',a+'55','#ffffff36');C.fill();
+      C.strokeStyle=grad(-80,-130,80,130,'#ffffffee','#ffffff11',a);C.lineWidth=2;C.stroke();C.restore();
+    }
+  }else if(k==='swiss'){
+    dot(601+z*30*amp,233,126,a);
+    C.save();C.translate(594,222);C.rotate(-.68+z*.4*amp);rect(-18,-181,36,362,ink);C.restore();
+  }else if(['horizon','planet','retro','land','film','city'].includes(k)){
+    const H=263+z*amp*14;
+    glow(x,H-40,315,a+'99');
+    if(k==='horizon'||k==='planet'){
+      for(let i=0;i<120;i++)dot(seed(i)*800,seed(i+600)*270,seed(i+30)*1.3,ink+'99');
+      if(k==='planet'){dot(x,y-65,105,a);dot(x-16,y-75,98,bg);ring(x,y-65,149,ink,2,0,tau,.12,-.3)}
+      else{glow(x,H,175,a);glow(x,H,83,'#ffffff');rect(44,H-3,755,4,grad(44,0,800,0,bg,a,'#ffffff',bg));}
+      dot(510,2240+H,2240,bg);
+      ring(510,2240+H,2240,ink,2);
+      for(let i=0;i<13;i++)ring(510,2240+H,2233-i*5,a+'22',1);
+    }else if(k==='retro'){
+      dot(x,188,113,grad(0,80,0,290,'#fff089',a));
+      for(let i=0;i<12;i++)rect(x-122,146+i*13,244,i*.85,bg);
+      rect(0,H,800,230,bg);
+      for(let i=-14;i<15;i++)path([[x,H],[x+i*122,460]],a+'aa',1.5);
+      for(let i=0;i<12;i++)rect(0,H+Math.pow((i+t)/12,3)*200,800,1.5,a);
+    }else{
+      dot(x,156,68,a);
+      for(let n=0;n<5;n++){
+        let pts=[[-20,470]];
+        for(let i=-2;i<46;i++){
+          const X=i*20+n*z*amp*7,Y=210+n*44-Math.cos(i*.22+n*4)*49-seed(i+4*n)*(k==='city'?130:25);
+          if(k==='city'){rect(X,Y,20,480,bg);rect(X+5,Y+6,3,8,a);rect(X+10,Y+24,4,4,a+'88')}
+          else pts.push([X,Y]);
+        }
+        if(k!=='city')path([...pts,[880,470]],bg+['79','99','bb','cc','ff'][n]);
+      }
+      if(k==='film')for(let i=0;i<21;i++){rect(i*40,10,23,12,ink+'55');rect(i*40,428,23,12,ink+'55')}
+    }
+  }else if(['technical','hud','mandala','tunnel'].includes(k)){
+    if(k!=='mandala')for(let i=0;i<25;i++){rect(i*36,0,1,460,ink+'16');rect(0,i*36,800,1,ink+'16')}
+    if(k==='tunnel'){
+      for(let i=0;i<17;i++){const R=14+Math.pow((i+t)/17,3)*510;C.save();C.translate(x,y);C.rotate(z*.2+i*.1);C.strokeStyle=a;C.lineWidth=1+R/100;C.strokeRect(-R,-R,R*2,R*2);C.restore()}
+    }else if(k==='mandala'){
+      for(let i=0;i<24;i++)ring(x,y,162,i%2===0?a:ink,3,0,tau,.27,i*tau/24+z*amp*.4);
+      dot(x,y,61,bg);ring(x,y,55,ink,4);dot(x,y,28,a)
+    }else{
+      for(let i=0;i<7;i++){let f=r*(i%2?-1:1)+i;ring(x,y,45+i*19,i%2?a:ink,i%3===1?5:1,f,f+Math.PI*(1+i/8))}
+      for(let i=0;i<72;i++){let b=i*tau/72;dot(x+Math.sin(b)*176,y+Math.cos(b)*176,i%6?1:4,a)}
+      path([[x-205,y],[x+205,y]],a,1);path([[x,y-195],[x,y+195]],a,1);dot(x,y,7,a);
+      if(k==='technical')for(let n=-2;n<=2;n++){rect(x+n*14-5,y-62,10,124*.9,ink)}
+    }
+  }else if(k==='cube'||k==='pixel'||k==='chart'){
+    if(k==='pixel'){
+      for(let i=0;i<12;i++)for(let l=0;l<12;l++)if(seed(i+Math.min(l,11-l)*38)>.45)rect(427+l*26,72+i*26+Math.round(z*amp)*23,25,25,(i+l)%5?a:ink);
+    }else if(k==='chart'){
+      for(let i=0;i<8;i++){let f=(i*.09+.15)*302*(.85+amp*.14*Math.sin(i+r));rect(393+i*44,375-f,31,f,i===7?a:ink+'bb')}
+    }else{
+      for(let i=0;i<3;i++)for(let l=0;l<3;l++){
+        let X=562+(i-l)*65,Y=119+(i+l)*36+amp*Math.sin((i+l)*2+r)*34;
+        path([[X-63,Y],[X,Y-35],[X+63,Y],[X,Y+35]],ink);
+        path([[X-63,Y],[X,Y+35],[X,Y+93],[X-63,Y+58]],a);
+        path([[X+63,Y],[X,Y+35],[X,Y+93],[X+63,Y+58]],grad(X,Y,X+55,Y+55,bg,a))
+      }
+    }
+  }else if(['orb','torus','product','gem','laser'].includes(k)){
+    if(k==='product'){
+      C.save();C.translate(x,y);C.rotate(.33+z*amp*.26);
+      for(let i=0;i<2;i++){
+        C.beginPath();C.roundRect(-125+88*i,-130-i*28,166,268,32);C.fillStyle=grad(-135,0,128,0,a,ink,'#fcfcff',a,ink);C.fill();
+        C.strokeStyle=bg;C.lineWidth=3;C.stroke();dot(-88+i*88,-85-i*28,18,ink);ring(-88+i*88,-85-i*28,21,'#fafafa',2)
+      }C.restore()
+    }else if(k==='gem'||k==='laser'){
+      const N=k==='gem'?9:3;glow(x,y,183,a+'4a');
+      for(let i=0;i<N;i++){
+        const point=m=>[x+Math.sin(tau*m/N+amp*z*.38)*177,y-Math.cos(tau*m/N+amp*z*.38)*177];
+        const [X,Y]=point(i);
+        path([[x,y+19],point(i),point(i+1)],grad(X,Y,x,y+20,i%2?a:ink,bg,a+'66'));
+        path([point(i),point(i+1)],a,2);
+      }
+      if(k==='laser'){path([[280,290],[x,y]],ink,3);for(let i=-2;i<=2;i++)path([[x,y],[835,y+i*53]],[a,'#f276ff',ink,'#ffe174',a][i+2],3)}
+    }else if(k==='torus'){
+      for(let i=0;i<80;i++)ring(x,y,156,grad(430,y,720,y,ink,bg,a,ink),2.6,0,tau,.28+q*.28,i*.034+z);
+    }else{
+      for(let i=0;i<3;i++){
+        let X=x+Math.cos(r+i*2)*93,Y=y+Math.sin(r+i*2)*84,R=[45,85,125][i];
+        let g=C.createRadialGradient(X-R*.4,Y-R*.5,1,X,Y,R);
+        g.addColorStop(0,'#ffffff');g.addColorStop(.63,a);g.addColorStop(1,ink);
+        dot(X,Y,R,g)
+      }
+    }
+  }else if(['ink','curve','fluid','speed'].includes(k)){
+    let n=k==='speed'?41:k==='ink'?13:32;
+    for(let i=0;i<n;i++){
+      let pts=[];
+      for(let l=0;l<=125;l++){
+        let X=320+l*4,b=l/16+r+i*.056;
+        let Y=225+Math.sin(b)*(k==='curve'?118:83)+Math.sin(l/10-r)*34+(i-n/2)*(k==='ink'?7:4);
+        if(k==='speed')Y=90+i*10-l*1.15;
+        if(k==='ink')Y+=seed(l+i+Math.floor(t*12))*7;
+        pts.push([X,Y])
+      }
+      if(k==='speed')pts=pts.slice(Math.floor(seed(i)*58+20*z)+21);
+      path(pts,grad(300,0,790,0,bg,i%3?a:ink,a),k==='speed'?seed(i)*12:k==='fluid'?5:1.8);
+    }
+  }else if(k==='network'||k==='cell'){
+    const pts=[];
+    for(let i=0;i<(k==='cell'?15:70);i++){
+      let b=i*2.4+.32*z*amp,R=166*Math.sqrt(i/(k==='cell'?15:70));
+      let X=x+R*Math.sin(b),Y=y+Math.cos(b)*R;
+      if(k==='cell'){dot(X,Y,35,a+'44');ring(X,Y,34,a,2);dot(X,Y,12,ink+'88')}
+      else{for(let [A,B] of pts)if(Math.hypot(X-A,Y-B)<67)path([[X,Y],[A,B]],a+'70',1.3);
+        dot(X,Y,3+2*Math.sin(i+r),i%5?a:ink);pts.push([X,Y])}
+    }
+  }else if(k==='arch'||k==='sun'){
+    dot(x,y-28,128,a);rect(x-128,y-28,256,299,k==='arch'?a:bg);
+    for(let i=0;i<9;i++)ring(x,y-28,132+i*6,ink+'85',1,Math.PI,2*Math.PI);
+    for(let n=0;n<7;n++)rect(x-180+n*54,252+n*13,127,2,ink)
+  }else if(k==='letters'){
+    C.save();C.translate(388,135+26*z);C.rotate(-.18);
+    for(let i=0;i<3;i++)text(['TYPE','MOVE','FORM'][i],0,141*i,144,i===1?a:ink,'黑体',900,410);C.restore();
+  }else{
+    C.save();C.translate(x,y);C.rotate(z*.34*amp);
+    if(k==='confetti'||k==='sticker'){
+      let pts=Array.from({length:30},(_,i)=>[Math.sin(i*tau/30)*(i%2?114:172),Math.cos(i*tau/30)*(i%2?114:172)]);
+      path(pts,ink);C.scale(.9,.9);path(pts,a);text('!',-26,66,186,ink);
+      for(let i=0;i<18;i++)dot(Math.sin(i)*196,Math.cos(i)*179,i%3+3,ink);
+    }else{
+      rect(-150,-150,157,311,ink);dot(16,-15,151,a);rect(-153,0,160,160,a);
+      if(k==='paper')for(let i=0;i<20;i++)rect(-118,i*9-100,seed(i)*147+60,4,bg);
+      else{dot(-73,76,51,bg);rect(7,0,153,160,ink)}
+    }C.restore()
+  }
+  C.restore();
+  const title=Array.from(topic||'未命名');
+  const lines=title.length<=6?[title.join('')]:[title.slice(0,Math.min(6,Math.ceil(title.length/2))).join(''),title.slice(Math.min(6,Math.ceil(title.length/2)),12).join('')+(title.length>12?'…':'')];
+  let titleY=base.art==='swiss'?156:lines.length===2?186:225;
+  if(['land','film','city','horizon','planet','retro','speed','laser','letters','tunnel'].includes(k))rect(0,0,470,450,grad(0,0,470,0,bg+'99',bg+'00'));
+  if(base.art==='swiss'&&k!=='swiss'){
+    rect(35,35,355,346,bg+'e5');
+    for(let i=0;i<5;i++)rect(40+i*80,36,1,358,ink+'35');
+    rect(40,90,344,2,ink);rect(40,376,344,2,ink);
+    text(base.id,40,352,140,ink,'黑体',800);text('/ CH',216,350,24,ink,'等宽');
+  }
+  if(base.group==='知识'){
+    rect(29,112,352,174,bg+'ee');rect(29,112,4,174,a);
+    text('FIG. '+base.id+'   /   INDEX',48,143,16,ink,'等宽',500)
+    titleY=lines.length===2?205:230;
+  }
+  if(base.group==='电影'||base.group==='东方'){
+    titleY=lines.length===2?173:218;
+    rect(42,100,33,4,a)
+  }
+  text('VM   /   '+s.id,39,58,18,ink,'等宽',500);
+  text('04 S',699,58,18,ink,'等宽',500);
+  const weight=['细黑','宋体','手写'].includes(base.font)?400:800;
+  lines.forEach((line,i)=>text(line,(base.group==='知识'?48:37)+amp*(i+1)*q*6,titleY+i*63,base.group==='东方'?48:55,ink,base.font,weight,base.art==='swiss'?346:322));
+  if(base.art!=='swiss'){
+    rect(41,286,48+amp*q*62,4,a);text('MOTION   STUDY',40,329,16,ink,'等宽',500);
+  }
+  rect(40,402,720,1,ink+'44');rect(40,401,720*t,3,a);
+}
+
+'use strict';
+const $=id=>document.getElementById(id),by=id=>data.styles.find(s=>s.id===id);
+const ids=['layout','material','level','camera','palette','brand','sound','mode'];
+const labels={style:'主风格',layout:'排版',material:'材质',level:'动效等级',camera:'运镜',palette:'配色',sound:'声音',brand:'品牌色',mode:'模式',avoid:'排除风格'};
+const levelNames=['','L1 · 极度克制','L2 · 高级简约','L3 · 商业宣传','L4 · 高能动态','L5 · 极致视觉'];
+const scenes=Object.keys(data.scenes);
+const modeText=['先对比方向，一次选定还没确定的内容。','由 AI 选定方向并继续制作，可随时调整。','先确认风格，再分阶段审分镜、样片和成片。','在下方填写字体、时间曲线和渲染参数。'];
+function addOption(el,id,label=id){el.add(new Option(label,id))}
+function node(tag,cls,content){const el=document.createElement(tag);el.className=cls;el.textContent=content||'';return el}
+function name(id){return id+' '+by(id).name}
+function field(k,v){
+  if(['style','layout','material'].includes(k))return name(v);
+  if(k==='avoid')return v.map(name).join('、')||'无';
+  return k==='level'?levelNames[v]:v;
+}
+for(const [key,values] of Object.entries(data.options))values.forEach(v=>addOption($(key),v,key==='level'?levelNames[v]:v));
+addOption($('scene'),'','自动识别场景');
+scenes.forEach(v=>addOption($('scene'),v));
+['全局',...scenes].forEach(v=>addOption($('scope'),v));
+['全部类别',...new Set(data.styles.map(s=>s.group))].forEach(v=>addOption($('category'),v));
+for(const key of ['layout','material'])data.styles.forEach(v=>addOption($(key),v.id,name(v.id)));
+document.querySelectorAll('.close').forEach(b=>b.onclick=()=>b.closest('dialog').close());
+let brief=data.topic, plan, choice, db={revision:0,profiles:{}},connected=false,last=0;
+let playing=!matchMedia('(prefers-reduced-motion: reduce)').matches,hold=!playing,stageTime=.23,views=[],exportPlan;
+const auth=location.hash.slice(1)||history.state?.vm;
+if(data.live)history.replaceState({vm:auth},'',location.pathname);
+const popup=(s)=>{$('toast').textContent=s;$('toast').hidden=false;clearTimeout(popup.t);popup.t=setTimeout(()=>$('toast').hidden=true,3500)};
+function values(){
+  const vals={style:choice};
+  for(const id of ids)vals[id]=id==='level'?+$('level').value:$(id).value;
+  if(vals.palette!=='品牌配色')delete vals.brand;
+  return vals;
+}
+function update(){
+  $('hint').textContent=modeText[data.options.mode.indexOf($('mode').value)];
+  $('pro').hidden=$('mode').value!=='专业自定义';
+  $('brandLabel').hidden=$('palette').value!=='品牌配色';
+  $('mixTitle').textContent='本片设置  ·  '+by(choice).name;
+  $('inspectBtn').textContent=$('layout').value!==choice||$('material').value!==choice?'预览混搭效果 ↗':'查看大图与关键帧 ↗';
+}
+let manualMode=false;
+ids.forEach(id=>$(id).onchange=()=>{if(id==='mode')manualMode=true;update()});
+function assign(p){
+  for(const id of ids)if(p[id]!==undefined)$(id).value=p[id];
+  update();
+}
+function select(id){
+  choice=id;
+  const pref={...db.profiles['全局'],...db.profiles[plan.scene]};
+  assign({layout:id,material:id,level:pref.level||by(id).level});
+  for(const v of views){
+    const on=v.s.id===id;
+    v.box.classList.toggle('selected',on);
+    v.btn.textContent=on?'✓  已选 · 查看预览':'选用这个方向';
+    v.btn.setAttribute('aria-pressed',on);
+  }
+}
+function drawCards(){
+  const container=$('cards'); container.replaceChildren();views=[];
+  $('heading').textContent=plan.scene+'  /  同题试片';
+  plan.ids.forEach((id,i)=>{
+    const s=by(id),box=node('article','card'),cv=node('canvas',''),body=node('div','body');
+    cv.width=800;cv.height=450;cv.setAttribute('aria-label',s.name+'动态示意');
+    const header=node('div','row'),h=node('h3','',s.name);
+    h.prepend(node('span','num',String.fromCharCode(65+i)));
+    header.append(h,node('span','tag',i===0?'首选':s.group));
+    const sw=node('div','swatch');
+    for(const c of s.colors){const b=node('i','');b.style.background=c;b.title=c;sw.append(b)}
+    sw.append(node('small','',s.font+' · '+s.material));
+    const detail=node('p','',s.motion+'，适合'+s.use+'。');
+    const cost=node('div','label');
+    for(let text of ['建议 L'+s.level,'制作量'+s.cost,'风格 '+s.id])cost.append(node('span','',text));
+    const btn=node('button','choose','选用这个方向');
+    box.onclick=()=>{if(id===choice)inspect();else select(id)};
+    body.append(header,sw,detail,cost,btn);box.append(cv,body);container.append(box);
+    views.push({s,cv,box,btn});frame(cv,s,brief,.24)
+  });
+}
+function apply(next){
+  plan=next;drawCards();select(plan.selection.style);assign(plan.selection);
+}
+function recommend(keepMode=true){
+  if(!$('topic').value.trim())return popup('请先输入片名或主题');
+  brief=$('topic').value.trim();
+  try{apply(direct({...data,topic:brief,scene:$('scene').value,profiles:db.profiles,mode:keepMode&&manualMode?$('mode').value:data.mode,count:+$('count').value,picks:null}))}
+  catch(e){popup(e.message)}
+}
+$('brief').onsubmit=e=>{e.preventDefault();recommend()};
+$('reset').onclick=()=>{select(choice);$('palette').value='跟随风格';$('camera').value='自动编排';update()};
+function gallery(){
+  const key=$('filter').value.trim().toLowerCase(),group=$('category').value;
+  $('gallery').replaceChildren();
+  for(const s of data.styles){
+    if(group!=='全部类别'&&group!==s.group||![s.name,s.id,s.use,s.material,s.group].some(v=>v.toLowerCase().includes(key)))continue;
+    const b=node('button',''),c=node('canvas','');c.width=400;c.height=225;
+    frame(c,s,brief,.21);b.append(c,node('b','',name(s.id)));
+    b.onclick=()=>{
+      if(!plan.ids.includes(s.id)){
+        if(plan.ids.length>=5)plan.ids.pop();
+        plan.ids.push(s.id);drawCards()
+      }
+      select(s.id);$('browse').close();inspect()
+    };$('gallery').append(b)
+  }
+  if(!$('gallery').children.length)$('gallery').textContent='未找到匹配的风格';
+}
+$('library').onclick=()=>{gallery();$('browse').showModal()};
+$('category').onchange=gallery;$('filter').oninput=gallery;
+function details(p){
+  const l=by(p.layout),m=by(p.material),s=by(p.style);
+  return ['版式与字体 · '+l.layout+'，'+l.font,'材质与运动 · '+m.material+'，'+m.motion,
+    '颜色 · '+colors(s,p).join(' / '),'转场 · '+m.transition+'，避免'+m.avoid+'。','适用 · '+s.use+'，预计制作量'+s.cost+'。'].join('\n')
+}
+function inspect(){
+  const p=values();$('look').textContent=by(choice).name+' · '+levelNames[p.level];
+  $('explain').textContent=details(p);$('inspect').showModal();showStage();
+}
+$('inspectBtn').onclick=inspect;
+function showStage(){
+  $('scrub').value=Math.floor(stageTime*4000);
+  frame($('stage'),by(choice),brief,stageTime,values());
+  $('hold').textContent=hold?'播放':'定格'
+}
+$('scrub').oninput=()=>{hold=true;stageTime=+$('scrub').value/4000;showStage()};
+$('hold').onclick=()=>{hold=!hold;showStage()};
+function playState(){$('pause').textContent=playing?'暂停预览':'播放预览'}
+$('pause').onclick=()=>{playing=!playing;hold=!playing;playState()};
+function animate(ms){
+  if(ms-last>40){
+    const dt=Math.min(ms-last,120)/4000;last=ms;
+    if($('inspect').open){if(!hold){stageTime=(stageTime+dt)%1;showStage()}}
+    else if(playing&&!document.querySelector('dialog[open]'))for(const v of views)frame(v.cv,v.s,brief,(ms%4000)/4000);
+  }
+  requestAnimationFrame(animate)
+}
+function download(url,filename){const a=node('a','');a.href=url;a.download=filename;a.click()}
+$('still').onclick=()=>download($('stage').toDataURL(),'vm-'+choice+'-frame.png');
+$('confirmPlan').onclick=()=>{
+  if(brief!==$('topic').value.trim())return popup('主题已更改，请先点「推荐风格」刷新试片');
+  const p=values();
+  const summary=['本片《'+brief+'》','场景 · '+plan.scene+'    画幅 · '+$('ratio').value+'    帧率 · '+$('fps').value,
+    ...Object.entries(p).map(([k,v])=>labels[k]+' · '+field(k,v)),details(p)];
+  if(!$('pro').hidden)summary.push('本片参数 · '+$('custom').value);
+  $('summary').value=summary.join('\n');
+  exportPlan={version:2,topic:brief,scene:plan.scene,ratio:$('ratio').value,fps:$('fps').value,selection:p,summary:$('summary').value};
+  $('copyMsg').textContent='';$('plan').showModal()
+};
+$('copy').onclick=async()=>{
+  try{await navigator.clipboard.writeText($('summary').value);$('copyMsg').textContent='已复制本片方案'}
+  catch{$('summary').select();$('copyMsg').textContent='按 Ctrl+C 复制已选中的方案'}
+};
+$('export').onclick=()=>download('data:application/json;charset=utf-8,'+encodeURIComponent(JSON.stringify(exportPlan,null,2)),'video-master-plan.json');
+async function api(body){
+  const res=await fetch('/prefs',{method:'POST',headers:{'Content-Type':'application/json','X-VM-Key':auth},body:JSON.stringify(body)});
+  if(res.status===403)throw Error('请通过 D 盘启动器重新打开选片室');
+  const state=await res.json();if(!res.ok)throw Error(state.error);
+  db=state;connected=true;
+}
+function memory(){
+  const current=db.profiles[$('scope').value]||{};
+  $('existing').textContent=Object.entries(current).map(([k,v])=>labels[k]+' · '+field(k,v)).join('\n')||'此范围还没有长期偏好。';
+  $('restore').disabled=$('forget').disabled=!Object.keys(current).length;
+  $('checks').replaceChildren();$('avoid').value=(current.avoid||[]).join(',');
+  for(const [k,v] of [...Object.entries(values()),['avoid',[]]]){
+    const l=node('label',''),c=node('input','');c.type='checkbox';c.value=k;
+    c.checked=['style','level'].includes(k);l.append(c,node('span','',labels[k]+(k==='avoid'?'':' · '+field(k,v))));
+    $('checks').append(l)
+  }
+}
+$('remember').onclick=async()=>{
+  $('memMsg').textContent='';$('scope').value=plan.scene;
+  if(data.live)try{await api({action:'show'})}catch(e){connected=false;$('memMsg').textContent=e.message}
+  $('privacy').textContent=connected?'保存在本机，当前项目优先，场景偏好其次，全局偏好最后。请先选择保存范围。':'当前页面不能直接写入偏好。请双击 Video Master 2.0.cmd 打开本机选片室，或把本片方案交给 AI，明确说明想长期保存的字段和场景。';
+  $('memFields').hidden=!connected;memory();$('memory').showModal();
+};
+$('scope').onchange=()=>{memory();$('memMsg').textContent=''};
+$('avoid').oninput=()=>{$('checks').querySelector('[value="avoid"]').checked=true};
+$('restore').onclick=()=>{
+  let p=db.profiles[$('scope').value];if(p.style){
+    if(!plan.ids.includes(p.style)){if(plan.ids.length>=5)plan.ids.pop();plan.ids.push(p.style);drawCards()}
+    select(p.style)
+  }
+  assign(p);$('memory').close();
+};
+async function save(action){
+  const scope=$('scope').value,vals=values(),obj={};
+  if(action==='set'){
+    for(const el of $('checks').querySelectorAll('input:checked')){
+      const k=el.value;obj[k]=k==='avoid'?$('avoid').value.split(/[,，\s]+/).filter(Boolean).map(n=>n.padStart(2,'0')):vals[k];
+    }
+    if(!Object.keys(obj).length){$('memMsg').textContent='请至少选择一项';return}
+  }
+  if(!confirm((action==='clear'?'清空此范围的全部长期偏好':'长期保存所选偏好')+'（'+scope+'）？'))return;
+  try{
+    await api({action,values:obj,scope,revision:db.revision,confirm:true});memory();
+    $('memMsg').textContent=action==='clear'?'此范围已清空':'已保存到本机。下次推荐时生效。'
+  }catch(e){$('memMsg').textContent=e.message}
+}
+$('save').onclick=()=>save('set');$('forget').onclick=()=>save('clear');
+async function start(){
+  $('topic').value=brief;$('scene').value=data.scene||'';$('count').value=data.initial?.ids.length||data.count||3;
+  if(data.live)try{await api({action:'show'})}catch(e){popup('无法读取长期偏好，请重新启动本机选片室')}
+  $('state').textContent=connected?'本机 · 偏好已连接':'离线选片页';
+  if(data.initial)apply(data.initial);else recommend(false);
+  playState();requestAnimationFrame(animate)
+}
+start();
+
+</script></body></html>

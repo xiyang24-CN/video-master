@@ -1,0 +1,5 @@
+name: "motion-design"
+title: "Motion Design 动效原则"
+description: "迪士尼12法则+timing/easing/编排（LottieFiles，MIT）；代码动画与MG转场定节奏，配合motion-prompt编号使用。"
+category: "Work and knowledge"
+include_in_prompt: true

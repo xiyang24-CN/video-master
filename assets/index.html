@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=960,height=540">
+<script src="assets/gsap.min.js"></script>
+<style>
+*{box-sizing:border-box;margin:0}
+body,#root{width:960px;height:540px;overflow:hidden;background:#112324;color:#fff6dc}
+#plate{position:absolute;inset:0;font:600 14px Arial,sans-serif;letter-spacing:2px}
+svg{position:absolute;inset:0}
+h1{position:absolute;left:53px;top:178px;font:700 95px/1 Arial;letter-spacing:-6px}
+p{position:absolute;left:58px;top:296px;font:600 22px "Microsoft YaHei",sans-serif;letter-spacing:7px}
+header,footer{position:absolute;left:58px;right:58px;display:flex;justify-content:space-between}
+header{top:38px}footer{bottom:36px;color:#b9ccc2;font-size:12px}
+em{font-style:normal;color:#ff935f}
+</style></head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="4" data-width="960" data-height="540">
+<div id="plate">
+<svg viewBox="0 0 960 540" fill="none" aria-hidden="true">
+<path d="M58 71H902M58 465H902M418 270H902M651 80V455" stroke="#345255"/>
+<g transform="translate(651 270)">
+<g stroke="#628980"><circle r="167" stroke-dasharray="2 6"/><circle r="132"/><circle r="96"/></g>
+<g id="orbit"><circle r="132" stroke="#e6eec7" stroke-width="3" stroke-dasharray="148 682"/><circle cx="58" cy="118.6" r="16" fill="#f7f6d3"/></g>
+<g id="moon"><circle cy="-167" r="8" fill="#ff935f"/><circle cy="167" r="5" fill="#b6e2cd"/></g>
+<circle id="core" r="63" fill="#ff7949"/><circle r="42" fill="#ffac62"/><circle r="17" fill="#fff1be"/>
+</g></svg>
+<header><span><em>●</em>　VIDEO MASTER</span><span>STUDY　/　01</span></header>
+<h1>ORBIT</h1><p>轨道练习</p>
+<footer><span>PERIODIC MOTION</span><span>04 S　/　LOOP</span></footer>
+</div></div>
+<script>
+window.__timelines = window.__timelines || {};
+const tl=gsap.timeline({paused:true});
+tl.to("#orbit",{rotation:360,transformOrigin:"50% 50%",duration:4,ease:"none"},0)
+  .to("#moon",{rotation:-360,transformOrigin:"50% 50%",duration:4,ease:"none"},0)
+  .to("#core",{attr:{r:76},duration:2,ease:"sine.inOut",repeat:1,yoyo:true},0);
+window.__timelines.main=tl;
+tl.seek(0);
+</script></body></html>

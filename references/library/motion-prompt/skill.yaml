@@ -1,0 +1,5 @@
+name: "motion-prompt"
+title: "Motion Prompt 动效百科全书"
+description: "264 个动效、运镜、UI 与网页特效的名称和编号（中文），按编号引用，配合 MG 风格做视频、网页与代码动画。"
+category: "Work and knowledge"
+include_in_prompt: true

@@ -1,0 +1,14 @@
+{
+  "name": "video-master",
+  "version": "2.0.0",
+  "private": true,
+  "license": "MIT",
+  "description": "Local video direction, motion previews and production QA for AI coding agents",
+  "engines": {
+    "node": ">=22.19.0"
+  },
+  "dependencies": {
+    "gsap": "3.13.0",
+    "hyperframes": "0.10.79"
+  }
+}

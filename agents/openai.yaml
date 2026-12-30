@@ -1,0 +1,4 @@
+interface:
+  display_name: "Video Master 2.0 · 导演选片室"
+  short_description: "智能推荐同题动态样片，混搭风格、记住偏好并完成视频制作与质检"
+  default_prompt: "使用 $video-master 制作宣传片，先根据主题推荐可视化风格，再按本片确认的方向制作。"

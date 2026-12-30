@@ -1,0 +1,1122 @@
+{
+  "styles": {
+    "01": {
+      "name": "逐帧手绘 · 线条沸腾 / Frame-by-Frame / Line Boil",
+      "path": "mg-styles-15/source/prompts/05-cel-boil.md"
+    },
+    "02": {
+      "name": "等距 2.5D / Isometric 2.5D",
+      "path": "mg-styles-15/source/prompts/03-isometric.md"
+    },
+    "03": {
+      "name": "扁平矢量 / Flat Vector",
+      "path": "mg-styles-15/source/prompts/01-flat-vector.md"
+    },
+    "04": {
+      "name": "线条艺术 / Line Art",
+      "path": "mg-styles-15/source/prompts/02-line-art.md"
+    },
+    "05": {
+      "name": "3D 渲染 / 3D Render",
+      "path": "mg-styles-15/source/prompts/04-3d-render.md"
+    },
+    "06": {
+      "name": "形状变形 / Shape Morph",
+      "path": "mg-styles-15/source/prompts/08-morph.md"
+    },
+    "07": {
+      "name": "贴纸解说 / Sticker Explainer",
+      "path": "mg-styles-15/source/prompts/19-paperclip.md"
+    },
+    "08": {
+      "name": "赛博朋克 HUD / Cyberpunk HUD / FUI",
+      "path": "mg-styles-15/source/prompts/22-hud.md"
+    },
+    "09": {
+      "name": "拼贴剪纸 / Collage / Cut-out",
+      "path": "mg-styles-15/source/prompts/06-collage.md"
+    },
+    "10": {
+      "name": "极光玻璃 / Aurora and Glassmorphism",
+      "path": "mg-styles-15/source/prompts/12-aurora-glass.md"
+    },
+    "11": {
+      "name": "几何包豪斯 / Geometric Bauhaus",
+      "path": "mg-styles-15/source/prompts/09-bauhaus.md"
+    },
+    "12": {
+      "name": "合成波 · VHS / 80s Synthwave / VHS",
+      "path": "mg-styles-15/source/prompts/10-synthwave.md"
+    },
+    "13": {
+      "name": "像素风 / Pixel Art",
+      "path": "mg-styles-15/source/prompts/20-pixel.md"
+    },
+    "14": {
+      "name": "液态流动 / Liquid Motion",
+      "path": "mg-styles-15/source/prompts/07-liquid.md"
+    },
+    "15": {
+      "name": "综艺字幕 / Variety Captions",
+      "path": "mg-styles-15/source/prompts/18-hanazi.md"
+    }
+  },
+  "motion": {
+    "193": {
+      "path": "motion-prompt/source/packs/artstyle.md",
+      "entry": "水彩画 | Watercolor | 颜色晕染、留出纸白的淡雅画 | 用水彩画画一只在窗边睡觉的猫，保留晕染和纸的留白，只用淡色。"
+    },
+    "194": {
+      "path": "motion-prompt/source/packs/artstyle.md",
+      "entry": "厚涂油画 | Impasto oil painting | 颜料堆厚，笔触清晰可见 | 用厚涂油画画一瓶向日葵，让堆起的笔触和刮刀痕迹清晰可见。"
+    },
+    "195": {
+      "path": "motion-prompt/source/packs/artstyle.md",
+      "entry": "水墨画 | Ink wash painting (sumi-e) | 只用墨色浓淡与晕染来画 | 用水墨画画雾中的山和小船，只用一种墨的浓淡和晕染，不用颜色。"
+    },
+    "196": {
+      "path": "motion-prompt/source/packs/artstyle.md",
+      "entry": "浮世绘木版画 | Ukiyo-e woodblock print | 轮廓线加平涂色块的木版画 | 用浮世绘木版画画傍晚的港口小镇：细墨轮廓线、平涂色块，天空从上往下渐淡。"
+    },
+    "197": {
+      "path": "motion-prompt/source/packs/artstyle.md",
+      "entry": "点彩画 | Pointillism | 用一个个小色点排列成画 | 用点彩画画公园的长椅和树，点要大到看得清，不用线条。"
+    },
+    "198": {
+      "path": "motion-prompt/source/packs/artstyle.md",
+      "entry": "彩色铅笔画 | Colored pencil drawing | 细笔触层层叠加，可见纸纹 | 用彩色铅笔画画早餐的面包和咖啡，用细线层层叠涂，露出纸纹。"
+    },
+    "199": {
+      "path": "motion-prompt/source/packs/artstyle.md",
+      "entry": "麻胶版画 | Linocut print | 刻版印出的粗黑白线条 | 用麻胶版画画骑自行车的人，只用黑白，不要灰色，保留粗糙的刻刀痕迹。"
+    },
+    "200": {
+      "path": "motion-prompt/source/packs/artstyle.md",
+      "entry": "彩绘玻璃 | Stained glass | 黑色铅条分隔的透光彩色玻璃 | 把一只展翅的鸟做成彩绘玻璃，用粗黑铅条分隔，光透过彩色玻璃。"
+    },
+    "201": {
+      "path": "motion-prompt/source/packs/artstyle.md",
+      "entry": "波普艺术 | Pop art | 原色色块、粗黑轮廓加少量网点 | 用波普艺术画一个汉堡：平涂原色、粗黑轮廓，背景加少量网点。"
+    },
+    "202": {
+      "path": "motion-prompt/source/packs/artstyle.md",
+      "entry": "霓虹灯招牌 | Neon sign | 在暗墙上用发光灯管勾出形状 | 把一个咖啡杯做成霓虹灯招牌：暗色砖墙上只用发光灯管的线条，让光晕开。"
+    },
+    "203": {
+      "path": "motion-prompt/source/packs/artstyle.md",
+      "entry": "装饰艺术（Art Deco） | Art Deco | 金与黑、放射直线与左右对称 | 用装饰艺术风格画酒店入口海报：以金和黑为主，放射状直线和左右对称装饰，不放文字。"
+    },
+    "204": {
+      "path": "motion-prompt/source/packs/artstyle.md",
+      "entry": "新艺术运动（Art Nouveau） | Art Nouveau | 以花草曲线勾边的装饰风格 | 用新艺术运动风格设计茶叶罐标签：以藤蔓和花朵的流动曲线勾边，用暗土黄和橄榄绿。"
+    },
+    "205": {
+      "path": "motion-prompt/source/packs/artstyle.md",
+      "entry": "Risograph 孔版印刷 | Risograph print | 两三种油墨略微错位叠印 | 用 Risograph 孔版印刷做唱片店传单：只用黄色和青绿两种油墨，让版的错位和油墨颗粒看得见。"
+    },
+    "206": {
+      "path": "motion-prompt/source/packs/artstyle.md",
+      "entry": "层叠纸雕 | Layered paper art | 彩纸剪开层层叠放，靠阴影做出纵深 | 用层叠纸雕做海底的鱼和珊瑚：叠很多层剪好的彩纸，用层间阴影做出纵深。"
+    },
+    "207": {
+      "path": "motion-prompt/source/packs/artstyle.md",
+      "entry": "扁平插画 | Flat illustration | 只有平涂色块，没有线条和阴影 | 用扁平插画画居家办公的人：不要轮廓线、阴影和渐变，只用平涂色块。"
+    },
+    "208": {
+      "path": "motion-prompt/source/packs/artstyle.md",
+      "entry": "线稿 | Line art | 只用单色线条，不上色 | 用线稿画老街景：只用一支深蓝色笔的细线，不上色，不画阴影面。"
+    },
+    "209": {
+      "path": "motion-prompt/source/packs/artstyle.md",
+      "entry": "像素画 | Pixel art | 用方格像素画出的游戏风 | 用像素画画勇者和宝箱：正面的平面画，低分辨率，方格清晰可见。"
+    },
+    "210": {
+      "path": "motion-prompt/source/packs/artstyle.md",
+      "entry": "体素艺术 | Voxel art | 用小立方体堆成的3D | 用体素艺术做一座有灯塔的小岛：全部用小立方体搭成，稍微俯视，每个面都有明暗。"
+    },
+    "211": {
+      "path": "motion-prompt/source/packs/artstyle.md",
+      "entry": "低多边形（Low poly） | Low poly | 用三角面拼成的3D | 用低多边形做山和湖的风景：只用无缝拼接的三角面，每个面明暗不同。"
+    },
+    "212": {
+      "path": "motion-prompt/source/packs/artstyle.md",
+      "entry": "纸模型 | Papercraft | 纸张折叠粘贴组成的立体模型 | 用纸模型做一个小动物园：用彩色卡纸折叠组装，拍成能看到折痕和粘贴边的照片风。"
+    },
+    "213": {
+      "path": "motion-prompt/source/packs/artstyle.md",
+      "entry": "黏土动画风 | Clay animation style | 用黏土捏成、留着指纹的立体造型 | 把早餐餐桌做成黏土动画风：用黏土模型，保留指纹和黏土质感。"
+    },
+    "214": {
+      "path": "motion-prompt/source/packs/artstyle.md",
+      "entry": "刺绣 | Embroidery | 用彩线在布上绣出图案 | 用刺绣做一枚季节花朵的布章：用彩线绣在布上，让针脚和布纹看得见。"
+    },
+    "215": {
+      "path": "motion-prompt/source/packs/artstyle.md",
+      "entry": "合成器浪潮（Synthwave） | Synthwave | 80年代风的霓虹网格与条纹夕阳 | 用合成器浪潮风格画一辆在海边公路上的跑车：紫色和青色的霓虹网格地面，加一颗带横条纹的大夕阳。"
+    },
+    "216": {
+      "path": "motion-prompt/source/packs/artstyle.md",
+      "entry": "蓝图 | Blueprint | 蓝底白线的设计图 | 把新椅子的构想画成蓝图：蓝底白色细线，加少量尺寸线和辅助线。"
+    },
+    "025": {
+      "path": "motion-prompt/source/packs/camera.md",
+      "entry": "水平摇镜头 | Pan | 机位固定，向左或右转动镜头 | 固定机位，用 5 s 从左向右缓慢摇摄城市天际线。"
+    },
+    "026": {
+      "path": "motion-prompt/source/packs/camera.md",
+      "entry": "垂直摇镜头 | Tilt | 机位固定，向上或下转动镜头 | 从人物脚边缓慢向上摇镜头，直到塔顶。"
+    },
+    "027": {
+      "path": "motion-prompt/source/packs/camera.md",
+      "entry": "推镜头 | Dolly in | 相机整体向主体靠近 | 缓慢推镜头靠近她的脸，移动相机，不要变焦。"
+    },
+    "028": {
+      "path": "motion-prompt/source/packs/camera.md",
+      "entry": "变焦推近 | Zoom in | 相机不动，通过镜头变焦放大 | 相机保持不动，用 3 s 变焦推近窗边的人物。"
+    },
+    "029": {
+      "path": "motion-prompt/source/packs/camera.md",
+      "entry": "跟拍 | Tracking shot | 相机随主体一起移动 | 从正侧方跟拍行走的人物，相机与人物同速移动。"
+    },
+    "030": {
+      "path": "motion-prompt/source/packs/camera.md",
+      "entry": "环绕镜头 | Orbit (Arc shot) | 相机绕主体移动 | 用环绕镜头绕静立的人物拍摄半圈，始终保持人物居中。"
+    },
+    "031": {
+      "path": "motion-prompt/source/packs/camera.md",
+      "entry": "升镜头 | Crane up | 相机整体向上升起 | 让相机从人物眼睛高度升起，直到看见整座城镇。"
+    },
+    "032": {
+      "path": "motion-prompt/source/packs/camera.md",
+      "entry": "滑动变焦 | Dolly zoom (Vertigo) | 主体大小不变，背景发生透视变化 | 在人物顿悟时做滑动变焦：保持脸的大小，让背景拉远。"
+    },
+    "033": {
+      "path": "motion-prompt/source/packs/camera.md",
+      "entry": "焦点转移 | Rack focus | 在近处与远处之间切换对焦 | 用 1 s 将焦点从前景杯子转移到后方人物。"
+    },
+    "034": {
+      "path": "motion-prompt/source/packs/camera.md",
+      "entry": "手持镜头 | Handheld | 像手持相机一样轻微晃动 | 从后方手持跟拍步行人物，只保留轻微晃动。"
+    },
+    "035": {
+      "path": "motion-prompt/source/packs/camera.md",
+      "entry": "FPV 穿越机镜头 | FPV drone shot | 以第一人称快速穿越场景 | 用 FPV 穿越机镜头从树林间穿过，飞向河面。"
+    },
+    "036": {
+      "path": "motion-prompt/source/packs/camera.md",
+      "entry": "荷兰角 | Dutch angle | 倾斜相机，使地平线呈对角线 | 给这个不安的场景使用约 15° 的荷兰角。"
+    },
+    "037": {
+      "path": "motion-prompt/source/packs/camera.md",
+      "entry": "慢动作 | Slow motion | 放慢动作的播放速度 | 用慢动作展示水花溅起的瞬间。"
+    },
+    "038": {
+      "path": "motion-prompt/source/packs/camera.md",
+      "entry": "速度渐变 | Speed ramp | 在同一镜头中改变播放速度 | 给跳跃加速度渐变：先正常速度，到最高点放慢，再恢复正常。"
+    },
+    "039": {
+      "path": "motion-prompt/source/packs/camera.md",
+      "entry": "延时摄影 | Time-lapse | 把数小时压缩成几秒 | 用延时摄影展示城市从黄昏到夜晚亮灯的过程。"
+    },
+    "040": {
+      "path": "motion-prompt/source/packs/camera.md",
+      "entry": "定格 | Freeze frame | 让动作暂停片刻 | 她转身时定格 1 s，并显示姓名。"
+    },
+    "041": {
+      "path": "motion-prompt/source/packs/camera.md",
+      "entry": "跳切 | Jump cut | 构图不变，跳过一段时间 | 用相同构图的跳切快速略过准备过程。"
+    },
+    "042": {
+      "path": "motion-prompt/source/packs/camera.md",
+      "entry": "匹配剪辑 | Match cut | 利用相似形状或动作衔接镜头 | 从圆咖啡杯匹配剪辑到相同位置的满月。"
+    },
+    "043": {
+      "path": "motion-prompt/source/packs/camera.md",
+      "entry": "甩镜头转场 | Whip pan | 快速横摇形成模糊并切入下一镜头 | 向右甩镜头，落到下一个地点。"
+    },
+    "044": {
+      "path": "motion-prompt/source/packs/camera.md",
+      "entry": "交叉溶解 | Cross dissolve | 两个镜头逐渐叠化切换 | 用 1 s 的交叉溶解，从清晨房间切换到同一房间的夜景。"
+    },
+    "045": {
+      "path": "motion-prompt/source/packs/camera.md",
+      "entry": "划像转场 | Wipe | 移动的边界逐步替换画面 | 从左向右划像，切换到下一场景。"
+    },
+    "046": {
+      "path": "motion-prompt/source/packs/camera.md",
+      "entry": "突切 | Smash cut | 突然切到反差强烈的场景 | 从安静的卧室突切到嘈杂的路口。"
+    },
+    "047": {
+      "path": "motion-prompt/source/packs/camera.md",
+      "entry": "J 型剪辑 | J-cut | 下一场景的声音先于画面进入 | 用 J 型剪辑先引入下一场景的海浪声，再切换到海面。"
+    },
+    "048": {
+      "path": "motion-prompt/source/packs/camera.md",
+      "entry": "L 型剪辑 | L-cut | 前一场景的声音延续到下一画面 | 用 L 型剪辑保留她的说话声，同时切到听者的脸。"
+    },
+    "169": {
+      "path": "motion-prompt/source/packs/camera2.md",
+      "entry": "垂直升降镜头 | Pedestal | 相机整体垂直上下平移 | 保持镜头朝向不变，用垂直升降镜头从眼睛高度直线上升到约 3 m。"
+    },
+    "170": {
+      "path": "motion-prompt/source/packs/camera2.md",
+      "entry": "横滚镜头 | Barrel roll | 相机绕镜头光轴旋转一整圈 | 让无人机画面用横滚镜头旋转一整圈，用时 3 s。"
+    },
+    "171": {
+      "path": "motion-prompt/source/packs/camera2.md",
+      "entry": "移动延时 | Hyperlapse | 相机边移动边拍的延时摄影 | 拍一段从车站走到公园的移动延时：云朵流动，行人像快进一样移动。"
+    },
+    "172": {
+      "path": "motion-prompt/source/packs/camera2.md",
+      "entry": "长镜头 | Long take | 不切换，一个镜头连续拍到底 | 从准备到出发用一个长镜头拍完，跟着人物，中间不切镜头。"
+    },
+    "173": {
+      "path": "motion-prompt/source/packs/camera2.md",
+      "entry": "斯坦尼康 | Steadicam | 消除抖动，平稳流畅地移动 | 用斯坦尼康跟拍走廊里人物的背后，平稳无晃动。"
+    },
+    "174": {
+      "path": "motion-prompt/source/packs/camera2.md",
+      "entry": "背后跟拍 | Follow shot | 跟在主体身后移动 | 用背后跟拍拍摄在林中行走的人物背影，稍微落后一点跟着。"
+    },
+    "175": {
+      "path": "motion-prompt/source/packs/camera2.md",
+      "entry": "固定镜头 | Locked-off shot | 相机固定不动，只有主体移动 | 用固定镜头拍十字路口：相机固定在三脚架上，只有行人和车辆经过。"
+    },
+    "176": {
+      "path": "motion-prompt/source/packs/camera2.md",
+      "entry": "穿越镜头 | Fly-through | 穿过窗户或门进入下一个空间 | 用穿越镜头从窗户进入房间，一直推到桌子上方。"
+    },
+    "177": {
+      "path": "motion-prompt/source/packs/camera2.md",
+      "entry": "低角度镜头 | Low angle | 从低处向上拍 | 英雄登场用低角度镜头，从贴近地面处向上拍。"
+    },
+    "178": {
+      "path": "motion-prompt/source/packs/camera2.md",
+      "entry": "高角度镜头 | High angle | 从高处向下拍 | 迷路孩子的场景用高角度镜头，从稍高处向下拍，让孩子显得很小。"
+    },
+    "179": {
+      "path": "motion-prompt/source/packs/camera2.md",
+      "entry": "POV 镜头 | POV shot | 以角色的视线观看 | 开门走进房间的那一刻用 POV 镜头，以角色本人的视线拍摄。"
+    },
+    "180": {
+      "path": "motion-prompt/source/packs/camera2.md",
+      "entry": "过肩镜头 | Over-the-shoulder | 越过一人的肩膀拍另一人 | 对话用过肩镜头拍摄，前景的肩膀稍微虚化。"
+    },
+    "181": {
+      "path": "motion-prompt/source/packs/camera2.md",
+      "entry": "鸟瞰镜头 | Bird's-eye view | 从正上方垂直向下拍 | 从正上方用鸟瞰镜头拍十字路口，人和车以从上往下看的样子移动。"
+    },
+    "182": {
+      "path": "motion-prompt/source/packs/camera2.md",
+      "entry": "深焦镜头 | Deep focus | 从近处到远处全部清晰 | 前景的杯子和后方的人物都要清晰，所以用深焦镜头。"
+    },
+    "183": {
+      "path": "motion-prompt/source/packs/camera2.md",
+      "entry": "定场镜头 | Establishing shot | 开场交代地点的远景 | 开头先用能看到整个城镇的定场镜头，同时显示地名。"
+    },
+    "184": {
+      "path": "motion-prompt/source/packs/camera2.md",
+      "entry": "大特写 | Extreme close-up | 只放大眼睛或指尖等局部 | 眼泪落下的瞬间，用只拍眼睛的大特写。"
+    },
+    "185": {
+      "path": "motion-prompt/source/packs/camera2.md",
+      "entry": "插入镜头 | Insert shot | 插入同一场景中的细节 | 转动钥匙时用插入镜头拍手部特写，然后马上切回。"
+    },
+    "186": {
+      "path": "motion-prompt/source/packs/camera2.md",
+      "entry": "变形剪切 | Morph cut | 平滑衔接相同构图的两段画面 | 用变形剪切去掉采访中说错重来的部分，让接缝看不出来。"
+    },
+    "187": {
+      "path": "motion-prompt/source/packs/camera2.md",
+      "entry": "淡出到黑场 | Fade to black | 画面逐渐变暗直至全黑 | 场景结尾用 1 s 淡出到黑场，下一场景再从黑场中淡入。"
+    },
+    "188": {
+      "path": "motion-prompt/source/packs/camera2.md",
+      "entry": "圈出 | Iris out | 圆形窗口收拢，画面变黑 | 以老电影的风格，用圈出收拢到主角身上，结束这个场景。"
+    },
+    "189": {
+      "path": "motion-prompt/source/packs/camera2.md",
+      "entry": "切出镜头 | Cutaway | 切到其他对象后再切回 | 讲话途中用切出镜头切到观众的反应，再切回来。"
+    },
+    "190": {
+      "path": "motion-prompt/source/packs/camera2.md",
+      "entry": "交叉剪辑 | Cross-cutting | 交替呈现同时发生的两个场景 | 用交叉剪辑交替展示逃跑的人和追赶的车，镜头逐渐变短。"
+    },
+    "191": {
+      "path": "motion-prompt/source/packs/camera2.md",
+      "entry": "子弹时间 | Bullet time | 时间静止，相机绕主体旋转 | 在跳跃最高点用子弹时间：让时间停住，只有相机绕着人物转。"
+    },
+    "192": {
+      "path": "motion-prompt/source/packs/camera2.md",
+      "entry": "蒙太奇 | Montage | 用一连串短镜头压缩时间 | 用蒙太奇表现一个月的练习，连续排列约 7 个短镜头。"
+    },
+    "217": {
+      "path": "motion-prompt/source/packs/diagram.md",
+      "entry": "维恩图 | Venn diagram | 用重叠的圆表示共同点 | 用维恩图比较线上课程和线下课程：两个圆，在重叠处写三个共同点。"
+    },
+    "218": {
+      "path": "motion-prompt/source/packs/diagram.md",
+      "entry": "四象限矩阵（2×2） | 2x2 matrix | 用纵横两条轴分成四块 | 把 10 个新业务候选放进四象限矩阵：横轴是市场规模，纵轴是实现难易度，突出右上象限。"
+    },
+    "219": {
+      "path": "motion-prompt/source/packs/diagram.md",
+      "entry": "逻辑树 | Logic tree (issue tree) | 把一个问题按分支拆解 | 用逻辑树拆解“销售额为什么不增长”，分三层，从左向右分支。"
+    },
+    "220": {
+      "path": "motion-prompt/source/packs/diagram.md",
+      "entry": "金字塔图 | Pyramid diagram | 由下往上叠起的层级 | 用金字塔图展示马斯洛需求层次的五个层级，从下往上叠，只把最上层的颜色加深。"
+    },
+    "221": {
+      "path": "motion-prompt/source/packs/diagram.md",
+      "entry": "思维导图 | Mind map | 从中心向四周发散联想 | 用思维导图为新产品想名字：产品放在中心，分 6 个分支，每个分支 2 个方案。"
+    },
+    "222": {
+      "path": "motion-prompt/source/packs/diagram.md",
+      "entry": "流程图 | Flowchart | 用菱形分支一步步走完流程 | 把报销流程画成流程图，5 步以内，用菱形表示“是否超过上限”的分支。"
+    },
+    "223": {
+      "path": "motion-prompt/source/packs/diagram.md",
+      "entry": "循环图 | Cycle diagram | 箭头连成一圈，循环往复 | 用循环图展示 PDCA：4 个阶段排成一圈，用箭头连到下一个阶段。"
+    },
+    "224": {
+      "path": "motion-prompt/source/packs/diagram.md",
+      "entry": "鱼骨图 | Fishbone diagram | 以鱼骨的形状列出原因 | 用鱼骨图找出解约增加的原因：鱼头写“解约增加”，鱼骨分为人员、产品、价格、客服 4 根。"
+    },
+    "225": {
+      "path": "motion-prompt/source/packs/diagram.md",
+      "entry": "散点图 | Scatter plot | 用点的分布看两个数字的关系 | 用散点图展示广告费和销售额的关系：12 个月每月一个点，再叠一条虚线趋势线。"
+    },
+    "226": {
+      "path": "motion-prompt/source/packs/diagram.md",
+      "entry": "气泡图 | Bubble chart | 用圆的大小表示第三个数字 | 用气泡图展示 5 个商品：横轴是价格，纵轴是满意度，气泡大小代表销售额。"
+    },
+    "227": {
+      "path": "motion-prompt/source/packs/diagram.md",
+      "entry": "热力图 | Heatmap | 用颜色深浅填充表格的格子 | 用热力图展示按星期和时段统计的到店人数：7 行 × 12 列，人越多蓝色越深。"
+    },
+    "228": {
+      "path": "motion-prompt/source/packs/diagram.md",
+      "entry": "雷达图 | Radar chart | 用蛛网的形状比较多个项目 | 用雷达图比较本公司和竞争对手：价格、质量、服务等 6 个项目，本公司用蓝色叠在上面。"
+    },
+    "229": {
+      "path": "motion-prompt/source/packs/diagram.md",
+      "entry": "仪表图 | Gauge chart | 用半圆表盘和指针显示达成率 | 用仪表图展示本月销售目标的达成率：半圆表盘，指针指向 72%。"
+    },
+    "230": {
+      "path": "motion-prompt/source/packs/diagram.md",
+      "entry": "组合图（柱形图＋折线图） | Combo chart (bar + line) | 柱形和折线叠在一张图里（左右两个刻度） | 用组合图展示每月销售额和利润率：销售额用柱形对应左侧坐标轴，利润率用折线对应右侧坐标轴。"
+    },
+    "231": {
+      "path": "motion-prompt/source/packs/diagram.md",
+      "entry": "象形图（图标阵列） | Pictogram chart (icon array) | 用人或物的图标数量表示比例 | 用象形图展示有副业的人所占比例：一排 10 个人形图标，其中 3 个涂成蓝色。"
+    },
+    "232": {
+      "path": "motion-prompt/source/packs/diagram.md",
+      "entry": "百分比堆积条形图 | 100% stacked bar chart | 把条按比例分段，比较构成 | 用百分比堆积条形图比较各年龄段使用的设备：4 个年龄段画成等长的条，用虚线连接分界。"
+    },
+    "233": {
+      "path": "motion-prompt/source/packs/diagram.md",
+      "entry": "甘特图 | Gantt chart | 在日期刻度上用横条排出工作期间 | 用甘特图排网站制作的工期：8 周的时间刻度，用横条排出 5 项工作的时间段。"
+    },
+    "234": {
+      "path": "motion-prompt/source/packs/diagram.md",
+      "entry": "时间轴 | Timeline | 在一条线上按时间顺序排列事件 | 用时间轴展示公司沿革：在一条横线上按年份排 5 个事件，标签上下交替放置。"
+    },
+    "235": {
+      "path": "motion-prompt/source/packs/diagram.md",
+      "entry": "漏斗图 | Funnel chart | 人数逐级减少的漏斗 | 用漏斗图展示落地页从访问到购买的过程：4 个阶段，每段写上人数，居中排列、逐级变短。"
+    },
+    "236": {
+      "path": "motion-prompt/source/packs/diagram.md",
+      "entry": "客户旅程地图 | Customer journey map | 并列各阶段的行为和心情起伏 | 为报名线上英语课的人做一张客户旅程地图：分 5 个阶段写出行为和心情，用一条线表示心情起伏。"
+    },
+    "237": {
+      "path": "motion-prompt/source/packs/diagram.md",
+      "entry": "矩形树图 | Treemap | 用方块大小表示整体的构成 | 用矩形树图展示按商品划分的销售额构成：方块大小对应销售额，最大的商品用深蓝色。"
+    },
+    "238": {
+      "path": "motion-prompt/source/packs/diagram.md",
+      "entry": "泳道图 | Swimlane diagram | 按负责人分泳道排列步骤 | 用泳道图画出从咨询到交付的流程：分成客户、销售、制作 3 条泳道，用箭头连接各步骤。"
+    },
+    "239": {
+      "path": "motion-prompt/source/packs/diagram.md",
+      "entry": "V 形流程图 | Chevron process | 横向排列箭头形状的步骤 | 用 V 形流程图展示 5 天培训的安排：横向排 5 个箭头，每个下面写两行内容。"
+    },
+    "240": {
+      "path": "motion-prompt/source/packs/diagram.md",
+      "entry": "同心圆图 | Concentric circle diagram | 用嵌套的圆逐层缩小市场范围 | 用同心圆图展示线上学习的市场规模：从外到内分为 TAM、SAM、SOM 三层，并写上金额。"
+    },
+    "073": {
+      "path": "motion-prompt/source/packs/lp.md",
+      "entry": "视差滚动 | Parallax scrolling | 滚动时背景层比内容移动得慢 | 让首屏背景以滚动距离的 0.3× 移动，形成视差滚动。"
+    },
+    "074": {
+      "path": "motion-prompt/source/packs/lp.md",
+      "entry": "滚动淡入 | Fade-in on scroll | 元素进入视口时逐渐出现 | 标题和卡片滚动进入视口时，从下方 30 px 在 0.6 s 内上移淡入。"
+    },
+    "075": {
+      "path": "motion-prompt/source/packs/lp.md",
+      "entry": "吸顶页头 | Sticky header | 滚动时页头停留在屏幕顶部 | 把页头设为吸顶，到达顶部后加一层柔和阴影。"
+    },
+    "076": {
+      "path": "motion-prompt/source/packs/lp.md",
+      "entry": "滚动固定 | Pinning | 区块固定，滚动推动内部内容变化 | 固定三步骤区块，用户滚动时逐步切换照片和编号。"
+    },
+    "077": {
+      "path": "motion-prompt/source/packs/lp.md",
+      "entry": "横向滚动 | Horizontal scroll | 纵向滚动驱动内容横移 | 把作品区做成横向滚动：向下滚动多少，卡片就向左移动多少。"
+    },
+    "078": {
+      "path": "motion-prompt/source/packs/lp.md",
+      "entry": "滚动吸附 | Scroll snap | 滚动结束时自动对齐区块 | 让页面按区块滚动吸附，轻滚一下就落到下一节顶部。"
+    },
+    "079": {
+      "path": "motion-prompt/source/packs/lp.md",
+      "entry": "滚动进度条 | Scroll progress bar | 顶部条显示阅读进度 | 文章顶部放 4 px 厚的品牌橙色滚动进度条。"
+    },
+    "080": {
+      "path": "motion-prompt/source/packs/lp.md",
+      "entry": "荧光笔标记动画 | Highlighter animation | 重点文字下方逐渐画出色带 | 关键词进入视口时，在下方用 0.8 s 从左向右画出黄色荧光标记。"
+    },
+    "081": {
+      "path": "motion-prompt/source/packs/lp.md",
+      "entry": "悬停抬升 | Hover lift | 悬停时元素抬高并加深阴影 | 给卡片加上悬停抬升：光标悬停时用 0.3 s 抬高 8 px，同时加深阴影。"
+    },
+    "082": {
+      "path": "motion-prompt/source/packs/lp.md",
+      "entry": "悬停图片放大 | Image zoom on hover | 图片在固定边框内放大 | 给作品照片加上悬停图片放大：外框不变，内容用 0.5 s 放大到 1.1×。"
+    },
+    "083": {
+      "path": "motion-prompt/source/packs/lp.md",
+      "entry": "光标跟随 | Cursor follower | 图形略带延迟地跟随指针 | 全站加入光标跟随：一个直径 30 px 的橙色圆，稍有延迟地跟随光标。"
+    },
+    "084": {
+      "path": "motion-prompt/source/packs/lp.md",
+      "entry": "磁吸按钮 | Magnetic button | 按钮向附近光标偏移 | 把联系按钮做成磁吸按钮：向光标方向移动两者距离的 0.3×，移开后弹回原位。"
+    },
+    "085": {
+      "path": "motion-prompt/source/packs/lp.md",
+      "entry": "涟漪效果 | Ripple effect | 从点击位置扩散的圆形波纹 | 给提交按钮加上涟漪效果：点击时从点击处扩散出白色圆形，在 0.6 s 内淡去。"
+    },
+    "086": {
+      "path": "motion-prompt/source/packs/lp.md",
+      "entry": "下划线动画 | Underline animation | 悬停时链接下划线从左展开 | 菜单链接悬停时下划线用 0.3 s 从左长出，移开时向右收起。"
+    },
+    "087": {
+      "path": "motion-prompt/source/packs/lp.md",
+      "entry": "前后对比滑块 | Before/after slider | 拖动分隔线比较处理前后 | 项目照片加入前后对比滑块，拖中线比较左侧处理前与右侧处理后。"
+    },
+    "088": {
+      "path": "motion-prompt/source/packs/lp.md",
+      "entry": "离站挽留弹窗 | Exit-intent popup | 访客准备离开时出现的弹窗 | 光标从落地页顶部离开时，展示一次优惠券挽留弹窗。"
+    },
+    "089": {
+      "path": "motion-prompt/source/packs/lp.md",
+      "entry": "预加载画面 | Preloader | 页面加载期间显示的过渡界面 | 做一个预加载画面：网站加载时显示标志与百分比，到 100% 后整屏上移退场。"
+    },
+    "090": {
+      "path": "motion-prompt/source/packs/lp.md",
+      "entry": "懒加载 | Lazy loading | 图片接近视口时才开始加载 | 图片库使用懒加载，先显示灰色占位，载入后用 0.3 s 淡入。"
+    },
+    "091": {
+      "path": "motion-prompt/source/packs/lp.md",
+      "entry": "无限滚动 | Infinite scroll | 滚动到底部时自动加载更多条目 | 把新闻列表做成无限滚动：滚动到底部后显示加载圆环，每次追加十条。"
+    },
+    "092": {
+      "path": "motion-prompt/source/packs/lp.md",
+      "entry": "页面转场 | Page transition | 连接两个页面的过渡动画 | 加上页面转场：点击链接时橙色面板从左向右扫过，再显示下一页。"
+    },
+    "093": {
+      "path": "motion-prompt/source/packs/lp.md",
+      "entry": "平滑滚动 | Smooth scroll | 页内链接平滑移动到目标位置 | 菜单页内链接使用平滑滚动，停止在固定页头下方。"
+    },
+    "094": {
+      "path": "motion-prompt/source/packs/lp.md",
+      "entry": "跑马灯 | Marquee | 文字或标志组成连续滚动带 | 用跑马灯让服务名称从右向左无缝循环滚动，速度约 80 px/s。"
+    },
+    "095": {
+      "path": "motion-prompt/source/packs/lp.md",
+      "entry": "动态渐变 | Animated gradient | 背景颜色持续移动和交融 | 首屏用橙蓝缓慢交融的动态渐变背景，每 10 s 循环一次。"
+    },
+    "096": {
+      "path": "motion-prompt/source/packs/lp.md",
+      "entry": "悬浮动画 | Floating animation | 元素轻柔地上下浮动 | 给首屏的手机图加上悬浮动画：上下浮动 8 px，每 2.4 s 往返一次。"
+    },
+    "145": {
+      "path": "motion-prompt/source/packs/lp2.md",
+      "entry": "滚动时间轴 | Timeline on scroll | 滚动时时间轴的线条随之延伸 | 把公司沿革做成滚动时间轴：竖线随滚动延伸，线到达哪一年就依次显示该年内容。"
+    },
+    "146": {
+      "path": "motion-prompt/source/packs/lp2.md",
+      "entry": "滚动文字显现 | Scroll text reveal | 随着阅读，文字逐字变深 | 给理念文案加上滚动文字显现：初始为浅灰色，随滚动逐字加深。"
+    },
+    "147": {
+      "path": "motion-prompt/source/packs/lp2.md",
+      "entry": "堆叠卡片 | Stacking cards | 滚动时卡片层层叠起 | 把服务的三个步骤做成堆叠卡片：滚动时下一张从下方升起，每张比前一张错开 12 px 叠上去。"
+    },
+    "148": {
+      "path": "motion-prompt/source/packs/lp2.md",
+      "entry": "滚动切换背景色 | Background color change on scroll | 按区块切换页面背景色 | 给各区块加上滚动切换背景色：滚动时从早晨区块的奶油色平滑过渡到夜晚的藏蓝色，再到假日的浅蓝色。"
+    },
+    "149": {
+      "path": "motion-prompt/source/packs/lp2.md",
+      "entry": "滚动隐藏页头 | Hide-on-scroll header | 向下滚动时隐藏，向上滚动时出现 | 把页头做成滚动隐藏页头：向下滚动时用 0.3 s 向上隐藏，只要稍微向上滚动就重新出现。"
+    },
+    "150": {
+      "path": "motion-prompt/source/packs/lp2.md",
+      "entry": "滚动监听 | Scrollspy | 目录高亮当前阅读的章节 | 给文章目录加上滚动监听：当前阅读章节的条目显示为朱红色，切换用时 0.25 s。"
+    },
+    "151": {
+      "path": "motion-prompt/source/packs/lp2.md",
+      "entry": "回到顶部按钮 | Back-to-top button | 往下滚动后出现，点击回到顶部 | 给文章页加上回到顶部按钮：稍微滚动后显示在右下角，点击后用 0.6 s 滚回顶部。"
+    },
+    "152": {
+      "path": "motion-prompt/source/packs/lp2.md",
+      "entry": "滚动放大 | Zoom on scroll | 图片随滚动放大至铺满屏幕 | 首屏照片做成滚动放大：中央的小照片随滚动放大到铺满视口，完全展开后叠上标题。"
+    },
+    "153": {
+      "path": "motion-prompt/source/packs/lp2.md",
+      "entry": "3D 倾斜 | 3D tilt on hover | 卡片随光标方向立体倾斜 | 给会员卡加上 3D 倾斜：随光标位置最大倾斜 18°，反光也跟着移动。"
+    },
+    "154": {
+      "path": "motion-prompt/source/packs/lp2.md",
+      "entry": "聚光灯悬停 | Spotlight hover | 只有光标周围变亮 | 给特色卡片加上聚光灯悬停：在深色卡片上只照亮光标周围半径约 120 px 的范围，边框也一起发光。"
+    },
+    "155": {
+      "path": "motion-prompt/source/packs/lp2.md",
+      "entry": "悬停切换图片 | Image swap on hover | 悬停时换成另一张照片 | 给商品列表加上悬停切换图片：光标停在卡片上时，用 0.3 s 叠化为背面照片。"
+    },
+    "156": {
+      "path": "motion-prompt/source/packs/lp2.md",
+      "entry": "悬停文字翻滚 | Text roll on hover | 文字向上翻转并替换 | 给主导航加上悬停文字翻滚：光标悬停时文字逐字向上翻出，每字间隔 0.035 s，同样的朱红色文字从下方翻入。"
+    },
+    "157": {
+      "path": "motion-prompt/source/packs/lp2.md",
+      "entry": "悬停图片预览 | Hover image reveal | 悬停列表项时显示对应照片 | 把设施列表做成悬停图片预览：光标停在某行时，用 0.25 s 在光标旁显示该行照片，并跟随光标移动。"
+    },
+    "158": {
+      "path": "motion-prompt/source/packs/lp2.md",
+      "entry": "浮动标签 | Floating label | 开始输入时标签上移 | 表单输入框使用浮动标签：获得焦点时，标签用 0.24 s 缩小并移到边框顶线上。"
+    },
+    "159": {
+      "path": "motion-prompt/source/packs/lp2.md",
+      "entry": "实时校验 | Inline validation | 输入时即时显示对错 | 给联系表单加上实时校验：邮箱地址未输完整时显示红色“格式不正确”，正确后显示绿色对勾。"
+    },
+    "160": {
+      "path": "motion-prompt/source/packs/lp2.md",
+      "entry": "加载按钮 | Loading button | 点击后在按钮内显示加载中到完成 | 把提交按钮做成加载按钮：点击后用 0.3 s 收缩成圆形并显示加载圆环，完成后变成绿色对勾和“完成”。"
+    },
+    "161": {
+      "path": "motion-prompt/source/packs/lp2.md",
+      "entry": "视图过渡 | View transition (shared element) | 列表中的照片直接展开为详情页 | 从作品列表进入详情页时使用视图过渡：被点击的照片用 0.6 s 直接放大到详情页顶部。"
+    },
+    "162": {
+      "path": "motion-prompt/source/packs/lp2.md",
+      "entry": "灯箱 | Lightbox | 点击图片后在变暗的背景上放大 | 让施工案例照片可以在灯箱中查看：点击后背景变暗、照片在中央放大，用左右箭头切换上一张和下一张。"
+    },
+    "163": {
+      "path": "motion-prompt/source/packs/lp2.md",
+      "entry": "图片热点 | Hotspots | 点击图片上的圆点显示说明 | 给商品照片加上图片热点：在特色部位放置脉动的圆点，点击后用 0.25 s 弹出说明气泡。"
+    },
+    "164": {
+      "path": "motion-prompt/source/packs/lp2.md",
+      "entry": "倒计时 | Countdown timer | 显示距截止时间的剩余时间并递减 | 给活动截止时间加上倒计时：以时:分:秒显示，每次数字变化时新数字用 0.3 s 从下方滚入。"
+    },
+    "165": {
+      "path": "motion-prompt/source/packs/lp2.md",
+      "entry": "动态形状分隔线 | Animated shape divider | 持续摆动的波浪形区块分隔线 | 在首屏与下一节之间加入动态形状分隔线：叠放两层白色波浪，缓慢地反向持续摆动。"
+    },
+    "166": {
+      "path": "motion-prompt/source/packs/lp2.md",
+      "entry": "点赞动画 | Like button animation | 点击后爱心迸发弹出 | 给帖子的点赞按钮加上点赞动画：点击后爱心填充红色并弹到 1.45×，周围散开小颗粒，数字加 1。"
+    },
+    "167": {
+      "path": "motion-prompt/source/packs/lp2.md",
+      "entry": "向下滚动提示 | Scroll-down cue | 持续循环、引导向下滚动的动画 | 在首屏下方加入向下滚动提示：鼠标轮廓内的小圆点约每 1.5 s 向下移动并消失，循环播放。"
+    },
+    "168": {
+      "path": "motion-prompt/source/packs/lp2.md",
+      "entry": "背景视频 | Background video | 首屏背景中播放视频 | 首屏使用背景视频：静音循环播放，左侧叠加深色渐变，保证标题清晰可读。"
+    },
+    "241": {
+      "path": "motion-prompt/source/packs/lp3.md",
+      "entry": "滚动叙事 | Scrollytelling | 往下阅读时，固定在旁边的图随之切换 | 用滚动叙事展示服务的一天：左侧文字每推进一段，右侧固定的插画就依次切换为早上、中午、夜晚。"
+    },
+    "242": {
+      "path": "motion-prompt/source/packs/lp3.md",
+      "entry": "滚动序列帧动画 | Image sequence on scroll | 产品随着滚动旋转 | 用滚动序列帧动画让新品易拉罐旋转：按滚动量切换36张图片，滚到区块底部时正好转一圈。"
+    },
+    "243": {
+      "path": "motion-prompt/source/packs/lp3.md",
+      "entry": "滚动速度倾斜 | Velocity skew | 快速滚动时图片倾斜着流过 | 给作品列表加上滚动速度倾斜：图片按滚动速度最多倾斜9°，停止滚动后回正。"
+    },
+    "244": {
+      "path": "motion-prompt/source/packs/lp3.md",
+      "entry": "分屏反向滚动 | Multi-scroll (split scrolling) | 左右两栏朝相反方向滚动 | 把服务介绍做成分屏反向滚动：左栏标题、右栏照片，每滚动一次左栏向上、右栏向下，直到下一组对齐。"
+    },
+    "245": {
+      "path": "motion-prompt/source/packs/lp3.md",
+      "entry": "收缩式页眉 | Shrinking header | 滚动时缩成细长的悬浮胶囊形 | 把页眉做成收缩式页眉：滚动前70px内，从通栏白色横条变成悬浮的细长黑色胶囊。"
+    },
+    "246": {
+      "path": "motion-prompt/source/packs/lp3.md",
+      "entry": "揭示式页脚 | Reveal footer | 正文上移，露出固定在底部的页脚 | 把页脚做成揭示式页脚：页脚固定在视口底部并藏在正文后面，滚到最后时正文上移，露出页脚。"
+    },
+    "247": {
+      "path": "motion-prompt/source/packs/lp3.md",
+      "entry": "封面流（Cover Flow） | Cover Flow | 倾斜的封面旋转到正中 | 用封面流展示新专辑：正中一张朝前，两侧的封面转62°叠在一起，每翻一步下一张就转到正面。地面加上倒影。"
+    },
+    "248": {
+      "path": "motion-prompt/source/packs/lp3.md",
+      "entry": "无限画布 | Infinite canvas | 向任意方向拖动浏览，没有尽头 | 把作品集做成无限画布：可以向上下左右任意方向拖动，作品卡片重复排列，永远没有边界。"
+    },
+    "249": {
+      "path": "motion-prompt/source/packs/lp3.md",
+      "entry": "Dock 放大效果 | Dock magnification | 离光标越近的图标越大 | 把底部菜单做成 Dock 放大效果：靠近光标的图标最多放大到1.85倍，并把旁边的图标推开。"
+    },
+    "250": {
+      "path": "motion-prompt/source/packs/lp3.md",
+      "entry": "全息卡片 | Holographic card | 倾斜时彩虹光泽在表面流动 | 把会员卡做成全息卡片：朝光标方向最多倾斜24°，彩虹箔和白色反光随光标在表面流动。"
+    },
+    "251": {
+      "path": "motion-prompt/source/packs/lp3.md",
+      "entry": "图片拖尾 | Image trail | 光标经过的地方排出一串照片 | 在首屏标题上加入图片拖尾：移动光标时每0.12秒放下一张作品照片，0.85秒内缩小消失。"
+    },
+    "252": {
+      "path": "motion-prompt/source/packs/lp3.md",
+      "entry": "流体模拟 | Fluid simulation | 光标搅起旋转的彩色烟雾 | 在首屏背景加入流体模拟：光标经过的地方冒出五种颜色的烟雾，旋转着在1.4秒内淡出。"
+    },
+    "253": {
+      "path": "motion-prompt/source/packs/lp3.md",
+      "entry": "刮刮卡 | Scratch to reveal | 刮开后露出下面的图案 | 把优惠券做成刮刮卡：拖动刮过的地方才去掉表层，刮到一定程度后整层消失，大大地显示“30% OFF”。"
+    },
+    "254": {
+      "path": "motion-prompt/source/packs/lp3.md",
+      "entry": "滑动卡片 | Swipe cards | 向左或向右甩出卡片 | 把推荐食谱做成滑动卡片：向右甩出现“LIKE”印章，向左甩出现“NOPE”，卡片倾斜着飞出画面，下面的卡片移到最前。"
+    },
+    "255": {
+      "path": "motion-prompt/source/packs/lp3.md",
+      "entry": "翻牌显示（Split-flap） | Split-flap display | 像车站时刻牌一样逐字翻转更换 | 把首屏的目的地和时间做成翻牌显示：每个字的牌上下分开翻转3到5次后停在下一个字，从左边起每个字晚0.045秒开始。"
+    },
+    "256": {
+      "path": "motion-prompt/source/packs/lp3.md",
+      "entry": "FLIP 动画 | FLIP animation | 筛选后卡片滑动到新的位置重新排列 | 用 FLIP 动画做作品筛选：被筛掉的卡片缩小消失，留下的卡片在0.65秒内从原位置滑到新位置。"
+    },
+    "257": {
+      "path": "motion-prompt/source/packs/lp3.md",
+      "entry": "液态玻璃 | Liquid glass | 像水做的透镜一样弯曲背后的画面 | 把底部菜单做成液态玻璃：圆角条内把背景放大1.2倍，越靠边缘弯曲越强，最多1.7倍，上边缘加白色高光。"
+    },
+    "258": {
+      "path": "motion-prompt/source/packs/lp3.md",
+      "entry": "长虹玻璃效果 | Fluted glass | 透过竖纹玻璃看到晃动的色彩 | 在首屏右半边叠一层长虹玻璃：每条16px宽的竖纹里，把后面的颜色和文字压窄映出，竖纹左侧加高光、右侧加阴影。"
+    },
+    "259": {
+      "path": "motion-prompt/source/packs/lp3.md",
+      "entry": "液态金属 | Liquid metal | 反光像熔化的金属一样流动 | 把标题文字做成液态金属：银色、白色和蓝色的反光像熔化的金属一样不断起伏流动。"
+    },
+    "260": {
+      "path": "motion-prompt/source/packs/lp3.md",
+      "entry": "焦散 | Caustics | 水底摇曳的光网 | 把泳池页面的背景做成焦散：在蓝色到浅蓝色的水底，泛白的光网不停摇曳。"
+    },
+    "261": {
+      "path": "motion-prompt/source/packs/lp3.md",
+      "entry": "树影光斑 | Dappled light | 叶影和阳光在墙上摇曳 | 在商品页背景加入树影光斑：墙上斜照着阳光，模糊的叶影以4.7秒为周期缓缓摇曳。"
+    },
+    "262": {
+      "path": "motion-prompt/source/packs/lp3.md",
+      "entry": "等高线纹理 | Topographic contour lines | 等高线缓缓变换形状 | 把研究所活动页面的背景做成等高线纹理：浅色底上画11条深浅不同的蓝色等高线，地形缓缓起伏变化。"
+    },
+    "263": {
+      "path": "motion-prompt/source/packs/lp3.md",
+      "entry": "半色调 | Halftone | 用网点的大小呈现画面 | 把主视觉做成半色调：8px间距的网点按亮度决定大小，深蓝和中蓝两层网点以不同角度叠加。"
+    },
+    "264": {
+      "path": "motion-prompt/source/packs/lp3.md",
+      "entry": "CRT 显像管效果 | CRT effect | 用扫描线和光晕做出老式显像管的感觉 | 把游戏发布页面做成CRT显像管效果：每3px一条扫描线，红蓝色差，一条亮带从上往下滚动，四角变暗。"
+    },
+    "001": {
+      "path": "motion-prompt/source/packs/motion.md",
+      "entry": "弹性入场 | Pop-in | 元素弹跳着出现 | 让标志以弹性入场出现，时长约 0.4 s，略微超出目标尺寸后回弹。"
+    },
+    "002": {
+      "path": "motion-prompt/source/packs/motion.md",
+      "entry": "交错动画 | Stagger | 多个元素错开时间依次出现 | 用交错动画让五张卡片从左到右依次入场，每张间隔 0.08 s。"
+    },
+    "003": {
+      "path": "motion-prompt/source/packs/motion.md",
+      "entry": "放射爆发 | Burst | 元素出现时向外迸出线条和圆点 | 爱心出现时加一次放射爆发：8 根短线在 0.3 s 内淡出。"
+    },
+    "004": {
+      "path": "motion-prompt/source/packs/motion.md",
+      "entry": "线条描绘 | Line draw | 线条像被画出来一样逐渐延伸 | 让图表曲线从左侧开始，在 1.2 s 内逐渐描绘出来。"
+    },
+    "005": {
+      "path": "motion-prompt/source/packs/motion.md",
+      "entry": "遮罩显现 | Mask reveal | 文字从不可见的边界后移出 | 让标题从下方通过遮罩显现，时长 0.6 s，各行稍微错开。"
+    },
+    "006": {
+      "path": "motion-prompt/source/packs/motion.md",
+      "entry": "打字机效果 | Typewriter | 文字像打字一样逐字出现 | 给这句话添加打字机效果，每个字 0.05 s，末尾保留光标。"
+    },
+    "007": {
+      "path": "motion-prompt/source/packs/motion.md",
+      "entry": "数字递增 | Count-up | 数字快速增长到目标值 | 用数字递增让数字在 1.5 s 内从 0 增长到 1,280，末尾减速。"
+    },
+    "008": {
+      "path": "motion-prompt/source/packs/motion.md",
+      "entry": "动态排版 | Kinetic typography | 文字随含义和节奏移动、缩放与旋转 | 把旁白做成动态排版，重读词放大，并对齐节拍出现。"
+    },
+    "009": {
+      "path": "motion-prompt/source/packs/motion.md",
+      "entry": "缓动 | Easing | 动作通过加减速变化而非匀速移动 | 为这段移动添加缓出，使其逐渐减速停下。"
+    },
+    "010": {
+      "path": "motion-prompt/source/packs/motion.md",
+      "entry": "过冲回弹 | Overshoot | 越过目标后回到目标位置并停稳 | 给仪表指针加上过冲回弹：先超出目标约 10%，再回弹到位。"
+    },
+    "011": {
+      "path": "motion-prompt/source/packs/motion.md",
+      "entry": "挤压与拉伸 | Squash & stretch | 通过压扁和拉长表现弹性 | 给球落地时加上轻微的挤压与拉伸。"
+    },
+    "012": {
+      "path": "motion-prompt/source/packs/motion.md",
+      "entry": "形状变形 | Shape morph | 一种形状平滑变成另一种 | 用形状变形让圆形在 0.8 s 内变成星形，同时由蓝色变成黄色。"
+    },
+    "013": {
+      "path": "motion-prompt/source/packs/motion.md",
+      "entry": "液态动效 | Liquid motion | 形状像液体一样流动和融合 | 让标志以液态动效入场，由液滴汇聚成形。"
+    },
+    "014": {
+      "path": "motion-prompt/source/packs/motion.md",
+      "entry": "运动拖尾 | Motion trail | 运动物体身后留下逐渐淡去的轨迹 | 给飞行圆球添加五层逐渐淡出的拖尾。"
+    },
+    "015": {
+      "path": "motion-prompt/source/packs/motion.md",
+      "entry": "粒子效果 | Particles | 大量小碎片喷出并散开 | 成功时从底部喷出四种颜色的粒子，在 1.5 s 内全部落下。"
+    },
+    "016": {
+      "path": "motion-prompt/source/packs/motion.md",
+      "entry": "视差 | Parallax | 远近图层以不同速度移动形成纵深 | 把风景拆成三层，近层滚动更快，形成视差。"
+    },
+    "017": {
+      "path": "motion-prompt/source/packs/motion.md",
+      "entry": "遮罩转场 | Mask transition | 扩大的形状内部显现下一场景 | 用遮罩转场切换场景，让圆从中心在 0.7 s 内扩展开。"
+    },
+    "018": {
+      "path": "motion-prompt/source/packs/motion.md",
+      "entry": "图形转场 | Shape transition | 图形覆盖画面后揭示下一场景 | 用四条斜向色带从左侧扫入，完成图形转场。"
+    },
+    "019": {
+      "path": "motion-prompt/source/packs/motion.md",
+      "entry": "液态转场 | Liquid transition | 液体流入画面并替换场景 | 用蓝色墨水从顶部滴落铺满画面，完成液态转场。"
+    },
+    "020": {
+      "path": "motion-prompt/source/packs/motion.md",
+      "entry": "穿越缩放 | Zoom through | 放大并穿过物体进入下一场景 | 用穿越缩放加速穿过标志中字母 O 的孔洞，进入下一场景，时长 0.6 s。"
+    },
+    "021": {
+      "path": "motion-prompt/source/packs/motion.md",
+      "entry": "翻转 | Flip | 像卡片翻面一样展示另一侧 | 让价格卡片在 0.5 s 内翻转，展示背面的详情。"
+    },
+    "022": {
+      "path": "motion-prompt/source/packs/motion.md",
+      "entry": "扫光 | Light sweep | 光带扫过物体表面 | 标志停稳后，让一道柔和扫光从左上移到右下。"
+    },
+    "023": {
+      "path": "motion-prompt/source/packs/motion.md",
+      "entry": "故障效果 | Glitch | 画面像发生故障一样错位和分色 | 给标题添加 0.3 s 的轻微故障效果，少量分色，不要闪屏。"
+    },
+    "024": {
+      "path": "motion-prompt/source/packs/motion.md",
+      "entry": "冲击震动 | Impact shake | 物体落下时带动整个画面震动 | 标题落地时添加冲击震动，在 0.4 s 内停稳。"
+    },
+    "121": {
+      "path": "motion-prompt/source/packs/motion2.md",
+      "entry": "预备动作 | Anticipation | 运动前先向反方向稍稍蓄力 | 按钮向右飞出前加上预备动作：先用 0.3 s 向反方向稍稍后拉并压扁，再飞出去。"
+    },
+    "122": {
+      "path": "motion-prompt/source/packs/motion2.md",
+      "entry": "跟随动作 | Follow-through | 主体停下后，局部仍延迟摆动 | 角色停下后，给头发和旗子加上跟随动作：延迟约 0.5 s 继续摆动，然后停稳。"
+    },
+    "123": {
+      "path": "motion-prompt/source/packs/motion2.md",
+      "entry": "弹跳 | Bounce | 落下后越弹越低直至停下 | 让球从上方落下并弹跳：弹 3 次，一次比一次低。"
+    },
+    "124": {
+      "path": "motion-prompt/source/packs/motion2.md",
+      "entry": "随机抖动 | Wiggle | 小幅、随机地持续晃动 | 给通知铃铛加上轻微的随机抖动，角度最大约 10°，响铃期间一直持续。"
+    },
+    "125": {
+      "path": "motion-prompt/source/packs/motion2.md",
+      "entry": "脉冲动画 | Pulse | 像心跳一样有节奏地缩放 | 给爱心图标加上脉冲动画：每 1.2 s 放大约 10% 再恢复原样。"
+    },
+    "126": {
+      "path": "motion-prompt/source/packs/motion2.md",
+      "entry": "运动路径 | Motion path | 沿设定的曲线移动 | 让纸飞机沿这条曲线的运动路径在 4 s 内飞完，机头始终朝向前进方向。"
+    },
+    "127": {
+      "path": "motion-prompt/source/packs/motion2.md",
+      "entry": "往返循环 | Ping-pong loop | 正放后倒放，反复来回 | 让加载圆点以往返循环左右来回移动，单程 1 s。"
+    },
+    "128": {
+      "path": "motion-prompt/source/packs/motion2.md",
+      "entry": "定格动画风格 | Stop-motion style | 抽帧后动作一顿一顿 | 把这段动作做成定格动画风格：每秒 8 帧，每帧位置都轻微错开。"
+    },
+    "129": {
+      "path": "motion-prompt/source/packs/motion2.md",
+      "entry": "文字乱码效果 | Text scramble | 字符随机变换后定格为正确文字 | 让标题以文字乱码效果出现：随机字符变换约 1 s，再从左到右依次定格。"
+    },
+    "130": {
+      "path": "motion-prompt/source/packs/motion2.md",
+      "entry": "波浪文字 | Wave text | 文字像波浪一样依次上下起伏 | 让标志的文字做波浪文字动画：每个字依次错开，上下起伏约 20 px。"
+    },
+    "131": {
+      "path": "motion-prompt/source/packs/motion2.md",
+      "entry": "路径文字 | Text on a path | 文字沿线条或曲线流动 | 把宣传语做成路径文字，沿波浪线从左向右流动，每 5 s 走完一轮。"
+    },
+    "132": {
+      "path": "motion-prompt/source/packs/motion2.md",
+      "entry": "可变字体动画 | Variable font animation | 文字粗细平滑变化 | 给标题加上可变字体动画：1 s 内从 Thin 变到 Black（字重 100 到 900）。"
+    },
+    "133": {
+      "path": "motion-prompt/source/packs/motion2.md",
+      "entry": "文字遮罩 | Text mask | 镂空成文字形状，透出内部画面 | 把“OCEAN”做成文字遮罩，里面透出海浪视频，最后 1 s 显示完整画面。"
+    },
+    "134": {
+      "path": "motion-prompt/source/packs/motion2.md",
+      "entry": "中继器 | Repeater | 复制图形并排列旋转 | 用中继器把这片花瓣复制成 12 片排成圆形，每 4 s 旋转一圈。"
+    },
+    "135": {
+      "path": "motion-prompt/source/packs/motion2.md",
+      "entry": "万花筒 | Kaleidoscope | 像万花筒一样对称展开 | 在标志背后加入万花筒效果：8 等分镜像对称，一边缓慢旋转一边向外展开。"
+    },
+    "136": {
+      "path": "motion-prompt/source/packs/motion2.md",
+      "entry": "线条抖动 | Line boil | 手绘线条逐帧轻微抖动 | 给手绘插画加上线条抖动：每秒 10 帧，线条只偏移 2–3 px。"
+    },
+    "137": {
+      "path": "motion-prompt/source/packs/motion2.md",
+      "entry": "推入转场 | Push transition | 下一画面把当前画面推出 | 用推入转场切到下一张幻灯片，从右侧在 0.8 s 内推入。"
+    },
+    "138": {
+      "path": "motion-prompt/source/packs/motion2.md",
+      "entry": "百叶窗转场 | Blinds transition | 从细条缝隙中打开下一画面 | 用百叶窗转场切换场景：7 条横向条带，在 1 s 内打开。"
+    },
+    "139": {
+      "path": "motion-prompt/source/packs/motion2.md",
+      "entry": "立方体转场 | Cube transition | 像立方体旋转一样切换画面 | 商品照片用立方体转场切换，向左转 90°，时长 0.8 s。"
+    },
+    "140": {
+      "path": "motion-prompt/source/packs/motion2.md",
+      "entry": "翻页转场 | Page curl | 像纸张一样卷起，翻到下一页 | 用翻页转场进入下一章，从右下角在 1.2 s 内翻起。"
+    },
+    "141": {
+      "path": "motion-prompt/source/packs/motion2.md",
+      "entry": "像素化转场 | Pixelate | 马赛克逐渐变粗后切换画面 | 用像素化转场切换：0.6 s 内马赛克逐渐变粗，在最粗时切到下一画面。"
+    },
+    "142": {
+      "path": "motion-prompt/source/packs/motion2.md",
+      "entry": "玻璃碎裂 | Shatter | 像玻璃一样碎裂，碎片飞散 | 标题出现前，用玻璃碎裂打碎前一画面：先出现裂纹，碎片再在约 1 s 内落下。"
+    },
+    "143": {
+      "path": "motion-prompt/source/packs/motion2.md",
+      "entry": "爆炸图 | Exploded view | 零件分离，展示内部结构 | 展示产品的爆炸图：4 个零件在 1 s 内分开，并分别标上名称。"
+    },
+    "144": {
+      "path": "motion-prompt/source/packs/motion2.md",
+      "entry": "分屏 | Split screen | 分割画面，同时展示多个场景 | 用分屏同时展示三个场景：从一个画面分成两个，再分成三个，每步 0.5 s。"
+    },
+    "097": {
+      "path": "motion-prompt/source/packs/photo.md",
+      "entry": "逆光 | Backlighting | 光源位于主体后方 | 草地人像用逆光，低处太阳正对头后，发丝边缘发亮，带柔和薄雾。"
+    },
+    "098": {
+      "path": "motion-prompt/source/packs/photo.md",
+      "entry": "轮廓光 | Rim light | 后侧光勾勒主体边缘 | 黑色背景人像，两侧后方打轮廓光，脸保持暗，只让头肩轮廓发亮。"
+    },
+    "099": {
+      "path": "motion-prompt/source/packs/photo.md",
+      "entry": "剪影 | Silhouette | 主体成为明亮背景前的深色轮廓 | 夕阳海滩上跳跃的人物剪影，按天空曝光，让人物和棕榈树变成纯黑。"
+    },
+    "100": {
+      "path": "motion-prompt/source/packs/photo.md",
+      "entry": "分割光 | Split lighting | 侧面光让脸一半明亮、一半阴暗 | 人像采用分割光，灯在侧面 90°，以鼻梁为界，另一半脸处于阴影。"
+    },
+    "101": {
+      "path": "motion-prompt/source/packs/photo.md",
+      "entry": "伦勃朗光 | Rembrandt lighting | 侧上方光在背光脸颊留下亮三角 | 老人肖像用伦勃朗光，从侧上方 45° 打光，背光侧脸颊留一小块三角亮区。"
+    },
+    "102": {
+      "path": "motion-prompt/source/packs/photo.md",
+      "entry": "蝴蝶光 | Butterfly lighting | 正面高位光在鼻下形成蝶形阴影 | 美妆人像用蝴蝶光：灯在正前方、高于面部约 45°，鼻下留出小小的蝶形阴影。"
+    },
+    "103": {
+      "path": "motion-prompt/source/packs/photo.md",
+      "entry": "黄金时刻 | Golden hour | 日出后或日落前的低角度暖光 | 黄金时刻的田野人物，太阳接近地平线，长阴影，整体暖橙色。"
+    },
+    "104": {
+      "path": "motion-prompt/source/packs/photo.md",
+      "entry": "蓝调时刻 | Blue hour | 日落后或日出前的深蓝天空时段 | 蓝调时刻的港口城市，深蓝天空，暖窗灯和路灯倒映水面。"
+    },
+    "105": {
+      "path": "motion-prompt/source/packs/photo.md",
+      "entry": "散景 | Bokeh | 失焦光点化为柔和光斑 | 夜间城市人像，人物清晰，身后街灯形成大圆散景，光圈 f/1.4。"
+    },
+    "106": {
+      "path": "motion-prompt/source/packs/photo.md",
+      "entry": "移轴效果 | Tilt-shift | 通过选择性模糊让实景像微缩模型 | 高角度城镇图做移轴效果，仅中间窄带清晰，上下强模糊，颜色鲜艳，像微缩模型。"
+    },
+    "107": {
+      "path": "motion-prompt/source/packs/photo.md",
+      "entry": "长曝光 | Long exposure | 延长快门时间，让移动光源留下轨迹 | 夜间道路用 8 s 长曝光，让车辆消失，只留白色车头灯与红色尾灯轨迹。"
+    },
+    "108": {
+      "path": "motion-prompt/source/packs/photo.md",
+      "entry": "追随拍摄 | Panning shot | 跟随运动主体，使背景产生拖影 | 用 1/15 s 快门追拍驶过的红车，让车身清晰，身后树木建筑横向拖影。"
+    },
+    "109": {
+      "path": "motion-prompt/source/packs/photo.md",
+      "entry": "镜头眩光 | Lens flare | 强光在镜头内产生光环和光斑 | 山景中太阳入画，彩色眩光沿太阳经过画面中心延伸至对侧。"
+    },
+    "110": {
+      "path": "motion-prompt/source/packs/photo.md",
+      "entry": "鱼眼镜头 | Fisheye lens | 超广角使中心鼓起、直线弯曲 | 城市街道用 180° 鱼眼视角，建筑边缘向外弯曲。"
+    },
+    "111": {
+      "path": "motion-prompt/source/packs/photo.md",
+      "entry": "色差 | Chromatic aberration | 高反差边缘出现不同颜色的色边 | 给白色天空前的黑色树枝加上轻微色差，边缘出现红色与蓝紫色的色边，越靠近画面边缘越明显。"
+    },
+    "112": {
+      "path": "motion-prompt/source/packs/photo.md",
+      "entry": "暗角 | Vignette | 画面四角变暗，视线集中到中央 | 海滩照片加明显暗角，四角逐渐变暗，将视线引向中央人物。"
+    },
+    "113": {
+      "path": "motion-prompt/source/packs/photo.md",
+      "entry": "高调 | High-key | 整体明亮、接近白色且阴影很浅 | 白桌上的杯瓶静物用高调，纯白背景、极浅阴影，只保留浅色调。"
+    },
+    "114": {
+      "path": "motion-prompt/source/packs/photo.md",
+      "entry": "低调 | Low-key | 以暗色为主，只突出受光部分 | 黑底威士忌瓶用低调，单侧光，只留受光边缘，大部分画面深黑。"
+    },
+    "115": {
+      "path": "motion-prompt/source/packs/photo.md",
+      "entry": "黑白 | Black and white | 去除颜色，仅保留明暗 | 海滩快照转黑白，稍提高对比度，保留天空和沙地的明度差。"
+    },
+    "116": {
+      "path": "motion-prompt/source/packs/photo.md",
+      "entry": "双色调 | Duotone | 用一种颜色映射暗部，另一种映射亮部 | 人像用藏蓝与粉色双色调，暗部藏蓝、亮部粉色，不引入其他颜色。"
+    },
+    "117": {
+      "path": "motion-prompt/source/packs/photo.md",
+      "entry": "青橙色调 | Teal and orange | 阴影偏青，肤色与高光偏橙 | 城市步行人物用电影青橙色调，阴影和天空偏青，皮肤和阳光偏橙。"
+    },
+    "118": {
+      "path": "motion-prompt/source/packs/photo.md",
+      "entry": "胶片颗粒 | Film grain | 画面覆盖细微胶片质感颗粒 | 海滩照片加细微胶片颗粒，遍布全图，黑位稍抬高并偏暖。"
+    },
+    "119": {
+      "path": "motion-prompt/source/packs/photo.md",
+      "entry": "漏光 | Light leak | 红橙色光像漏入胶片一样侵入画面 | 夏日回忆照片右边缘漏入红橙色光。"
+    },
+    "120": {
+      "path": "motion-prompt/source/packs/photo.md",
+      "entry": "双重曝光 | Double exposure | 两幅影像叠合在同一画面 | 用双重曝光把森林山景叠在侧脸剪影上：白色背景，只在人物轮廓内显示风景。"
+    },
+    "049": {
+      "path": "motion-prompt/source/packs/ui.md",
+      "entry": "模态对话框 | Modal dialog | 打开浮窗并暂时阻止操作背景 | 点击删除按钮后显示模态确认对话框，页面变暗约 40%，用 0.3 s 淡入并略微放大。"
+    },
+    "050": {
+      "path": "motion-prompt/source/packs/ui.md",
+      "entry": "抽屉面板 | Drawer (Off-canvas) | 从屏幕侧边滑出的面板 | 点击菜单按钮后从左侧打开抽屉，宽度占屏幕 40%，用 0.4 s 滑入，页面略微变暗。"
+    },
+    "051": {
+      "path": "motion-prompt/source/packs/ui.md",
+      "entry": "底部面板 | Bottom sheet | 从屏幕底部升起的面板 | 点击查看详情后弹出高度占屏幕 40% 的底部面板，0.4 s 升起，向下拖动关闭。"
+    },
+    "052": {
+      "path": "motion-prompt/source/packs/ui.md",
+      "entry": "折叠面板 | Accordion | 点击标题展开或收起内容 | 把常见问题做成折叠面板，点击后在 0.35 s 内展开，箭头旋转 180°。"
+    },
+    "053": {
+      "path": "motion-prompt/source/packs/ui.md",
+      "entry": "下拉选择框 | Dropdown (select) | 点击字段展开选项列表 | 把地区字段做成下拉选择框，0.25 s 展开下方选项，选中后回填并收起。"
+    },
+    "054": {
+      "path": "motion-prompt/source/packs/ui.md",
+      "entry": "文字提示 | Tooltip | 悬停时显示简短说明 | 给问号图标加文字提示，悬停 0.2 s 后在上方显示，移开即隐藏。"
+    },
+    "055": {
+      "path": "motion-prompt/source/packs/ui.md",
+      "entry": "气泡卡片 | Popover | 点击后显示指向触发按钮的小面板 | 给详情按钮加右侧气泡卡片，0.3 s 展开，点击确定关闭。"
+    },
+    "056": {
+      "path": "motion-prompt/source/packs/ui.md",
+      "entry": "轻提示 | Toast notification | 短消息出现后自动消失 | 保存后在右下显示已保存轻提示，0.35 s 从右侧滑入，2 s 后自动消失。"
+    },
+    "057": {
+      "path": "motion-prompt/source/packs/ui.md",
+      "entry": "标签页 | Tabs | 点击标签切换内容面板 | 价格页顶部放三个标签页，下划线用 0.25 s 滑动，内容用 0.2 s 叠化。"
+    },
+    "058": {
+      "path": "motion-prompt/source/packs/ui.md",
+      "entry": "轮播图 | Carousel | 横向滑动切换展示项 | 把顶部图片做成轮播图，右箭头每次用 0.4 s 切一张，下方显示位置圆点。"
+    },
+    "059": {
+      "path": "motion-prompt/source/packs/ui.md",
+      "entry": "开关 | Toggle switch | 切换设置的开启与关闭状态 | 通知设置使用开关，滑块用 0.2 s 移动，开启时轨道变蓝。"
+    },
+    "060": {
+      "path": "motion-prompt/source/packs/ui.md",
+      "entry": "分段控制器 | Segmented control | 一排相连按钮用于切换视图 | 图表上方加日、周、月分段控制器，选中背景用 0.25 s 滑动，图表同步变化。"
+    },
+    "061": {
+      "path": "motion-prompt/source/packs/ui.md",
+      "entry": "筛选标签 | Filter chips | 点击小标签组合筛选条件 | 列表上方加入筛选标签，选中后打勾并变蓝，0.15 s 内更新列表。"
+    },
+    "062": {
+      "path": "motion-prompt/source/packs/ui.md",
+      "entry": "范围滑块 | Range slider | 双滑块选择最小值与最大值 | 价格筛选改用范围滑块：两个滑块，拖动时在气泡中显示各自数值。"
+    },
+    "063": {
+      "path": "motion-prompt/source/packs/ui.md",
+      "entry": "步进器 | Stepper (+/−) | 通过加减按钮逐次修改数值 | 数量字段使用步进器，加减每次变化 1，数字每次用 0.25 s 轻弹一下。"
+    },
+    "064": {
+      "path": "motion-prompt/source/packs/ui.md",
+      "entry": "分页 | Pagination | 通过页码切换列表页面 | 搜索结果下方加分页，当前页蓝色圆圈用 0.2 s 移动，并替换列表内容。"
+    },
+    "065": {
+      "path": "motion-prompt/source/packs/ui.md",
+      "entry": "汉堡菜单 | Hamburger menu | 三横线图标点击后展开菜单 | 移动端页头右侧放汉堡菜单，点击后用 0.3 s 变成 ×，菜单从顶部展开。"
+    },
+    "066": {
+      "path": "motion-prompt/source/packs/ui.md",
+      "entry": "面包屑导航 | Breadcrumbs | 显示页面层级位置的链接路径 | 文章上方加首页 › 课程 › 网页设计面包屑，当前页加粗且不作为链接。"
+    },
+    "067": {
+      "path": "motion-prompt/source/packs/ui.md",
+      "entry": "巨型菜单 | Mega menu | 主导航展开的宽幅分组链接面板 | 给页头的“产品”加上巨型菜单：悬停后用 0.25 s 展开全宽面板，包含三列链接和一张图。"
+    },
+    "068": {
+      "path": "motion-prompt/source/packs/ui.md",
+      "entry": "步骤指示器 | Step indicator | 显示流程的当前步骤与进度 | 注册表单顶部放信息、确认、支付、完成四步指示器，已完成步骤显示勾。"
+    },
+    "069": {
+      "path": "motion-prompt/source/packs/ui.md",
+      "entry": "骨架屏 | Skeleton screen | 加载时以灰色块预示内容布局 | 列表加载时显示骨架屏，灰块形状对应内容，每 0.9 s 从左向右扫一道光。"
+    },
+    "070": {
+      "path": "motion-prompt/source/packs/ui.md",
+      "entry": "加载转圈 | Spinner | 旋转圆环表示等待 | 发送时在表单上方显示每秒转一圈多的加载圆环，完成后换成蓝色勾。"
+    },
+    "071": {
+      "path": "motion-prompt/source/packs/ui.md",
+      "entry": "徽标 | Badge | 用小圆点或数字显示数量 | 页头铃铛上显示未读数徽标，数量增加时弹跳 0.3 s，打开后消失。"
+    },
+    "072": {
+      "path": "motion-prompt/source/packs/ui.md",
+      "entry": "空状态 | Empty state | 列表没有内容时显示的界面 | 列表为空时显示空状态：线描图标、“暂无内容”和添加按钮，用 0.35 s 淡入。"
+    }
+  }
+}

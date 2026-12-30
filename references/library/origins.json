@@ -1,0 +1,210 @@
+{
+  "mg-styles-15/source/prompts/05-cel-boil.md": {
+    "original": "mg-styles-15/source/prompts/05-cel-boil.md",
+    "sha256": "ec64b2dea47a557f8506f3e913d2b7a3e4e0efddf9bf0309ffdea40e9116dd68"
+  },
+  "mg-styles-15/source/prompts/03-isometric.md": {
+    "original": "mg-styles-15/source/prompts/03-isometric.md",
+    "sha256": "5ace3ffa0d9e4a4a701ae442c102762fcd922229003d675a48f4aa5eb54011e2"
+  },
+  "mg-styles-15/source/prompts/01-flat-vector.md": {
+    "original": "mg-styles-15/source/prompts/01-flat-vector.md",
+    "sha256": "0599f4dadbc163066d70e5b98afa190a5580ee00e14bd1ce3473ce8f14c48cf3"
+  },
+  "mg-styles-15/source/prompts/02-line-art.md": {
+    "original": "mg-styles-15/source/prompts/02-line-art.md",
+    "sha256": "1e61c9fcf80059a20029516f3d0fd016e849d98bb69bdcbf8b63a9e53759d3ce"
+  },
+  "mg-styles-15/source/prompts/04-3d-render.md": {
+    "original": "mg-styles-15/source/prompts/04-3d-render.md",
+    "sha256": "93e7cb0b54cbc6991d4856140afe050cc84e4c6298ac06e369da6a829904521b"
+  },
+  "mg-styles-15/source/prompts/08-morph.md": {
+    "original": "mg-styles-15/source/prompts/08-morph.md",
+    "sha256": "75c9e2bb8ca1edbba5686b431ff85e5ee99be1188e84184d9a105e12c0da63aa"
+  },
+  "mg-styles-15/source/prompts/19-paperclip.md": {
+    "original": "mg-styles-15/source/prompts/19-paperclip.md",
+    "sha256": "808ccae55d57005eefdc78c06007bc324195063faac80d8c47136ff050b4ea05"
+  },
+  "mg-styles-15/source/prompts/22-hud.md": {
+    "original": "mg-styles-15/source/prompts/22-hud.md",
+    "sha256": "42e7ba11855ecba90ab9bea4f6963d56f725dbbfd32ff637daebf9428fabb2c9"
+  },
+  "mg-styles-15/source/prompts/06-collage.md": {
+    "original": "mg-styles-15/source/prompts/06-collage.md",
+    "sha256": "556478d4122d1db0535656998f64da8d1805505b14c9eb623f002d3b6aef688d"
+  },
+  "mg-styles-15/source/prompts/12-aurora-glass.md": {
+    "original": "mg-styles-15/source/prompts/12-aurora-glass.md",
+    "sha256": "c5e68258e5ae0a5e1c5c3a05c4651a9efb5472da6098f17d468442382b3004b3"
+  },
+  "mg-styles-15/source/prompts/09-bauhaus.md": {
+    "original": "mg-styles-15/source/prompts/09-bauhaus.md",
+    "sha256": "061828b54389f932f7914bdbc6e5afc25c394a401bcdf06111b7f4687d9f89f5"
+  },
+  "mg-styles-15/source/prompts/10-synthwave.md": {
+    "original": "mg-styles-15/source/prompts/10-synthwave.md",
+    "sha256": "a12b216b68afc2fbe51cfe1a410b6eebd71b5cc82f42a2e8c5ca0d85de8747d5"
+  },
+  "mg-styles-15/source/prompts/20-pixel.md": {
+    "original": "mg-styles-15/source/prompts/20-pixel.md",
+    "sha256": "6eeeb3d60c6a0a1a52417bc6e71c5600113cb62202a623b408460485c96fa9ef"
+  },
+  "mg-styles-15/source/prompts/07-liquid.md": {
+    "original": "mg-styles-15/source/prompts/07-liquid.md",
+    "sha256": "7c41e4409bf83fdb8a53ceae1dafd90efc72b2fb1d42654e30f294169ecee379"
+  },
+  "mg-styles-15/source/prompts/18-hanazi.md": {
+    "original": "mg-styles-15/source/prompts/18-hanazi.md",
+    "sha256": "7d6bc0e6e3712778a2ed849fab1a358055d2dfc88cbddc1a27b5694c2f25be69"
+  },
+  "mg-styles-15/source/template.md": {
+    "original": "mg-styles-15/source/template.md",
+    "sha256": "258709df6bfe71a53a1f9e05d6a130dece77751e667e096ed91d9809aaa24370"
+  },
+  "mg-styles-15/source/rubric.md": {
+    "original": "mg-styles-15/source/rubric.md",
+    "sha256": "1cb93025d54407317c15005ad58bd47389baa9532f4ed359161247fb0def375a"
+  },
+  "mg-styles-15/source/README.md": {
+    "original": "mg-styles-15/source/README.md",
+    "sha256": "b02caec51895304cfaf4c89c703c863bc751bfcf26d0cf6bf3453d631eb233e1"
+  },
+  "mg-styles-15/skill.yaml": {
+    "original": "mg-styles-15/skill.yaml",
+    "sha256": "daccbade05bfe0b828e8a5137dcac3601815e157f3c7387df3084756d2fbb172"
+  },
+  "mg-styles-15/guide.md": {
+    "original": "mg-styles-15/SKILL.md",
+    "sha256": "211e8bc29d0f5a19e6499a0c37149d116b4cc88876776a672800e960317139eb"
+  },
+  "motion-prompt/source/packs/motion.md": {
+    "original": "motion-prompt/source/packs/motion.md",
+    "sha256": "83ee4270b9806db02ee6adfa942672a7020d933bdffe20db3c32118d3470ae3d"
+  },
+  "motion-prompt/source/packs/camera.md": {
+    "original": "motion-prompt/source/packs/camera.md",
+    "sha256": "449f1603d94acd4c387a9bdfb5c33f6cb3aaf8222641fcd044852265648ffd87"
+  },
+  "motion-prompt/source/packs/ui.md": {
+    "original": "motion-prompt/source/packs/ui.md",
+    "sha256": "65ca9bd620967e77cc1540832cb6144b510007de604b5aa7a45bfef98c232241"
+  },
+  "motion-prompt/source/packs/lp.md": {
+    "original": "motion-prompt/source/packs/lp.md",
+    "sha256": "e3715bff6dbedf3b3c09fdfa82c69af89f2843ec297e254d7529db3bcba11571"
+  },
+  "motion-prompt/source/packs/photo.md": {
+    "original": "motion-prompt/source/packs/photo.md",
+    "sha256": "b9b12802e9356398b743e1895dfc3ccb9ee65aa03c7ad351aef2d1221378a435"
+  },
+  "motion-prompt/source/packs/motion2.md": {
+    "original": "motion-prompt/source/packs/motion2.md",
+    "sha256": "e6db2bc6e233d3187bb8787c5a0b5396bf3c544212f46a374f934b9849770dfa"
+  },
+  "motion-prompt/source/packs/lp2.md": {
+    "original": "motion-prompt/source/packs/lp2.md",
+    "sha256": "c8a47f01ee676076de07b7806828c691512f110ed4d96a5c5e49b6e8a31491a6"
+  },
+  "motion-prompt/source/packs/camera2.md": {
+    "original": "motion-prompt/source/packs/camera2.md",
+    "sha256": "172ea9e5c331f41c52230514a66bdbcc3455f006133a400e018050d1da229871"
+  },
+  "motion-prompt/source/packs/artstyle.md": {
+    "original": "motion-prompt/source/packs/artstyle.md",
+    "sha256": "50fa5a061c01fea85d10bf80b73f0088137a723b509fdfb33b7d56ca10823e1c"
+  },
+  "motion-prompt/source/packs/diagram.md": {
+    "original": "motion-prompt/source/packs/diagram.md",
+    "sha256": "3a53d871f2c9aa9744be1971915e15380fbcbdf2155e9a6bac392f5adec744e5"
+  },
+  "motion-prompt/source/packs/lp3.md": {
+    "original": "motion-prompt/source/packs/lp3.md",
+    "sha256": "dd04b4665e9f8b543a14cbcc590ea4a34b2b6c247b4b4962243da13e4453c4cb"
+  },
+  "motion-prompt/source/references/porting.md": {
+    "original": "motion-prompt/source/references/porting.md",
+    "sha256": "4c98715d6172aef55e85abb00390f1dadbc3cb9e35eb61a7e0a7233ca3f5267c"
+  },
+  "motion-prompt/skill.yaml": {
+    "original": "motion-prompt/skill.yaml",
+    "sha256": "d1549822df5ad9af05d78f7d833de8fa0708629c701e5f5804cdb64d00450f45"
+  },
+  "motion-prompt/guide.md": {
+    "original": "motion-prompt/SKILL.md",
+    "sha256": "e8c032c6bbc28210bcd4ac72bf3fc3365e6d26ac7898389a673ae175bada41ae"
+  },
+  "motion-design/source/guide.md": {
+    "original": "motion-design/source/guide.md",
+    "sha256": "c639050706d07e62501db06c90c644d24d4815d5c05908b64771e1bf775778d7"
+  },
+  "motion-design/skill.yaml": {
+    "original": "motion-design/skill.yaml",
+    "sha256": "917188ae10fb31a9174abb7492ab21906993aff6d573f9a6a0eddc0946fb6ae0"
+  },
+  "motion-design/guide.md": {
+    "original": "motion-design/SKILL.md",
+    "sha256": "48dc5f71506ce73380f6e64e50ac0ea5945fb60c5cece31a546ef232ce2dab21"
+  },
+  "video-prompt-pro/source/prompts.json": {
+    "original": "video-prompt-pro/source/prompts.json",
+    "sha256": "353d64441cc41d4d38c180128ea66150bb34b3d5a0339971450ba6472801ca5e"
+  },
+  "video-prompt-pro/skill.yaml": {
+    "original": "video-prompt-pro/skill.yaml",
+    "sha256": "b5074e3ce3696e6f449628b9fc0747865eff1f2b5b91092fc6fce04d5e260a63"
+  },
+  "video-prompt-pro/guide.md": {
+    "original": "video-prompt-pro/SKILL.md",
+    "sha256": "2298f390ce8d11502cbca686b98114ec7e5e08eb61e899fcaff8ef0b50759b45"
+  },
+  "cinematic-video-master/source/references/cinematic-camera-storyboard.md": {
+    "original": "cinematic-video-master/source/references/cinematic-camera-storyboard.md",
+    "sha256": "1fcc8fa709397eba072fcf86f6a720b144038bd6e2d23a2d5bd840555b647c51"
+  },
+  "cinematic-video-master/source/references/cinematic-landscape.md": {
+    "original": "cinematic-video-master/source/references/cinematic-landscape.md",
+    "sha256": "82a6862bd9d349922455939cf4273916b5e2dfc1821706a7b8b332988ec51216"
+  },
+  "cinematic-video-master/source/references/consistency.md": {
+    "original": "cinematic-video-master/source/references/consistency.md",
+    "sha256": "8c1b4bc7648240df627367ab56e846d5c65b397f6e51f6aee5a946d4725c73f8"
+  },
+  "cinematic-video-master/source/references/life-documentary.md": {
+    "original": "cinematic-video-master/source/references/life-documentary.md",
+    "sha256": "8e0d3dd30238bf6e85f142d8d6b2c0e725735a4a0b8f083b0936357688db4906"
+  },
+  "cinematic-video-master/source/references/model-notes.md": {
+    "original": "cinematic-video-master/source/references/model-notes.md",
+    "sha256": "f9ea5e566271dfaf4bbd9789b55800fbae6563f0bb0bd175b35df0f95dd7223f"
+  },
+  "cinematic-video-master/source/references/prompt-template.md": {
+    "original": "cinematic-video-master/source/references/prompt-template.md",
+    "sha256": "bd352a0a8352b3c846a478162ca548e50df7dc626add8769b4cfd741fa369194"
+  },
+  "cinematic-video-master/source/references/stitch-workflow.md": {
+    "original": "cinematic-video-master/source/references/stitch-workflow.md",
+    "sha256": "4735b9dd776d4e30562a9b557ac239dc790e908fdbee49649612721de0d20d40"
+  },
+  "cinematic-video-master/source/references/ultra-realistic-portrait.md": {
+    "original": "cinematic-video-master/source/references/ultra-realistic-portrait.md",
+    "sha256": "cc8934de448ad4375b3afefbc499138cf74000c95bf6d5781963a6f61959f891"
+  },
+  "cinematic-video-master/source/guide.md": {
+    "original": "cinematic-video-master/source/guide.md",
+    "sha256": "3fa9ac33cbf3c7676ad02e81545b777e0774273c575a9e6f122f308433b31048"
+  },
+  "cinematic-video-master/guide.md": {
+    "original": "cinematic-video-master/SKILL.md",
+    "sha256": "6c802d7374e3c3f0ebb6dbfa3f0553628f50bd4752f4fd303c5858c5a5197f05"
+  },
+  "cinematic-video-master/skill.yaml": {
+    "original": "cinematic-video-master/skill.yaml",
+    "sha256": "e4709707185f30b7b38d6295697d13cceb734113aedc108f22bb5528f419d48e"
+  },
+  "00-总说明.md": {
+    "original": "00-总说明.md",
+    "sha256": "0bf88e7dfc82f7a76e447f0a42e4171dc565991b957d9c9944f99c42fe1ed813"
+  }
+}

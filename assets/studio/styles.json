@@ -1,0 +1,1403 @@
+{
+ "styles": [
+  {
+   "id": "01",
+   "name": "逐帧手绘",
+   "group": "实验",
+   "art": "ink",
+   "colors": [
+    "#fff4d9",
+    "#21212c",
+    "#ee6041"
+   ],
+   "font": "手写",
+   "material": "纸纹铅笔",
+   "motion": "线条隔帧轻颤",
+   "use": "故事、生活手记",
+   "avoid": "轮廓漂移",
+   "layout": "形体节奏主导，保留稳定锚点",
+   "transition": "形态匹配切",
+   "cost": "中",
+   "level": 4
+  },
+  {
+   "id": "02",
+   "name": "等距 2.5D",
+   "group": "三维",
+   "art": "cube",
+   "colors": [
+    "#e3f3ff",
+    "#13315a",
+    "#1476de"
+   ],
+   "font": "几何",
+   "material": "哑光积木",
+   "motion": "模块沿轴组装",
+   "use": "架构、城市系统",
+   "avoid": "混用透视",
+   "layout": "前后景尺度对照，固定光向",
+   "transition": "同轴环绕换景",
+   "cost": "高",
+   "level": 3
+  },
+  {
+   "id": "03",
+   "name": "扁平矢量",
+   "group": "平面",
+   "art": "geo",
+   "colors": [
+    "#ffe28c",
+    "#14294a",
+    "#ef5c45"
+   ],
+   "font": "黑体",
+   "material": "纯色块",
+   "motion": "按语义分层滑入",
+   "use": "入门科普、公益",
+   "avoid": "投影堆叠",
+   "layout": "模块化网格，单一阅读动线",
+   "transition": "色块推切",
+   "cost": "轻",
+   "level": 3
+  },
+  {
+   "id": "04",
+   "name": "线条艺术",
+   "group": "极简",
+   "art": "ink",
+   "colors": [
+    "#fffdf5",
+    "#192728",
+    "#307e76"
+   ],
+   "font": "细黑",
+   "material": "钢笔细线",
+   "motion": "路径逐段描边",
+   "use": "建筑、结构演示",
+   "avoid": "线宽跳变",
+   "layout": "非对称留白，锚定基线",
+   "transition": "遮罩切换",
+   "cost": "轻",
+   "level": 2
+  },
+  {
+   "id": "05",
+   "name": "三维渲染",
+   "group": "三维",
+   "art": "orb",
+   "colors": [
+    "#272335",
+    "#fff1de",
+    "#efa869"
+   ],
+   "font": "几何",
+   "material": "陶瓷柔光",
+   "motion": "弧轨绕拍",
+   "use": "产品外观",
+   "avoid": "悬浮无接触影",
+   "layout": "前后景尺度对照，固定光向",
+   "transition": "同轴环绕换景",
+   "cost": "高",
+   "level": 3
+  },
+  {
+   "id": "06",
+   "name": "形状变形",
+   "group": "实验",
+   "art": "fluid",
+   "colors": [
+    "#521fb6",
+    "#ffffe8",
+    "#c6ff5d"
+   ],
+   "font": "几何",
+   "material": "弹性轮廓",
+   "motion": "锚点连续变形",
+   "use": "品牌标识、概念转换",
+   "avoid": "轮廓突然断裂",
+   "layout": "形体节奏主导，保留稳定锚点",
+   "transition": "形态匹配切",
+   "cost": "中",
+   "level": 4
+  },
+  {
+   "id": "07",
+   "name": "贴纸解说",
+   "group": "知识",
+   "art": "sticker",
+   "colors": [
+    "#ffe6f0",
+    "#411941",
+    "#f35374"
+   ],
+   "font": "圆体",
+   "material": "模切白边",
+   "motion": "跟随语句弹出",
+   "use": "生活技巧、趣味口播",
+   "avoid": "遮挡人脸",
+   "layout": "主体与注释双区，标签不交叉",
+   "transition": "沿因果路径衔接",
+   "cost": "中",
+   "level": 2
+  },
+  {
+   "id": "08",
+   "name": "赛博 HUD",
+   "group": "科技",
+   "art": "hud",
+   "colors": [
+    "#061a23",
+    "#e1fff8",
+    "#3ce9c7"
+   ],
+   "font": "等宽",
+   "material": "扫描发光",
+   "motion": "径向锁定目标",
+   "use": "网络安全、航天",
+   "avoid": "无意义乱码",
+   "layout": "前中远三层，保持主标题净空",
+   "transition": "沿光路接镜",
+   "cost": "中",
+   "level": 3
+  },
+  {
+   "id": "09",
+   "name": "拼贴剪纸",
+   "group": "实验",
+   "art": "paper",
+   "colors": [
+    "#eee7ca",
+    "#1d2831",
+    "#e45333"
+   ],
+   "font": "宋体",
+   "material": "撕纸油墨",
+   "motion": "错帧揭开纸层",
+   "use": "文化报道、历史",
+   "avoid": "层次糊成一团",
+   "layout": "形体节奏主导，保留稳定锚点",
+   "transition": "形态匹配切",
+   "cost": "中",
+   "level": 4
+  },
+  {
+   "id": "10",
+   "name": "极光玻璃",
+   "group": "科技",
+   "art": "glass",
+   "colors": [
+    "#101536",
+    "#f3f9ff",
+    "#78fbe3"
+   ],
+   "font": "几何",
+   "material": "雾面折射",
+   "motion": "柔光扫过玻璃边缘",
+   "use": "人工智能、云产品",
+   "avoid": "浅字压亮斑",
+   "layout": "前中远三层，保持主标题净空",
+   "transition": "沿光路接镜",
+   "cost": "中",
+   "level": 3
+  },
+  {
+   "id": "11",
+   "name": "几何包豪斯",
+   "group": "平面",
+   "art": "geo",
+   "colors": [
+    "#f4e7cd",
+    "#151b27",
+    "#d43727"
+   ],
+   "font": "黑体",
+   "material": "原色油墨",
+   "motion": "圆方沿网格咬合",
+   "use": "设计展、创意节",
+   "avoid": "随意圆角",
+   "layout": "模块化网格，单一阅读动线",
+   "transition": "色块推切",
+   "cost": "轻",
+   "level": 3
+  },
+  {
+   "id": "12",
+   "name": "合成波 VHS",
+   "group": "实验",
+   "art": "retro",
+   "colors": [
+    "#23123f",
+    "#fff1cb",
+    "#ff68af"
+   ],
+   "font": "等宽",
+   "material": "扫描线霓虹",
+   "motion": "地平线向前滚动",
+   "use": "复古音乐节、街机",
+   "avoid": "全屏强闪",
+   "layout": "形体节奏主导，保留稳定锚点",
+   "transition": "形态匹配切",
+   "cost": "中",
+   "level": 4
+  },
+  {
+   "id": "13",
+   "name": "像素风",
+   "group": "游戏",
+   "art": "pixel",
+   "colors": [
+    "#102444",
+    "#f6edc2",
+    "#47dbab"
+   ],
+   "font": "等宽",
+   "material": "低分辨率方格",
+   "motion": "整像素步进",
+   "use": "独立游戏、闯关",
+   "avoid": "亚像素模糊",
+   "layout": "主体轮廓先行，避开界面区",
+   "transition": "方向匹配切",
+   "cost": "高",
+   "level": 4
+  },
+  {
+   "id": "14",
+   "name": "液态流动",
+   "group": "三维",
+   "art": "fluid",
+   "colors": [
+    "#122f52",
+    "#f5ffff",
+    "#61d8fa"
+   ],
+   "font": "圆体",
+   "material": "透明水凝胶",
+   "motion": "形体聚合再分离",
+   "use": "饮品、流动数据",
+   "avoid": "黏连遮字",
+   "layout": "前后景尺度对照，固定光向",
+   "transition": "同轴环绕换景",
+   "cost": "高",
+   "level": 3
+  },
+  {
+   "id": "15",
+   "name": "综艺字幕",
+   "group": "平面",
+   "art": "sticker",
+   "colors": [
+    "#ffe55f",
+    "#1e1633",
+    "#ff4e42"
+   ],
+   "font": "黑体",
+   "material": "描边贴字",
+   "motion": "重音处挤压回弹",
+   "use": "娱乐短片、反应镜头",
+   "avoid": "整句持续抖动",
+   "layout": "模块化网格，单一阅读动线",
+   "transition": "色块推切",
+   "cost": "轻",
+   "level": 3
+  },
+  {
+   "id": "16",
+   "name": "瑞士极简",
+   "group": "极简",
+   "art": "swiss",
+   "colors": [
+    "#f4f2eb",
+    "#151616",
+    "#e43824"
+   ],
+   "font": "黑体",
+   "material": "无涂布纸",
+   "motion": "网格切分与遮罩揭字",
+   "use": "设计品牌、技术报告",
+   "avoid": "斜向装饰干扰基线",
+   "layout": "非对称留白，锚定基线",
+   "transition": "遮罩切换",
+   "cost": "轻",
+   "level": 2
+  },
+  {
+   "id": "17",
+   "name": "日式留白",
+   "group": "极简",
+   "art": "sun",
+   "colors": [
+    "#f8f3e9",
+    "#322f28",
+    "#b95236"
+   ],
+   "font": "宋体",
+   "material": "和纸暖光",
+   "motion": "长停顿后微移",
+   "use": "茶器、家居",
+   "avoid": "满版塞字",
+   "layout": "非对称留白，锚定基线",
+   "transition": "遮罩切换",
+   "cost": "轻",
+   "level": 2
+  },
+  {
+   "id": "18",
+   "name": "北欧极简",
+   "group": "极简",
+   "art": "arch",
+   "colors": [
+    "#e7ece4",
+    "#193c35",
+    "#c0794a"
+   ],
+   "font": "细黑",
+   "material": "亚麻与木纹",
+   "motion": "窗影缓慢移过表面",
+   "use": "室内、生活方式",
+   "avoid": "过度冷白",
+   "layout": "非对称留白，锚定基线",
+   "transition": "遮罩切换",
+   "cost": "轻",
+   "level": 2
+  },
+  {
+   "id": "19",
+   "name": "德系工业",
+   "group": "极简",
+   "art": "technical",
+   "colors": [
+    "#dce2e2",
+    "#172329",
+    "#d65513"
+   ],
+   "font": "等宽",
+   "material": "喷砂钢板",
+   "motion": "沿标尺精确对齐",
+   "use": "工业设备、精密仪器",
+   "avoid": "弹性果冻感",
+   "layout": "非对称留白，锚定基线",
+   "transition": "遮罩切换",
+   "cost": "轻",
+   "level": 2
+  },
+  {
+   "id": "20",
+   "name": "黑白字体",
+   "group": "极简",
+   "art": "letters",
+   "colors": [
+    "#151515",
+    "#fafafa",
+    "#c4c4c4"
+   ],
+   "font": "黑体",
+   "material": "高反差油墨",
+   "motion": "负空间切字",
+   "use": "宣言、品牌口号",
+   "avoid": "低对比灰字",
+   "layout": "非对称留白，锚定基线",
+   "transition": "遮罩切换",
+   "cost": "轻",
+   "level": 2
+  },
+  {
+   "id": "21",
+   "name": "美术馆白盒",
+   "group": "极简",
+   "art": "arch",
+   "colors": [
+    "#f6f5f0",
+    "#262628",
+    "#5375b7"
+   ],
+   "font": "细黑",
+   "material": "漫射白墙",
+   "motion": "平行横移换展区",
+   "use": "艺术展、建筑",
+   "avoid": "阴影压暗角落",
+   "layout": "非对称留白，锚定基线",
+   "transition": "遮罩切换",
+   "cost": "轻",
+   "level": 2
+  },
+  {
+   "id": "22",
+   "name": "白棚产品极简",
+   "group": "商业",
+   "art": "product",
+   "colors": [
+    "#f2f3f6",
+    "#171a22",
+    "#5c7399"
+   ],
+   "font": "几何",
+   "material": "银白缎面",
+   "motion": "转台慢推特写",
+   "use": "硬件、产品发布会",
+   "avoid": "无来源镜面反射",
+   "layout": "主体占半幅，文案避开轮廓",
+   "transition": "高光匹配切",
+   "cost": "高",
+   "level": 3
+  },
+  {
+   "id": "23",
+   "name": "黑金奢华",
+   "group": "商业",
+   "art": "gem",
+   "colors": [
+    "#171613",
+    "#f7ecc9",
+    "#eab661"
+   ],
+   "font": "宋体",
+   "material": "拉丝金箔",
+   "motion": "窄光沿棱线游走",
+   "use": "腕表、奢侈品",
+   "avoid": "大片土黄渐变",
+   "layout": "主体占半幅，文案避开轮廓",
+   "transition": "高光匹配切",
+   "cost": "高",
+   "level": 3
+  },
+  {
+   "id": "24",
+   "name": "电影科技",
+   "group": "商业",
+   "art": "horizon",
+   "colors": [
+    "#0b1827",
+    "#eaf4ff",
+    "#7fb6ff"
+   ],
+   "font": "黑体",
+   "material": "逆光轮廓",
+   "motion": "贴近地平线推进",
+   "use": "未来、企业愿景",
+   "avoid": "高光淹没主体",
+   "layout": "主体占半幅，文案避开轮廓",
+   "transition": "高光匹配切",
+   "cost": "高",
+   "level": 3
+  },
+  {
+   "id": "25",
+   "name": "汽车光轨",
+   "group": "商业",
+   "art": "speed",
+   "colors": [
+    "#101419",
+    "#f8f8fa",
+    "#fe573a"
+   ],
+   "font": "几何",
+   "material": "车漆硬高光",
+   "motion": "低机位追随加速",
+   "use": "汽车、速度",
+   "avoid": "反射与运动反向",
+   "layout": "主体占半幅，文案避开轮廓",
+   "transition": "高光匹配切",
+   "cost": "高",
+   "level": 3
+  },
+  {
+   "id": "26",
+   "name": "珠宝微距",
+   "group": "商业",
+   "art": "gem",
+   "colors": [
+    "#203431",
+    "#fff5e3",
+    "#bfeadf"
+   ],
+   "font": "宋体",
+   "material": "宝石多面折射",
+   "motion": "焦点由切面转向轮廓",
+   "use": "珠宝、高端饰品",
+   "avoid": "廉价闪星",
+   "layout": "主体占半幅，文案避开轮廓",
+   "transition": "高光匹配切",
+   "cost": "高",
+   "level": 3
+  },
+  {
+   "id": "27",
+   "name": "美妆柔焦",
+   "group": "商业",
+   "art": "orb",
+   "colors": [
+    "#fde9e4",
+    "#5a2338",
+    "#c46678"
+   ],
+   "font": "宋体",
+   "material": "珠光细粉",
+   "motion": "丝缎起伏与慢推",
+   "use": "护肤、香氛",
+   "avoid": "磨皮丢纹理",
+   "layout": "主体占半幅，文案避开轮廓",
+   "transition": "高光匹配切",
+   "cost": "高",
+   "level": 3
+  },
+  {
+   "id": "28",
+   "name": "激光玻璃",
+   "group": "科技",
+   "art": "laser",
+   "colors": [
+    "#081121",
+    "#eaf9ff",
+    "#6defff"
+   ],
+   "font": "几何",
+   "material": "镜面棱镜",
+   "motion": "细束穿过棱镜分光",
+   "use": "光学、激光设备",
+   "avoid": "大面积频闪",
+   "layout": "前中远三层，保持主标题净空",
+   "transition": "沿光路接镜",
+   "cost": "中",
+   "level": 3
+  },
+  {
+   "id": "29",
+   "name": "液态玻璃",
+   "group": "科技",
+   "art": "fluid",
+   "colors": [
+    "#d7ebff",
+    "#102b54",
+    "#3771ec"
+   ],
+   "font": "几何",
+   "material": "透明折射边",
+   "motion": "界面随曲面折射过渡",
+   "use": "操作系统、交互界面",
+   "avoid": "正文折射变形",
+   "layout": "前中远三层，保持主标题净空",
+   "transition": "沿光路接镜",
+   "cost": "中",
+   "level": 3
+  },
+  {
+   "id": "30",
+   "name": "全息投影",
+   "group": "科技",
+   "art": "hud",
+   "colors": [
+    "#08102a",
+    "#e9f1ff",
+    "#7db3ff"
+   ],
+   "font": "等宽",
+   "material": "体积蓝光",
+   "motion": "扫描层逐层升起",
+   "use": "空间计算、机器人",
+   "avoid": "无信息视差",
+   "layout": "前中远三层，保持主标题净空",
+   "transition": "沿光路接镜",
+   "cost": "中",
+   "level": 3
+  },
+  {
+   "id": "31",
+   "name": "神经粒子",
+   "group": "科技",
+   "art": "network",
+   "colors": [
+    "#111133",
+    "#f5f4ff",
+    "#b392ff"
+   ],
+   "font": "细黑",
+   "material": "点光纤维",
+   "motion": "节点脉冲向外传导",
+   "use": "神经网络、算法",
+   "avoid": "随机无因连线",
+   "layout": "前中远三层，保持主标题净空",
+   "transition": "沿光路接镜",
+   "cost": "中",
+   "level": 3
+  },
+  {
+   "id": "32",
+   "name": "数字隧道",
+   "group": "科技",
+   "art": "tunnel",
+   "colors": [
+    "#100b24",
+    "#f9eeff",
+    "#dd72ff"
+   ],
+   "font": "等宽",
+   "material": "光纤线框",
+   "motion": "穿越连续透视框",
+   "use": "算力、网络连接",
+   "avoid": "无休止旋转",
+   "layout": "前中远三层，保持主标题净空",
+   "transition": "沿光路接镜",
+   "cost": "中",
+   "level": 3
+  },
+  {
+   "id": "33",
+   "name": "深空蓝图",
+   "group": "科技",
+   "art": "technical",
+   "colors": [
+    "#082d55",
+    "#f1faff",
+    "#6cddff"
+   ],
+   "font": "等宽",
+   "material": "工程蓝晒",
+   "motion": "由尺寸线展开结构",
+   "use": "航天、工程设计",
+   "avoid": "杜撰精确数字",
+   "layout": "前中远三层，保持主标题净空",
+   "transition": "沿光路接镜",
+   "cost": "中",
+   "level": 3
+  },
+  {
+   "id": "34",
+   "name": "编辑杂志",
+   "group": "平面",
+   "art": "paper",
+   "colors": [
+    "#f5f1e7",
+    "#171b28",
+    "#bf482e"
+   ],
+   "font": "宋体",
+   "material": "印刷网点",
+   "motion": "版心滑动换栏",
+   "use": "时尚、人物特写",
+   "avoid": "挤压行距",
+   "layout": "模块化网格，单一阅读动线",
+   "transition": "色块推切",
+   "cost": "轻",
+   "level": 3
+  },
+  {
+   "id": "35",
+   "name": "孟菲斯",
+   "group": "平面",
+   "art": "confetti",
+   "colors": [
+    "#ffdfef",
+    "#241947",
+    "#7053df"
+   ],
+   "font": "圆体",
+   "material": "糖果塑料",
+   "motion": "图元依次蹦跳",
+   "use": "亲子、潮玩",
+   "avoid": "花纹压标题",
+   "layout": "模块化网格，单一阅读动线",
+   "transition": "色块推切",
+   "cost": "轻",
+   "level": 3
+  },
+  {
+   "id": "36",
+   "name": "粗野主义",
+   "group": "平面",
+   "art": "letters",
+   "colors": [
+    "#c6ff34",
+    "#171710",
+    "#fe4b30"
+   ],
+   "font": "黑体",
+   "material": "粗颗粒海报",
+   "motion": "硬切与突变缩放",
+   "use": "街头、潮牌",
+   "avoid": "信息完全失读",
+   "layout": "模块化网格，单一阅读动线",
+   "transition": "色块推切",
+   "cost": "轻",
+   "level": 3
+  },
+  {
+   "id": "37",
+   "name": "动态排版",
+   "group": "平面",
+   "art": "letters",
+   "colors": [
+    "#2022a9",
+    "#f8f6ed",
+    "#f7e956"
+   ],
+   "font": "黑体",
+   "material": "实色反白",
+   "motion": "逐词卡点挤压",
+   "use": "标语、歌词排版",
+   "avoid": "变形吞掉笔画",
+   "layout": "模块化网格，单一阅读动线",
+   "transition": "色块推切",
+   "cost": "轻",
+   "level": 3
+  },
+  {
+   "id": "38",
+   "name": "双色丝印",
+   "group": "平面",
+   "art": "sun",
+   "colors": [
+    "#ffe4b5",
+    "#163361",
+    "#df4d46"
+   ],
+   "font": "黑体",
+   "material": "套色错版",
+   "motion": "分色版滑入叠印",
+   "use": "文化节、海报",
+   "avoid": "正文错版",
+   "layout": "模块化网格，单一阅读动线",
+   "transition": "色块推切",
+   "cost": "轻",
+   "level": 3
+  },
+  {
+   "id": "39",
+   "name": "黏土定格",
+   "group": "三维",
+   "art": "orb",
+   "colors": [
+    "#f9d9a5",
+    "#502d37",
+    "#de6c46"
+   ],
+   "font": "圆体",
+   "material": "手捏黏土",
+   "motion": "分拍压扁回弹",
+   "use": "儿童、手工",
+   "avoid": "过分光滑",
+   "layout": "前后景尺度对照，固定光向",
+   "transition": "同轴环绕换景",
+   "cost": "高",
+   "level": 3
+  },
+  {
+   "id": "40",
+   "name": "铬金属",
+   "group": "三维",
+   "art": "torus",
+   "colors": [
+    "#101115",
+    "#e5ecf6",
+    "#a0bbd2"
+   ],
+   "font": "几何",
+   "material": "冷铬反射",
+   "motion": "高光绕曲面滚动",
+   "use": "机械、设计物件",
+   "avoid": "环境反射穿帮",
+   "layout": "前后景尺度对照，固定光向",
+   "transition": "同轴环绕换景",
+   "cost": "高",
+   "level": 3
+  },
+  {
+   "id": "41",
+   "name": "抽象几何",
+   "group": "三维",
+   "art": "cube",
+   "colors": [
+    "#292048",
+    "#fbebff",
+    "#fea5c7"
+   ],
+   "font": "几何",
+   "material": "磨砂树脂",
+   "motion": "几何体错位重组",
+   "use": "艺术装置、概念片",
+   "avoid": "碰撞穿模",
+   "layout": "前后景尺度对照，固定光向",
+   "transition": "同轴环绕换景",
+   "cost": "高",
+   "level": 3
+  },
+  {
+   "id": "42",
+   "name": "粒子雕塑",
+   "group": "三维",
+   "art": "network",
+   "colors": [
+    "#0b2022",
+    "#f2ffef",
+    "#d0fb8a"
+   ],
+   "font": "细黑",
+   "material": "金属浮尘",
+   "motion": "粒子收束成形",
+   "use": "标志揭幕、材料",
+   "avoid": "噪点闪烁",
+   "layout": "前后景尺度对照，固定光向",
+   "transition": "同轴环绕换景",
+   "cost": "高",
+   "level": 3
+  },
+  {
+   "id": "43",
+   "name": "纪实自然",
+   "group": "电影",
+   "art": "land",
+   "colors": [
+    "#1c3536",
+    "#fff2d4",
+    "#d8b474"
+   ],
+   "font": "宋体",
+   "material": "自然侧光",
+   "motion": "跟随主体平稳呼吸",
+   "use": "纪录片、旅行",
+   "avoid": "过度调色",
+   "layout": "三分构图，保留视线空间",
+   "transition": "动作匹配切",
+   "cost": "高",
+   "level": 2
+  },
+  {
+   "id": "44",
+   "name": "史诗叙事",
+   "group": "电影",
+   "art": "horizon",
+   "colors": [
+    "#211c21",
+    "#ffe5bb",
+    "#fe9650"
+   ],
+   "font": "宋体",
+   "material": "体积逆光",
+   "motion": "高空拉远见尺度",
+   "use": "历史、文明",
+   "avoid": "滥用慢动作",
+   "layout": "三分构图，保留视线空间",
+   "transition": "动作匹配切",
+   "cost": "高",
+   "level": 2
+  },
+  {
+   "id": "45",
+   "name": "胶片回忆",
+   "group": "电影",
+   "art": "film",
+   "colors": [
+    "#3a2821",
+    "#ffe9bd",
+    "#d88a58"
+   ],
+   "font": "宋体",
+   "material": "暖色颗粒",
+   "motion": "轻微门抖与叠化",
+   "use": "怀旧、家庭影像",
+   "avoid": "伪时间戳",
+   "layout": "三分构图，保留视线空间",
+   "transition": "动作匹配切",
+   "cost": "高",
+   "level": 2
+  },
+  {
+   "id": "46",
+   "name": "悬疑暗调",
+   "group": "电影",
+   "art": "arch",
+   "colors": [
+    "#11161b",
+    "#d8dfdf",
+    "#7395a9"
+   ],
+   "font": "细黑",
+   "material": "低调侧逆光",
+   "motion": "门框遮挡后揭示",
+   "use": "悬疑、预告片",
+   "avoid": "暗部全黑",
+   "layout": "三分构图，保留视线空间",
+   "transition": "动作匹配切",
+   "cost": "高",
+   "level": 2
+  },
+  {
+   "id": "47",
+   "name": "超现实梦境",
+   "group": "电影",
+   "art": "planet",
+   "colors": [
+    "#352549",
+    "#ffeefa",
+    "#f4a6cb"
+   ],
+   "font": "宋体",
+   "material": "柔雾与月光",
+   "motion": "尺度错位漫游",
+   "use": "诗歌、梦境",
+   "avoid": "空间突变无铺垫",
+   "layout": "三分构图，保留视线空间",
+   "transition": "动作匹配切",
+   "cost": "高",
+   "level": 2
+  },
+  {
+   "id": "48",
+   "name": "城市夜航",
+   "group": "电影",
+   "art": "city",
+   "colors": [
+    "#0e1931",
+    "#f6e4db",
+    "#ff916e"
+   ],
+   "font": "几何",
+   "material": "霓虹倒影",
+   "motion": "窗外横向视差",
+   "use": "城市、夜生活",
+   "avoid": "杂乱灯牌",
+   "layout": "三分构图，保留视线空间",
+   "transition": "动作匹配切",
+   "cost": "高",
+   "level": 2
+  },
+  {
+   "id": "49",
+   "name": "新中式",
+   "group": "东方",
+   "art": "land",
+   "colors": [
+    "#eee8dc",
+    "#24443c",
+    "#b84229"
+   ],
+   "font": "宋体",
+   "material": "宣纸与朱砂",
+   "motion": "借景横移",
+   "use": "文旅、传统品牌",
+   "avoid": "堆砌传统符号",
+   "layout": "偏心布景，以虚衬实",
+   "transition": "借景过门",
+   "cost": "中",
+   "level": 2
+  },
+  {
+   "id": "50",
+   "name": "水墨写意",
+   "group": "东方",
+   "art": "ink",
+   "colors": [
+    "#eeece2",
+    "#242823",
+    "#8c352c"
+   ],
+   "font": "宋体",
+   "material": "湿墨洇染",
+   "motion": "笔触铺开后留白",
+   "use": "山水、诗词",
+   "avoid": "随机黑烟",
+   "layout": "偏心布景，以虚衬实",
+   "transition": "借景过门",
+   "cost": "中",
+   "level": 2
+  },
+  {
+   "id": "51",
+   "name": "敦煌岩彩",
+   "group": "东方",
+   "art": "mandala",
+   "colors": [
+    "#663126",
+    "#ffedbf",
+    "#60c9b9"
+   ],
+   "font": "宋体",
+   "material": "矿物青绿",
+   "motion": "纹样径向舒展",
+   "use": "壁画、非遗",
+   "avoid": "高饱和荧光",
+   "layout": "偏心布景，以虚衬实",
+   "transition": "借景过门",
+   "cost": "中",
+   "level": 2
+  },
+  {
+   "id": "52",
+   "name": "宋代美学",
+   "group": "东方",
+   "art": "sun",
+   "colors": [
+    "#ececde",
+    "#2d4842",
+    "#998750"
+   ],
+   "font": "宋体",
+   "material": "青瓷釉色",
+   "motion": "静置后缓缓推近",
+   "use": "茶文化、瓷器",
+   "avoid": "厚重金边",
+   "layout": "偏心布景，以虚衬实",
+   "transition": "借景过门",
+   "cost": "中",
+   "level": 2
+  },
+  {
+   "id": "53",
+   "name": "国潮海报",
+   "group": "东方",
+   "art": "mandala",
+   "colors": [
+    "#9c211a",
+    "#fff0c6",
+    "#f6bc4a"
+   ],
+   "font": "黑体",
+   "material": "套金纹样",
+   "motion": "纹样随鼓点展开",
+   "use": "节庆、国货",
+   "avoid": "繁纹覆盖产品",
+   "layout": "偏心布景，以虚衬实",
+   "transition": "借景过门",
+   "cost": "中",
+   "level": 2
+  },
+  {
+   "id": "54",
+   "name": "数学可视化",
+   "group": "知识",
+   "art": "curve",
+   "colors": [
+    "#101b2c",
+    "#f2f7fa",
+    "#57dacc"
+   ],
+   "font": "等宽",
+   "material": "细线坐标",
+   "motion": "沿定义域描线",
+   "use": "数学、函数推导",
+   "avoid": "拓扑跳跃",
+   "layout": "主体与注释双区，标签不交叉",
+   "transition": "沿因果路径衔接",
+   "cost": "中",
+   "level": 2
+  },
+  {
+   "id": "55",
+   "name": "医学机制",
+   "group": "知识",
+   "art": "cell",
+   "colors": [
+    "#eff9f8",
+    "#183d51",
+    "#259c97"
+   ],
+   "font": "细黑",
+   "material": "半透明组织",
+   "motion": "分层剖视与路径追踪",
+   "use": "医学、生命科学",
+   "avoid": "虚构结构",
+   "layout": "主体与注释双区，标签不交叉",
+   "transition": "沿因果路径衔接",
+   "cost": "中",
+   "level": 2
+  },
+  {
+   "id": "56",
+   "name": "信息图表",
+   "group": "知识",
+   "art": "chart",
+   "colors": [
+    "#eef2f9",
+    "#15273f",
+    "#2268d1"
+   ],
+   "font": "几何",
+   "material": "浅色分栏",
+   "motion": "按真实数值生长",
+   "use": "数据、年度报告",
+   "avoid": "歪曲坐标轴",
+   "layout": "主体与注释双区，标签不交叉",
+   "transition": "沿因果路径衔接",
+   "cost": "中",
+   "level": 2
+  },
+  {
+   "id": "57",
+   "name": "白板手绘",
+   "group": "知识",
+   "art": "ink",
+   "colors": [
+    "#fffdf5",
+    "#293146",
+    "#317db8"
+   ],
+   "font": "手写",
+   "material": "白板记号笔",
+   "motion": "笔尖逐步带出关系",
+   "use": "课堂、教程",
+   "avoid": "假手遮字",
+   "layout": "主体与注释双区，标签不交叉",
+   "transition": "沿因果路径衔接",
+   "cost": "中",
+   "level": 2
+  },
+  {
+   "id": "58",
+   "name": "算法状态机",
+   "group": "知识",
+   "art": "network",
+   "colors": [
+    "#132333",
+    "#e3efff",
+    "#6ad5ff"
+   ],
+   "font": "等宽",
+   "material": "有向线网",
+   "motion": "按步骤激活节点",
+   "use": "算法、编程课程",
+   "avoid": "跳过中间态",
+   "layout": "主体与注释双区，标签不交叉",
+   "transition": "沿因果路径衔接",
+   "cost": "中",
+   "level": 2
+  },
+  {
+   "id": "59",
+   "name": "低多边形",
+   "group": "游戏",
+   "art": "gem",
+   "colors": [
+    "#14274c",
+    "#dcf5ff",
+    "#64ceda"
+   ],
+   "font": "几何",
+   "material": "硬边多面体",
+   "motion": "分面旋转拼合",
+   "use": "模拟游戏、地形",
+   "avoid": "法线跳变",
+   "layout": "主体轮廓先行，避开界面区",
+   "transition": "方向匹配切",
+   "cost": "高",
+   "level": 4
+  },
+  {
+   "id": "60",
+   "name": "赛璐璐",
+   "group": "游戏",
+   "art": "speed",
+   "colors": [
+    "#233555",
+    "#fff4e3",
+    "#f26562"
+   ],
+   "font": "黑体",
+   "material": "平涂硬阴影",
+   "motion": "关键姿态间加速",
+   "use": "原创角色、冒险",
+   "avoid": "五官漂移",
+   "layout": "主体轮廓先行，避开界面区",
+   "transition": "方向匹配切",
+   "cost": "高",
+   "level": 4
+  },
+  {
+   "id": "61",
+   "name": "复古街机",
+   "group": "游戏",
+   "art": "pixel",
+   "colors": [
+    "#1b0e38",
+    "#ffe7b8",
+    "#fa52a3"
+   ],
+   "font": "等宽",
+   "material": "荧光像素",
+   "motion": "节拍触发计分",
+   "use": "怀旧游戏、挑战",
+   "avoid": "高频闪烁",
+   "layout": "主体轮廓先行，避开界面区",
+   "transition": "方向匹配切",
+   "cost": "高",
+   "level": 4
+  },
+  {
+   "id": "62",
+   "name": "幻想世界",
+   "group": "游戏",
+   "art": "planet",
+   "colors": [
+    "#16293c",
+    "#fffee1",
+    "#8de4ba"
+   ],
+   "font": "宋体",
+   "material": "发光薄雾",
+   "motion": "前景掠过后显远山",
+   "use": "奇幻、探索",
+   "avoid": "滥用粒子",
+   "layout": "主体轮廓先行，避开界面区",
+   "transition": "方向匹配切",
+   "cost": "高",
+   "level": 4
+  },
+  {
+   "id": "63",
+   "name": "故障艺术",
+   "group": "实验",
+   "art": "speed",
+   "colors": [
+    "#0e0e13",
+    "#f1f5f6",
+    "#ff416d"
+   ],
+   "font": "等宽",
+   "material": "色差切片",
+   "motion": "局部短促错位",
+   "use": "数字艺术、电子乐",
+   "avoid": "持续频闪",
+   "layout": "形体节奏主导，保留稳定锚点",
+   "transition": "形态匹配切",
+   "cost": "中",
+   "level": 4
+  },
+  {
+   "id": "64",
+   "name": "生成艺术",
+   "group": "实验",
+   "art": "curve",
+   "colors": [
+    "#121f21",
+    "#eaf6ed",
+    "#aff198"
+   ],
+   "font": "细黑",
+   "material": "等距流线",
+   "motion": "固定种子相位演变",
+   "use": "创意编程、展览",
+   "avoid": "每帧重抽随机数",
+   "layout": "形体节奏主导，保留稳定锚点",
+   "transition": "形态匹配切",
+   "cost": "中",
+   "level": 4
+  },
+  {
+   "id": "65",
+   "name": "流体模拟",
+   "group": "实验",
+   "art": "fluid",
+   "colors": [
+    "#311226",
+    "#ffefdc",
+    "#ff855e"
+   ],
+   "font": "几何",
+   "material": "油彩涡流",
+   "motion": "速度场驱动混色",
+   "use": "艺术片、材料实验",
+   "avoid": "无因果倒流",
+   "layout": "形体节奏主导，保留稳定锚点",
+   "transition": "形态匹配切",
+   "cost": "中",
+   "level": 4
+  },
+  {
+   "id": "66",
+   "name": "运动竞技",
+   "group": "商业",
+   "art": "speed",
+   "colors": [
+    "#13231f",
+    "#f2fff3",
+    "#b5ef31"
+   ],
+   "font": "黑体",
+   "material": "硬光与粒面",
+   "motion": "加速跟拍后定格",
+   "use": "体育、运动装备",
+   "avoid": "运动方向混乱",
+   "layout": "主体占半幅，文案避开轮廓",
+   "transition": "高光匹配切",
+   "cost": "高",
+   "level": 3
+  }
+ ],
+ "scenes": {
+  "综合": [
+   "宣传片 品牌 创意",
+   "10 16 24 43 11"
+  ],
+  "科技": [
+   "人工智能 科技 智能 云端 数字 未来 ai 软件 模型 算力 互联网",
+   "10 16 24 31 28"
+  ],
+  "产品": [
+   "产品 手机 设备 发布会 硬件 官网 app 汽车 美妆 奢侈品 珠宝 电商",
+   "22 23 10 16 25"
+  ],
+  "人文": [
+   "人文 旅行 旅拍 生活 电影 纪录 城市 故事 实拍 剧情",
+   "43 45 48 17 47"
+  ],
+  "文化": [
+   "茶 瓷 中国 传统 非遗 国潮 山水 文旅 博物馆 东方 文化",
+   "49 52 50 51 53"
+  ],
+  "知识": [
+   "科普 算法 数学 医学 数据 信息图 函数 教学 教程 解释 教育 报告",
+   "56 54 03 55 57"
+  ],
+  "设计": [
+   "设计 极简 海报 瑞士 建筑 美术 艺术 展览 时尚 字体",
+   "16 11 34 21 64"
+  ],
+  "游戏": [
+   "游戏 像素 街机 幻想 动漫 冒险 电竞",
+   "13 62 60 59 08"
+  ],
+  "活力": [
+   "运动 体育 音乐节 赛事 街头 娱乐 快剪 潮玩",
+   "66 35 12 37 15"
+  ]
+ },
+ "options": {
+  "mode": [
+   "智能引导",
+   "全自动",
+   "导演",
+   "专业自定义"
+  ],
+  "camera": [
+   "自动编排",
+   "平稳电影",
+   "发布会特写",
+   "FPV 穿越",
+   "广告快剪",
+   "三维自由运镜"
+  ],
+  "palette": [
+   "跟随风格",
+   "黑白极简",
+   "深空蓝紫",
+   "银白金属",
+   "暖色胶片",
+   "透明玻璃",
+   "品牌配色"
+  ],
+  "sound": [
+   "根据内容决定",
+   "纯视觉无声",
+   "轻音乐与环境音",
+   "电影配乐与音效",
+   "节奏卡点",
+   "旁白与配乐",
+   "按已有音频设计"
+  ],
+  "level": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ }
+}

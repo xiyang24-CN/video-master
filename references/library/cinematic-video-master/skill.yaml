@@ -1,0 +1,5 @@
+name: "cinematic-video-master"
+title: "Cinematic Video Master 电影级视频"
+description: "电影级视频闭环（MIT纯文本）：六段式提示词→生成→拼接→抽帧验证，含超写实人像/风景航拍/运镜分镜/生活纪实模块。"
+category: "Work and knowledge"
+include_in_prompt: true
